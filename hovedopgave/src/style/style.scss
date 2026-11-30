@@ -71,7 +71,7 @@ li{
     position: absolute;
     top: 0;
     left: 20px;
-    height: 64px;
+    bottom: 0;
     display: flex;
     align-items: center;
     z-index: 10000;
@@ -120,7 +120,7 @@ li{
 
   &__menu {
     background: c.$color-primary;
-    max-height: calc(100vh - 70px);
+    height: 100%;
     overflow-y: auto;
     padding: 16px 0 32px;
 
