@@ -1,9 +1,9 @@
 <!--Inspiration fra sidste eksamensprojekt-->
 <!--Samtale med chat: https://chatgpt.com/share/6a15622f-58c8-83eb-b9bd-aff5afed1a52 -->
+<!--Inspiration fra w3schools: https://www.w3schools.com/html/html_images_picture.asp -->
 
 <script setup>
-import { ref } from 'vue'
-import arrow from '../assets/icon/arrow.svg'
+import { ref, onMounted, onUnmounted } from 'vue'
 
 const open = ref(false)
 const openItem = ref(null)
@@ -16,10 +16,25 @@ const toggle = () => {
 const toggleItem = (name) => {
   openItem.value = openItem.value === name ? null : name
 }
+
+const scrolled = ref(false)
+
+const onScroll = () => {
+  scrolled.value = window.scrollY > 50
+}
+
+onMounted(() => {
+  onScroll()
+  window.addEventListener('scroll', onScroll)
+})
+
+onUnmounted(() => {
+  window.removeEventListener('scroll', onScroll)
+})
 </script>
 
 <template>
-  <header class="header">
+  <header class="header" :class="{ scrolled }">
     <div class="header__logo">
       <RouterLink :to="{ name: 'home' }">
         <img src="../assets/logo.png" alt="Logo." height="50" width="auto">
@@ -44,7 +59,10 @@ const toggleItem = (name) => {
           <li>
             <button class="header__item" :aria-expanded="openItem === 'elev'" @click="toggleItem('elev')">
               Bliv elev
-              <img class="header__icon" :src="arrow" alt="">
+              <picture>
+                <source media="(min-width: 900px)" srcset="../assets/icon/pil.svg">
+                <img class="header__icon" src="../assets/icon/arrow.svg">
+              </picture>
             </button>
             <ul :class="{ 'header__submenu--open': openItem === 'elev' }" class="header__submenu">
               <li class="header__image">
@@ -81,7 +99,10 @@ const toggleItem = (name) => {
           <li>
             <button class="header__item" :aria-expanded="openItem === 'sport'" @click="toggleItem('sport')">
               Sportsfag
-              <img class="header__icon" :src="arrow" alt="">
+              <picture class="header__icon">
+                <source media="(min-width: 900px)" srcset="../assets/icon/pil.svg">
+                <img class="header__icon" src="../assets/icon/arrow.svg">
+              </picture>
             </button>
             <ul :class="{ 'header__submenu--open': openItem === 'sport' }" class="header__submenu header__submenu--plain">
               <li><RouterLink :to="{ name: '' }" @click="toggle">
@@ -142,7 +163,10 @@ const toggleItem = (name) => {
           <li>
             <button class="header__item" :aria-expanded="openItem === 'livet'" @click="toggleItem('livet')">
               Livet på Broby
-              <img class="header__icon" :src="arrow" alt="">
+              <picture class="header__icon">
+                <source media="(min-width: 900px)" srcset="../assets/icon/pil.svg">
+                <img class="header__icon" src="../assets/icon/arrow.svg">
+              </picture>
             </button>
             <ul :class="{ 'header__submenu--open': openItem === 'livet' }" class="header__submenu">
               <li class="header__image">
@@ -174,7 +198,10 @@ const toggleItem = (name) => {
           <li>
             <button class="header__item" :aria-expanded="openItem === 'undervisning'" @click="toggleItem('undervisning')">
               Undervisning
-              <img class="header__icon" :src="arrow" alt="">
+              <picture class="header__icon">
+                <source media="(min-width: 900px)" srcset="../assets/icon/pil.svg">
+                <img class="header__icon" src="../assets/icon/arrow.svg">
+              </picture>
             </button>
             <ul :class="{ 'header__submenu--open': openItem === 'undervisning' }" class="header__submenu header__submenu--plain">
               <li><RouterLink :to="{ name: '' }" @click="toggle">Valgfag</RouterLink></li>
@@ -186,7 +213,10 @@ const toggleItem = (name) => {
           <li>
             <button class="header__item" :aria-expanded="openItem === 'skolen'" @click="toggleItem('skolen')">
               Om skolen
-              <img class="header__icon" :src="arrow" alt="">
+              <picture class="header__icon">
+                <source media="(min-width: 900px)" srcset="../assets/icon/pil.svg">
+                <img class="header__icon" src="../assets/icon/arrow.svg">
+              </picture>
             </button>
             <ul :class="{ 'header__submenu--open': openItem === 'skolen' }" class="header__submenu">
               <li class="header__image">
@@ -226,11 +256,13 @@ const toggleItem = (name) => {
               </li>
             </ul>
           </li>
-
           <li>
             <button class="header__item" :aria-expanded="openItem === 'kontakt'" @click="toggleItem('kontakt')">
               Kontakt
-              <img class="header__icon" :src="arrow" alt="">
+              <picture class="header__icon">
+                <source media="(min-width: 900px)" srcset="../assets/icon/pil.svg">
+                <img class="header__icon" src="../assets/icon/arrow.svg">
+              </picture>
             </button>
             <ul :class="{ 'header__submenu--open': openItem === 'kontakt' }" class="header__submenu header__submenu--plain header__submenu--right">
               <li><RouterLink :to="{ name: '' }" @click="toggle">Stillingsopslag</RouterLink></li>
