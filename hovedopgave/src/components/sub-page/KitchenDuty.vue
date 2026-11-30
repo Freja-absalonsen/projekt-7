@@ -1,0 +1,24 @@
+<template>
+    <section>
+        <div>
+            <video  
+                class="kitchen-duty__video"
+                poster=""
+                fetchpriority="high">
+                <source src="" type="video/mp4" alt="Kitchen duty.">
+            </video>
+            <h2>Kom med i køkkenet – køkkentjans</h2>
+            <p>
+                Har du nogensinde lavet mad til en hel efterskole? På broby får du chancen for at prøve kræfter med lige netop det. 
+                Her handler det ikke bare om at skrælle kartofler og vaske op, men om at lære noget nyt, tage ansvar og have det sjovt undervejs. 
+                Du er med til at forberede maden og får indblik i, hvor råvarerne kommer fra, og hvorfor vi vælger dem. 
+                Sammen med køkkenpersonalet lærer du om madlavning, bæredygtighed og alt det, der skal til for at få dagens måltider på bordet.
+            </p>
+            <p>
+                I køkkenet løfter vi i flok, og der er plads til både spørgsmål, grin og nye erfaringer. 
+                Måske opdager du et skjult talent for madlavning, eller måske lærer du bare et par nye tricks i køkkenet.
+            </p>
+            <img src="">
+        </div>
+    </section>
+</template>

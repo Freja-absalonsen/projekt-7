@@ -3,6 +3,7 @@
 
 <script setup>
 import { ref } from 'vue'
+import arrow from '../assets/icon/arrow.svg'
 
 const open = ref(false)
 const openItem = ref(null)
@@ -41,85 +42,141 @@ const toggleItem = (name) => {
       <nav id="header__primary-navigation" class="header__menu" :class="{ open }">
         <ul>
           <li>
-            <button class="header__item" :aria-expanded="openItem === 'elev'" @click="toggleItem('elev')">Bliv elev</button>
-            <ul v-show="openItem === 'elev'" class="header__submenu">
-                <li>
-                    <span class="header__heading">Nye elever</span>
-                    <ul>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Ledige pladser</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Brochure</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">En dag på Broby</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Pakkeliste</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Videorundvisning</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Besøgsdage - Få en rundvisning mm.</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Efterskolernes dag - Åbent hus</RouterLink></li>
-                    </ul>
-                </li>
-                <li>
-                    <span class="header__heading">For forældre</span>
-                    <ul>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Økonomi</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Ikke "bare" lærere</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Bestyrelse</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Karakterer</RouterLink></li>
-                    </ul>
-                </li>
+            <button class="header__item" :aria-expanded="openItem === 'elev'" @click="toggleItem('elev')">
+              Bliv elev
+              <img class="header__icon" :src="arrow" alt="">
+            </button>
+            <ul :class="{ 'header__submenu--open': openItem === 'elev' }" class="header__submenu">
+              <li class="header__image">
+                <img src="../assets/megamenu-img.webp" alt="">
+              </li>
+              <li>
+                <span class="header__heading">Nye elever</span>
+                <ul>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Ledige pladser</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Brochure</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">En dag på Broby</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Pakkeliste</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Videorundvisning</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Besøgsdage - Få en rundvisning mm.</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Efterskolernes dag - Åbent hus</RouterLink></li>
+                </ul>
+              </li>
+              <li>
+                <span class="header__heading">For forældre</span>
+                <ul>
+                    <li><RouterLink :to="{ name: '' }" @click="toggle">Økonomi</RouterLink></li>
+                    <li><RouterLink :to="{ name: '' }" @click="toggle">Ikke "bare" lærere</RouterLink></li>
+                    <li><RouterLink :to="{ name: '' }" @click="toggle">Bestyrelse</RouterLink></li>
+                    <li><RouterLink :to="{ name: '' }" @click="toggle">Karakterer</RouterLink></li>
+                </ul>
+              </li>
+              <li class="header__cta-list">
+                <RouterLink class="header__cta" :to="{ name: '' }" @click="toggle">Indmeldelse</RouterLink>
+                <RouterLink class="header__cta" :to="{ name: '' }" @click="toggle">Book et møde</RouterLink>
+              </li>
             </ul>
           </li>
 
           <li>
-            <button class="header__item" :aria-expanded="openItem === 'sport'" @click="toggleItem('sport')">Sportsfag</button>
-            <ul v-show="openItem === 'sport'" class="header__submenu header__submenu--plain">
-              <li><RouterLink :to="{ name: '' }" @click="toggle">Drengefodbold</RouterLink></li>  
-              <li><RouterLink :to="{ name: '' }" @click="toggle">Pigefodbold</RouterLink></li>
-              <li><RouterLink :to="{ name: '' }" @click="toggle">Håndbold</RouterLink></li>
-              <li><RouterLink :to="{ name: '' }" @click="toggle">Spinning</RouterLink></li>
-              <li><RouterLink :to="{ name: '' }" @click="toggle">Fitness</RouterLink></li>
-              <li><RouterLink :to="{ name: '' }" @click="toggle">Styrketræning</RouterLink></li>
-              <li><RouterLink :to="{ name: '' }" @click="toggle">Svømning</RouterLink></li>
-              <li><RouterLink :to="{ name: '' }" @click="toggle">Beachvolley</RouterLink></li>
-              <li><RouterLink :to="{ name: '' }" @click="toggle">Surf & Kite</RouterLink></li>
-              <li><RouterLink :to="{ name: '' }" @click="toggle">Gymnastik</RouterLink></li>
-              <li><RouterLink :to="{ name: '' }" @click="toggle">Mountainbike</RouterLink></li>
-              <li><RouterLink :to="{ name: '' }" @click="toggle">Spring</RouterLink></li>
-              <li><RouterLink :to="{ name: '' }" @click="toggle">Dans</RouterLink></li>
+            <button class="header__item" :aria-expanded="openItem === 'sport'" @click="toggleItem('sport')">
+              Sportsfag
+              <img class="header__icon" :src="arrow" alt="">
+            </button>
+            <ul :class="{ 'header__submenu--open': openItem === 'sport' }" class="header__submenu header__submenu--plain">
+              <li><RouterLink :to="{ name: '' }" @click="toggle">
+                <img class="header__sport-icon" src="../assets/icon/fodbold.png" alt="">
+                Drengefodbold
+              </RouterLink></li>
+              <li><RouterLink :to="{ name: '' }" @click="toggle">
+                <img class="header__sport-icon" src="../assets/icon/fodbold.png" alt="">
+                Pigefodbold
+              </RouterLink></li>
+              <li><RouterLink :to="{ name: '' }" @click="toggle">
+                <img class="header__sport-icon" src="../assets/icon/handbold.png" alt="">
+                Håndbold
+              </RouterLink></li>
+              <li><RouterLink :to="{ name: '' }" @click="toggle">
+                <img class="header__sport-icon" src="../assets/icon/bike.png" alt="">
+                Spinning
+              </RouterLink></li>
+              <li><RouterLink :to="{ name: '' }" @click="toggle">
+                <img class="header__sport-icon" src="../assets/icon/fitness.png" alt="">
+                Fitness
+              </RouterLink></li>
+              <li><RouterLink :to="{ name: '' }" @click="toggle">
+                <img class="header__sport-icon" src="../assets/icon/traening.png" alt="">
+                Styrketræning
+              </RouterLink></li>
+              <li><RouterLink :to="{ name: '' }" @click="toggle">
+                <img class="header__sport-icon" src="../assets/icon/svomning.png" alt="">
+                Svømning
+              </RouterLink></li>
+              <li><RouterLink :to="{ name: '' }" @click="toggle">
+                <img class="header__sport-icon" src="../assets/icon/beachvolley.png" alt="">
+                Beachvolley
+              </RouterLink></li>
+              <li><RouterLink :to="{ name: '' }" @click="toggle">
+                <img class="header__sport-icon" src="../assets/icon/surf.png" alt="">
+                Surf & Kite
+              </RouterLink></li>
+              <li><RouterLink :to="{ name: '' }" @click="toggle">
+                <img class="header__sport-icon" src="../assets/icon/gymnastik.png" alt="">
+                Gymnastik
+              </RouterLink></li>
+              <li><RouterLink :to="{ name: '' }" @click="toggle">
+                <img class="header__sport-icon" src="../assets/icon/bike.png" alt="">
+                Mountainbike
+              </RouterLink></li>
+              <li><RouterLink :to="{ name: '' }" @click="toggle">
+                <img class="header__sport-icon" src="../assets/icon/spring.png" alt="">
+                Spring
+              </RouterLink></li>
+              <li><RouterLink :to="{ name: '' }" @click="toggle">
+                <img class="header__sport-icon" src="../assets/icon/dans.png" alt="">
+                Dans
+              </RouterLink></li>
             </ul>
           </li>
 
           <li>
-            <button class="header__item" :aria-expanded="openItem === 'livet'" @click="toggleItem('livet')">Livet på Broby</button>
-            <ul v-show="openItem === 'livet'" class="header__submenu">
-                <li>
-                    <span class="header__heading">Dagligdagen</span>
-                    <ul>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Sådan bor vi</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Fritid</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Aftenfester</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Maden på Broby</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Ikke "bare" lærere</RouterLink></li>
-                    </ul>
-                </li>
-                <li>
-                    <span class="header__heading">Undervisning</span>
-                    <ul>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Valgfag</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Kursusfag</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Fællesfag</RouterLink></li>
-                    </ul>
-                </li>
-                <li>
-                    <span class="header__heading">Årets gang</span>
-                    <ul>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Studieture</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Årets aktiviteter</RouterLink></li>
-                    </ul>
-                </li>
+            <button class="header__item" :aria-expanded="openItem === 'livet'" @click="toggleItem('livet')">
+              Livet på Broby
+              <img class="header__icon" :src="arrow" alt="">
+            </button>
+            <ul :class="{ 'header__submenu--open': openItem === 'livet' }" class="header__submenu">
+              <li class="header__image">
+                <img src="../assets/megamenu-img.webp" alt="">
+              </li>
+              <li>
+                <span class="header__heading">Dagligdagen</span>
+                <ul>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Sådan bor vi</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Fritid</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Aftenfester</RouterLink></li>
+                  <li><RouterLink :to="{ name: 'food' }" @click="toggle">Maden på Broby</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Ikke "bare" lærere</RouterLink></li>
+                </ul>
+              </li>
+              <li>
+                <span class="header__heading">Årets gang</span>
+                <ul>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Studieture</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Årets aktiviteter</RouterLink></li>
+                </ul>
+              </li>
+              <li class="header__cta-list">
+                <RouterLink class="header__cta" :to="{ name: '' }" @click="toggle">Camp</RouterLink>
+              </li>
             </ul>
           </li>
 
           <li>
-            <button class="header__item" :aria-expanded="openItem === 'undervisning'" @click="toggleItem('undervisning')">Undervisning</button>
-            <ul v-show="openItem === 'undervisning'" class="header__submenu header__submenu--plain">
+            <button class="header__item" :aria-expanded="openItem === 'undervisning'" @click="toggleItem('undervisning')">
+              Undervisning
+              <img class="header__icon" :src="arrow" alt="">
+            </button>
+            <ul :class="{ 'header__submenu--open': openItem === 'undervisning' }" class="header__submenu header__submenu--plain">
               <li><RouterLink :to="{ name: '' }" @click="toggle">Valgfag</RouterLink></li>
               <li><RouterLink :to="{ name: '' }" @click="toggle">Kursusfag</RouterLink></li>
               <li><RouterLink :to="{ name: '' }" @click="toggle">Fællesfag</RouterLink></li>
@@ -127,41 +184,55 @@ const toggleItem = (name) => {
           </li>
 
           <li>
-            <button class="header__item" :aria-expanded="openItem === 'skolen'" @click="toggleItem('skolen')">Om skolen</button>
-            <ul v-show="openItem === 'skolen'" class="header__submenu">
-                <li>
-                    <span class="header__heading">Om Broby Sportsefterskole</span>
-                    <ul>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Bestyrelse</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Lærerne</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Værdigrundlag</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Vedtægter</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Skolekredsen</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Nyhedsbrev</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Årsplan</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Indholdsplan</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Undervisningsmiljø</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Evaluering</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Fødevarekontrol</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Persondatapolitik</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Politik om brug af sociale medier</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Skoletal</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Trivsels og mobbestrategi</RouterLink></li>
-                    </ul>
-                </li>
-                <li>
-                    <span class="header__heading">Gamle elever</span>
-                    <ul>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Gammel elevdag</RouterLink></li>
-                        <li><RouterLink :to="{ name: '' }" @click="toggle">Elevforeningen</RouterLink></li>
-                    </ul>
-                </li>
+            <button class="header__item" :aria-expanded="openItem === 'skolen'" @click="toggleItem('skolen')">
+              Om skolen
+              <img class="header__icon" :src="arrow" alt="">
+            </button>
+            <ul :class="{ 'header__submenu--open': openItem === 'skolen' }" class="header__submenu">
+              <li class="header__image">
+                <img src="../assets/megamenu-img.webp" alt="">
+              </li>
+              <li>
+                <span class="header__heading">Om Broby Sportsefterskole</span>
+                <ul>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Bestyrelse</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Lærerne</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Værdigrundlag</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Vedtægter</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Skolekredsen</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Nyhedsbrev</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Årsplan</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Indholdsplan</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Undervisningsmiljø</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Evaluering</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Fødevarekontrol</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Persondatapolitik</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Politik om brug af sociale medier</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Skoletal</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Trivsels og mobbestrategi</RouterLink></li>
+                </ul>
+              </li>
+              <li>
+                <span class="header__heading">Gamle elever</span>
+                <ul>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Gammel elevdag</RouterLink></li>
+                  <li><RouterLink :to="{ name: '' }" @click="toggle">Elevforeningen</RouterLink></li>
+                </ul>
+              </li>
+              <li class="header__cta-list">
+                <RouterLink class="header__cta" :to="{ name: '' }" @click="toggle">Tag en rundvisning på skolen</RouterLink>
+                <RouterLink class="header__cta" :to="{ name: '' }" @click="toggle">Håndbog 26/27</RouterLink>
+                <RouterLink class="header__cta" :to="{ name: '' }" @click="toggle">Webshop</RouterLink>
+              </li>
             </ul>
           </li>
 
           <li>
-            <button class="header__item" :aria-expanded="openItem === 'kontakt'" @click="toggleItem('kontakt')">Kontakt</button>
-            <ul v-show="openItem === 'kontakt'" class="header__submenu header__submenu--plain">
+            <button class="header__item" :aria-expanded="openItem === 'kontakt'" @click="toggleItem('kontakt')">
+              Kontakt
+              <img class="header__icon" :src="arrow" alt="">
+            </button>
+            <ul :class="{ 'header__submenu--open': openItem === 'kontakt' }" class="header__submenu header__submenu--plain header__submenu--right">
               <li><RouterLink :to="{ name: '' }" @click="toggle">Stillingsopslag</RouterLink></li>
               <li><RouterLink :to="{ name: '' }" @click="toggle">Lærerne</RouterLink></li>
               <li><RouterLink :to="{ name: '' }" @click="toggle">Kontor</RouterLink></li>
@@ -175,4 +246,3 @@ const toggleItem = (name) => {
     </div>
   </header>
 </template>
-

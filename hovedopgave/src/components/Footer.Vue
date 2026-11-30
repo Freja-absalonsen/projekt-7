@@ -7,7 +7,7 @@
 
                 <ul class="footer__contact">
                     <li class="footer__contact-item">
-                        <img class="footer__icon" src="../assets/Icon/Pin.svg" alt="Pin ikon">
+                        <img class="footer__icon" src="../assets/icon/pin.svg" alt="Pin ikon">
                         <a 
                             class="footer__contact-text footer__contact-text-link" 
                             href="https://www.google.com/maps/place/Broby+Sportsefterskole/@55.2503472,10.2209578,17z/data=!3m1!4b1!4m6!3m5!1s0x464cd9e533741701:0x2faf67eaaf784d76!8m2!3d55.2503472!4d10.2209578!16s%2Fg%2F1thq8gf2?entry=ttu&g_ep=EgoyMDI2MTEyMi4wIKXMDSoASAFQAw%3D%3D"
@@ -19,11 +19,11 @@
                         </a>
                     </li>
                     <li class="footer__contact-item">
-                        <img class="footer__icon" src="../assets/Icon/Mail.svg" alt="Mail icon">
+                        <img class="footer__icon" src="../assets/icon/mail.svg" alt="Mail icon">
                         <a class="footer__contact-text footer__contact-text-link" href="mailto:info@brobysportsefterskole.dk" aria-label="Send en e-mail til info@brobysportsefterskole.dk">info@brobysportsefterskole.dk</a>
                     </li>
                     <li class="footer__contact-item">
-                        <img class="footer__icon" src="../assets/Icon/Mobil.svg" alt="Telefon icon">
+                        <img class="footer__icon" src="../assets/icon/mobil.svg" alt="Telefon icon">
                         <a class="footer__contact-text footer__contact-text-link" href="tel:+4562631458" aria-label="Ring til +45 62 63 14 58">+45 62 63 14 58</a>
                     </li>
                 </ul>
@@ -31,22 +31,22 @@
                 <ul class="footer__socials" aria-label="Sociale medier">
                     <li class="footer__socials-item">
                         <a class="footer__social-link" href="https://www.facebook.com/Broby.Sportsefterskole" target="_blank" rel="noopener noreferrer" aria-label="Broby Sportsefterskole på Facebook (åbner i nyt vindue)">
-                            <img class="footer__social-icon" src="../assets/Icon/Facebook.svg" alt="Facebook icon">
+                            <img class="footer__social-icon" src="../assets/icon/facebook.svg" alt="Facebook icon">
                         </a>
                     </li>
                     <li class="footer__socials-item">
                         <a class="footer__social-link" href="https://www.youtube.com/user/BrobyVideo" target="_blank" rel="noopener noreferrer" aria-label="Broby Sportsefterskole på Youtube (åbner i nyt vindue)">
-                            <img class="footer__social-icon" src="../assets/Icon/Youtube.svg" alt="Youtube icon">
+                            <img class="footer__social-icon" src="../assets/icon/youtube.svg" alt="Youtube icon">
                         </a>
                     </li>
                     <li class="footer__socials-item">
                         <a class="footer__social-link" href="https://www.instagram.com/BrobySportsefterskole" target="_blank" rel="noopener noreferrer" aria-label="Broby Sportsefterskole på Instagram (åbner i nyt vindue)">
-                            <img class="footer__social-icon" src="../assets/Icon/Instagram.svg" alt="Instagram icon">
+                            <img class="footer__social-icon" src="../assets/icon/instagram.svg" alt="Instagram icon">
                         </a>
                     </li>
                     <li class="footer__socials-item">
                         <a class="footer__social-link" href="https://www.tiktok.com/@brobysportsefterskole" target="_blank" rel="noopener noreferrer" aria-label="Broby Sportsefterskole på Tiktok (åbner i nyt vindue)">
-                            <img class="footer__social-icon" src="../assets/Icon/TikTok.svg" alt="Tiktok icon">
+                            <img class="footer__social-icon" src="../assets/icon/tiktok.svg" alt="Tiktok icon">
                         </a>
                     </li>
                 </ul>
@@ -56,15 +56,15 @@
             <nav class="footer__column" aria-labelledby="footer-link-heading">
                 <p id="footer-link-heading" class="footer__heading">Link</p>
                 <ul class="footer__links">
-                    <li class="footer__links-item"><RouterLink class="footer__link" active-class="footer__link--active" :to="{name:'Om skolen'}">Om skolen</RouterLink></li>
-                    <li class="footer__links-item"><RouterLink class="footer__link" active-class="footer__link--active" :to="{name:'Presse'}">Presse</RouterLink></li>
-                    <li class="footer__links-item"><RouterLink class="footer__link" active-class="footer__link--active" :to="{name:'Gamle elever'}">Gamle elever</RouterLink></li>
-                    <li class="footer__links-item"><RouterLink class="footer__link" active-class="footer__link--active" :to="{name:'Livet på Broby'}">Livet på Broby</RouterLink></li>
-                    <li class="footer__links-item"><RouterLink class="footer__link" active-class="footer__link--active" :to="{name:'Sportsfag'}">Sportsfag</RouterLink></li>
-                    <li class="footer__links-item"><RouterLink class="footer__link" active-class="footer__link--active" :to="{name:'Ny elev'}">Ny elev</RouterLink></li>
-                    <li class="footer__links-item"><RouterLink class="footer__link" active-class="footer__link--active" :to="{name:'Kontakt'}">Kontakt</RouterLink></li>
-                    <li class="footer__links-item"><RouterLink class="footer__link" active-class="footer__link--active" :to="{name:'Infoskærme'}">Infoskærme</RouterLink></li>
-                    <li class="footer__links-item"><RouterLink class="footer__link" active-class="footer__link--active" :to="{name:'Handelsbetingelser'}">Handelsbetingelser</RouterLink></li>
+                    <li class="footer__links-item"><RouterLink class="footer__link" active-class="footer__link--active" :to="{name:'home'}">Om skolen</RouterLink></li>
+                    <li class="footer__links-item"><RouterLink class="footer__link" active-class="footer__link--active" :to="{name:'home'}">Presse</RouterLink></li>
+                    <li class="footer__links-item"><RouterLink class="footer__link" active-class="footer__link--active" :to="{name:'home'}">Gamle elever</RouterLink></li>
+                    <li class="footer__links-item"><RouterLink class="footer__link" active-class="footer__link--active" :to="{name:'home'}">Livet på Broby</RouterLink></li>
+                    <li class="footer__links-item"><RouterLink class="footer__link" active-class="footer__link--active" :to="{name:'home'}">Sportsfag</RouterLink></li>
+                    <li class="footer__links-item"><RouterLink class="footer__link" active-class="footer__link--active" :to="{name:'home'}">Ny elev</RouterLink></li>
+                    <li class="footer__links-item"><RouterLink class="footer__link" active-class="footer__link--active" :to="{name:'home'}">Kontakt</RouterLink></li>
+                    <li class="footer__links-item"><RouterLink class="footer__link" active-class="footer__link--active" :to="{name:'home'}">Infoskærme</RouterLink></li>
+                    <li class="footer__links-item"><RouterLink class="footer__link" active-class="footer__link--active" :to="{name:'home'}">Handelsbetingelser</RouterLink></li>
                     <li class="footer__links-item">
                         <a class="footer__link footer__link--external" href="https://broby.viggo.dk/Basic/Account/Login?returnUrl=%2F" target="_blank" rel="noopener noreferrer" aria-label="Gå til Viggo (åbner i nyt vindue)">Gå til Viggo</a>
                     </li>
@@ -79,11 +79,11 @@
 
                 <p id="footer-about-heading" class="footer__heading">Efterskolen med muligheder</p>
                 <p class="footer__text">Vi vil være en efterskole, der giver dig rigtig mange muligheder for at vælge mellem vores mange valgfag. Du har mulighed for at vælge mindst tre forskellige valgfag om ugen.
-                    <RouterLink class="footer__text-link" :to="{name:''}">Fodbold</RouterLink>, <RouterLink class="footer__text-link" :to="{name:''}">Spring</RouterLink>, <RouterLink class="footer__text-link" :to="{name:''}">pigefodbold</RouterLink>, <RouterLink class="footer__text-link" :to="{name:''}">badminton</RouterLink>,
-                    <RouterLink class="footer__text-link" :to="{name:''}">beachvolley</RouterLink>, <RouterLink class="footer__text-link" :to="{name:''}">dans</RouterLink>, <RouterLink class="footer__text-link" :to="{name:''}">madlavning</RouterLink>, <RouterLink class="footer__text-link" :to="{name:''}">fitness</RouterLink>,
-                    <RouterLink class="footer__text-link" :to="{name:''}">håndbold</RouterLink>, <RouterLink class="footer__text-link" :to="{name:''}">løb</RouterLink>, <RouterLink class="footer__text-link" :to="{name:''}">kajak</RouterLink>, <RouterLink class="footer__text-link" :to="{name:''}">surf og kite</RouterLink>,
-                    <RouterLink class="footer__text-link" :to="{name:''}">mountainbike</RouterLink>, <RouterLink class="footer__text-link" :to="{name:''}">musik</RouterLink>, <RouterLink class="footer__text-link" :to="{name:''}">crossfit</RouterLink>, <RouterLink class="footer__text-link" :to="{name:''}">spinning</RouterLink>,
-                    <RouterLink class="footer__text-link" :to="{name:''}">styrketræning</RouterLink> og <RouterLink class="footer__text-link" :to="{name:''}">svømning</RouterLink>. 
+                    <RouterLink class="footer__text-link" :to="{name:'home'}">Fodbold</RouterLink>, <RouterLink class="footer__text-link" :to="{name:'home'}">spring</RouterLink>, <RouterLink class="footer__text-link" :to="{name:'home'}">pigefodbold</RouterLink>, <RouterLink class="footer__text-link" :to="{name:'home'}">badminton</RouterLink>,
+                    <RouterLink class="footer__text-link" :to="{name:'home'}">beachvolley</RouterLink>, <RouterLink class="footer__text-link" :to="{name:'home'}">dans</RouterLink>, <RouterLink class="footer__text-link" :to="{name:'home'}">madlavning</RouterLink>, <RouterLink class="footer__text-link" :to="{name:'home'}">fitness</RouterLink>,
+                    <RouterLink class="footer__text-link" :to="{name:'home'}">håndbold</RouterLink>, <RouterLink class="footer__text-link" :to="{name:'home'}">løb</RouterLink>, <RouterLink class="footer__text-link" :to="{name:'home'}">kajak</RouterLink>, <RouterLink class="footer__text-link" :to="{name:'home'}">surf og kite</RouterLink>,
+                    <RouterLink class="footer__text-link" :to="{name:'home'}">mountainbike</RouterLink>, <RouterLink class="footer__text-link" :to="{name:'home'}">musik</RouterLink>, <RouterLink class="footer__text-link" :to="{name:'home'}">crossfit</RouterLink>, <RouterLink class="footer__text-link" :to="{name:'home'}">spinning</RouterLink>,
+                    <RouterLink class="footer__text-link" :to="{name:'home'}">styrketræning</RouterLink> og <RouterLink class="footer__text-link" :to="{name:'home'}">svømning</RouterLink>. 
                 </p>
                 <p class="footer__text">Er du sporty og vil have mange valg, så er Broby Sportsefterskole lige dig.</p>
                 <img class="footer__script" src="../assets/footer/vi-ses-paa-broby.webp" alt="Vi ses på Broby">

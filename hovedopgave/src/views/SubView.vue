@@ -1,0 +1,15 @@
+<script setup>
+import Hero from '../components/sub-page/Hero.vue'
+import About from '../components/sub-page/FoodCommunity.vue'
+import Values from '../components/sub-page/WhatWeEat.vue'
+import Favorites from '../components/sub-page/StudentFavorites.vue'
+import KitchenDuty from '../components/sub-page/KitchenDuty.vue'
+</script>
+
+<template>
+    <Hero />
+    <About />
+    <Values />
+    <Favorites />
+    <KitchenDuty />
+</template>

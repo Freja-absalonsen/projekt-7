@@ -45,6 +45,7 @@ p,a{
     font-family: f.$font-primary;
     font-weight: f.$font-weight-regular;
     text-decoration: none;
+    color: c.$color-tertiary;
 }
 
 li{
@@ -61,7 +62,7 @@ li{
 /* HEADER */
 .header {
   background-color: c.$color-primary;
-  height: 64px;
+  height: 70px;
   position: sticky;
   top: 0;
   z-index: 9999;
@@ -76,7 +77,7 @@ li{
     z-index: 10000;
 
     img {
-      height: 30px;
+      height: 40px;
       display: block;
     }
   }
@@ -119,7 +120,7 @@ li{
 
   &__menu {
     background: c.$color-primary;
-    max-height: calc(100vh - 64px);
+    max-height: calc(100vh - 70px);
     overflow-y: auto;
     padding: 16px 0 32px;
 
@@ -133,13 +134,16 @@ li{
       pointer-events: auto;
     }
 
-    ul {
+    > ul {
       list-style: none;
       padding: 0;
     }
   }
 
   &__item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     width: 100%;
     padding: 12px 32px;
     background: none;
@@ -160,7 +164,57 @@ li{
     color: c.$color-quinary;
   }
 
+  &__icon {
+    width: 7px;
+    height: auto;
+  }
+
+  &__sport-icon {
+    width: auto;
+    height: 16px;
+    margin-right: 8px;
+  }
+
+  &__cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 56px;
+    margin-top: 12px;
+    background: c.$color-quinary;
+    width: 100%;
+    color: #fff;
+    font-weight: f.$font-weight-semibold;
+    text-align: center;
+
+    &:hover {
+      filter: brightness(0.9);
+    }
+  }
+
+  &__image {
+    display: none;
+  }
+
   &__submenu {
+    display: none;
+    list-style: none;
+    padding: 0;
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    a {
+      display: flex;
+      align-items: center;
+    }
+
+    &--open {
+      display: block;
+    }
+
     li {
       padding: 6px 32px;
       font-weight: f.$font-weight-regular;
@@ -171,11 +225,11 @@ li{
     }
   }
 
-
   @media (min-width: 900px) {
     display: flex;
     align-items: center;
     background: none;
+    height: 95px;
 
     &__button {
       display: none;
@@ -185,7 +239,6 @@ li{
       position: static;
       flex: 1;
       width: auto;
-      padding-right: 20px;
       overflow: visible;
       pointer-events: auto;
     }
@@ -198,9 +251,17 @@ li{
       transform: none;
       visibility: visible;
 
-      >ul {
+      > ul {
         display: flex;
         justify-content: flex-end;
+      }
+    }
+
+    &__logo{
+      height: 100%;
+      img{
+        height: 57px;
+        width: auto;
       }
     }
 
@@ -208,6 +269,72 @@ li{
       width: auto;
       height: 64px;
       padding: 0 16px;
+    }
+
+    &__icon {
+      margin-left: 8px;
+    }
+
+    &__cta {
+      min-height: 84px;          
+      margin-top: 0;             
+    }
+
+    li:hover > .header__submenu {
+      display: flex;
+    }
+
+    &__submenu {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      gap: 48px;
+      padding: 32px 40px;
+      background: c.$color-primary;
+
+      &--open {
+        display: none;
+      }
+
+      li {
+        padding: 4px 0;
+      }
+
+      > li {
+        flex: 1;                 
+        min-width: 0;            
+      }
+
+      > .header__image {
+        display: block;
+
+        img {
+          display: block;
+          width: 100%;
+          height: 200px;
+          object-fit: cover;
+        }
+      }
+
+      > .header__cta-list {
+        display: flex;
+        flex-direction: column;
+        gap: 36px;
+        padding: 0;
+      }
+
+      &--plain {
+        left: auto;
+        width: 250px;
+        padding: 24px 32px;
+        flex-direction: column;
+        gap: 0;
+      }
+
+      &--right {
+        right: 20px;
+      }
     }
   }
 }
@@ -236,6 +363,7 @@ li{
     letter-spacing: 3px;
     line-height: 1.7;
     margin-bottom: 10px;
+    color: c.$color-primary;
   }
 
   &__contact{
@@ -304,6 +432,7 @@ li{
     display: flex;
     flex-direction: column;
     gap: 12px;
+
   }
 
   &__links-item{
@@ -329,6 +458,7 @@ li{
   }
 
   &__link{
+    color: c.$color-primary;
     font-family: f.$font-primary;
     transition: color 0.3s ease;
     &:hover{
@@ -360,6 +490,7 @@ li{
     width: 100%;
     margin: 0 0 20px;
     font-size: f.$font-size-p;
+    color: c.$color-primary;
   }
 
   &__text-link{
@@ -394,6 +525,7 @@ li{
   &__copyright{
     margin: 0;
     line-height: 1.6;
+    color: c.$color-primary;
   }
 
   &__payments{
