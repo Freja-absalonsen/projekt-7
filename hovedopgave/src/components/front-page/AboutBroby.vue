@@ -1,3 +1,5 @@
+<!-- Hentet inspiration https://www.w3schools.com/howto/howto_js_accordion.asp -->
+
 <script setup>
 import { ref } from 'vue';
 import { RouterLink } from 'vue-router'
@@ -21,7 +23,7 @@ const accordionItems =[
     {
         title: 'En dag på Broby',
         content: 'Du kan ikke gemme dig under fjerene hele formiddagen. Vi finder træningstøjet frem, før klokken slår syv og går sammen i al slags vejr. Morgenuft er en tradition, de fleste elever lærer at holde af. Vinden blæser liv i dine trætte øjne og forbereder hjernecellerne på dagens kamp.',
-        link: 'en-dag-paa-broby'
+        link: '/en-dag-paa-broby'
     },
     {
         title: 'Maden på Broby',

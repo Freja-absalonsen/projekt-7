@@ -7,7 +7,7 @@ import EverydayLife from '../components/front-page/EverydayLife.vue'
 
 <template>
     <Hero />
-    <About />
     <Sport />
     <EverydayLife />
+    <About />
 </template>
