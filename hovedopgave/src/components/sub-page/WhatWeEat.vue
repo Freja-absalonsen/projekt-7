@@ -1,4 +1,6 @@
-<script>
+<script setup>
+import { ref } from 'vue'
+const open = ref(false)
 </script>
 
 <template>
@@ -14,8 +16,25 @@
             </p>
             <p>
                 Og bare rolig, der er også plads til dig, der elsker en god bøf, og dig, der helst holder dig til det veganske. 
+                Hver dag får du 3 hovedmåltider og 3 mellemmåltider, så du er godt tanket op fra morgen til aften. 
                 Hos os handler det nemlig om, at alle skal kunne gå glade og mætte fra bordet!
             </p>
+            <div class="food__accordion">
+                <button class="food__accordion-button" :aria-expanded="open" @click="open = !open">
+                    <p>Se forslag på ugens menu</p>
+                    <span class="food__accordion-icon">
+                        <img v-show="!open" src="../../assets/icon/accordion-plus.svg" alt="">
+                        <img v-show="open" src="../../assets/icon/accordion-minus.svg" alt="">
+                    </span>
+                </button>
+                <div class="food__accordion-panel" :class="{ open }">
+                    <div class="food__accordion-content">
+                        <a class="food__pdf" href="" target="_blank" rel="noopener">
+                            Se et eksempel på ugens menu (PDF)
+                        </a>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 </template>

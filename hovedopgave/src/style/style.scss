@@ -23,14 +23,13 @@ h1{
     font-size: f.$font-size-h1;
     font-family: f.$font-secondary;
     font-weight: f.$font-weight-semibold;
-    margin: 15px;
 }
 
 h2{
     font-size: f.$font-size-h2;
     font-family: f.$font-secondary;
     font-weight: f.$font-weight-semibold;
-    margin: 10px;
+    margin-bottom: 10px;
 }
 
 h3{
@@ -46,6 +45,10 @@ p,a{
     font-weight: f.$font-weight-regular;
     text-decoration: none;
     color: c.$color-tertiary;
+}
+
+p{
+  margin-bottom: 15px;
 }
 
 li{
@@ -376,6 +379,68 @@ li{
   @media (min-width: 900px){
     h1 {
       font-size: f.$font-size-h1-desktop;
+    }
+  }
+}
+
+.food{
+  &__text{
+    background-color: c.$color-quaternary; 
+    padding: 3% 8% 3% 6%;
+  }
+
+  &__accordion {
+    margin-top: 96px;
+    width: 100%;
+  }
+
+  &__accordion-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+  }
+  &__accordion-panel {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.35s ease;
+    &.open {
+        grid-template-rows: 1fr;
+    }
+  }
+  &__accordion-content {
+    overflow: hidden;
+    min-height: 0;
+  }
+  &__pdf {
+    display: inline-block;
+    margin-top: 24px;
+    color: #000;
+    font-size: 18px;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    &:hover {
+        opacity: 0.5;
+    }
+  }
+
+  @media (min-width: 900px){
+    display: flex;
+    &__video{
+      width: 50%;
+    }
+    &__text{
+      width: 50%;
+      h2{
+        font-size: f.$font-size-h2-desktop;
+      }
+      p{
+        font-size: f.$font-size-p-desktop;
+      }
     }
   }
 }
