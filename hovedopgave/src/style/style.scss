@@ -967,3 +967,141 @@ li{
     }
   }
 }
+
+.food-section{
+  background: linear-gradient(
+    to right,
+    c.$color-primary 0%,
+    c.$color-primary 76%,
+    c.$color-secondary 76%,
+    c.$color-secondary 100%
+  );
+
+  padding: 128px 0;
+
+  &__container{
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 0 80px;
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    align-items: center;
+    gap: 64px;
+  }
+
+  &__content{
+    max-width: 700px;
+  }
+
+  &__title{
+    font-size: f.$font-size-h2-desktop;
+    font-family: f.$font-secondary;
+    line-height: 1.4;
+    margin-bottom: 32px;
+  }
+
+  &__text{
+    font-size: f.$font-size-p-desktop;
+    font-family: f.$font-primary;
+    line-height: 1.4;
+
+    p + p {
+      margin-top: 32px;
+    }
+  }
+
+  &_figure{
+    margin: 0;
+    width: 100%;
+  }
+
+  &__image{
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+  }
+
+  @media (max-width: 1024px){
+    padding: 64px 0;
+    background: c.$color-secondary;
+
+    &__container{
+      grid-template-columns: 1fr;
+      gap: 32px;
+      padding: 0 32px;
+      background: c.$color-primary;
+    }
+
+    &__content{
+      max-width: none;
+    }
+
+    /*&__title{
+      font-size: f.$font-size-h2;
+    }
+
+    &__text{
+      font-size: f.$font-size-p;
+    }*/
+
+    &__figure{
+      width: 100%;
+    }
+  }
+
+  @media (max-width: 640px){
+    padding: 0;
+    background: c.$color-secondary;
+
+    &__container{
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+
+      margin: 136px 24px 0;
+      padding: 0 56px 40px;
+      background: c.$color-primary;
+    }
+
+    &__figure{
+      order: -1;
+      position: relative;
+      width: 100%;
+      transform: translateY(-78px);
+      margin-bottom: -78px;
+      margin-top: 25px;
+    }
+
+    &__image{
+      display: block;
+      width: 100%;
+      aspect-ratio: 16/9;
+      object-fit: cover;
+    }
+
+    &__content{
+      width: 100%;
+    }
+
+    &__title{
+      font-size: f.$font-size-h2;
+      text-align: center;
+      line-height: 1.4;
+      margin-bottom: 32px;
+      margin-top: 25px;
+    }
+
+    &__text{
+      font-size: f.$font-size-p;
+      line-height: 1.4;
+
+      p + p{
+        margin-top: 32px;
+      }
+    }
+
+  }
+
+}
