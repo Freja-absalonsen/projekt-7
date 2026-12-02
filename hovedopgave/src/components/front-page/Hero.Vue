@@ -1,15 +1,48 @@
-<script>
+<!--Inspiration til media querie: https://www.w3schools.com/jsref/met_win_matchmedia.asp -->
+<script setup>
+import { ref } from 'vue'
+
+const mediaQuery = window.matchMedia('(min-width: 900px)')
+
+const isDesktop = ref(mediaQuery.matches)
+
+mediaQuery.addEventListener('change', () => {
+    isDesktop.value = mediaQuery.matches
+})
+
+const scrollToIntro = () => {
+    console.log('klik')
+    document.getElementById('intro')?.scrollIntoView({ behavior: 'smooth' })
+}
 </script>
 
 <template>
-    <section>
-        <iframe 
-            src="https://www.youtube.com/watch?v=3oM8RSk_vS4&t=2s" 
-            title="Introfilm om Broby Sportsefterskole" 
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen
-            loading="lazy">
-        </iframe>
+    <section class="hero">
+        <div class="hero__content">
+           <video
+                v-if="isDesktop"
+                class="hero__media"
+                src="../../assets/hero-video.mp4"
+                poster="../../assets/hero-mobile.jpg"
+                autoplay
+                muted
+                loop
+                playsinline>
+            </video>
+            <img v-else class="hero__media" src="../../assets/hero-mobile.jpg" alt="">
+            <div class="hero__overlay"></div>
+            <div class="hero__text">
+                <h1>For os, der elsker sport.</h1>
+                <button class="hero__button" type="button" @click="scrollToIntro">
+                    <img src="../../assets/icon/youtube-play.svg">
+                    <span>Se vores profilfilm</span>
+                </button>
+            </div>
+            <img v-if="isDesktop" class="hero__arrow" src="../../assets/icon/frontpage-arrow.svg">
+        </div>
+        <div class="hero__box">
+            <h2>BESØGSAFTEN 9. DECEMBER</h2>
+            <h2>TILMELD DIG HER</h2>
+        </div>
     </section> 
 </template>

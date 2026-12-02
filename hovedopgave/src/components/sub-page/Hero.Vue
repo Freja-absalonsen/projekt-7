@@ -1,6 +1,6 @@
 <template>
     <section class="hero">
-        <img src="../../assets/hero.png">
-        <h1>Maden på Broby</h1>
+        <img class="hero__image" src="../../assets/hero.png">
+        <h1 class="hero__text">Maden på Broby</h1>
     </section>
 </template>

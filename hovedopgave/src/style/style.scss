@@ -3,48 +3,48 @@
 @use 'mixins' as m;
 
 *{
-    margin: 0%;
-    box-sizing: border-box;
+  margin: 0%;
+  box-sizing: border-box;
 }
 
 body{
-    height: 100%;
-    overflow-x: hidden;
-  background-color: purple;
+  height: 100%;
+  overflow-x: hidden;
+  background-color: c.$color-secondary
 }
 
 
 main {
-    flex: 1; 
-    width: 100%;
+  flex: 1; 
+  width: 100%;
 }
 
 h1{
-    font-size: f.$font-size-h1;
-    font-family: f.$font-secondary;
-    font-weight: f.$font-weight-semibold;
+  font-size: f.$font-size-h1;
+  font-family: f.$font-secondary;
+  font-weight: f.$font-weight-semibold;
 }
 
 h2{
-    font-size: f.$font-size-h2;
-    font-family: f.$font-secondary;
-    font-weight: f.$font-weight-semibold;
-    margin-bottom: 10px;
+  font-size: f.$font-size-h2;
+  font-family: f.$font-secondary;
+  font-weight: f.$font-weight-semibold;
+  margin-bottom: 10px;
 }
 
 h3{
-    font-size: f.$font-size-h3;
-    font-family: f.$font-secondary;
-    font-weight: f.$font-weight-regular;
-    margin: 5px;
+  font-size: f.$font-size-h3;
+  font-family: f.$font-secondary;
+  font-weight: f.$font-weight-regular;
+  margin: 5px;
 }
 
 p,a{
-    font-size: f.$font-size-p;
-    font-family: f.$font-primary;
-    font-weight: f.$font-weight-regular;
-    text-decoration: none;
-    color: c.$color-tertiary;
+  font-size: f.$font-size-p;
+  font-family: f.$font-primary;
+  font-weight: f.$font-weight-regular;
+  text-decoration: none;
+  color: c.$color-tertiary;
 }
 
 p{
@@ -360,25 +360,101 @@ li{
 .hero {
   position: relative;
 
-  img {
+   &__content {
+    position: relative;
+  }
+
+  &__media {
+    display: block;
+    width: 100%;
+    height: 60vh;
+    object-fit: cover;
+  }
+
+  &__image {
     display: block;
     width: 100%;
   }
 
-  h1{
+  &__overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(c.$color-senary, 0.3);
+  }
+
+  &__text {
     position: absolute;
     inset: 0;
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    text-align: center;
+    gap: 8px;
     color: c.$color-primary;
     font-size: f.$font-size-h1;
+  }
+
+  h1 {
+      color: c.$color-primary;
+      font-size: 40px;
+    }
+
+  &__button {
+    pointer-events: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background-color: c.$color-septenary;
+    border: none;
+    border-radius: 4px;
+    color: c.$color-primary;
+    font-size: f.$font-size-h3;
+    font-family: f.$font-secondary;
+    cursor: pointer;
+
+    img {
+      width: 24px;
+      height: auto;
+    }
+  }
+
+  &__arrow {
+    position: absolute;
+    bottom: 5%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 49px;
+    height: auto;
+  }
+
+  &__box{
+    background-color: c.$color-quaternary;
+    text-align: center;
+    padding: 20px 0px;
+
+    h2{
+      color: c.$color-primary;
+      font-size: f.$font-size-h2;
+      font-weight: f.$font-weight-semibold;
+      margin: 0px;
+    }
   }
 
   @media (min-width: 900px){
     h1 {
       font-size: f.$font-size-h1-desktop;
+    }
+
+    h2{
+      color: c.$color-primary;
+      font-size: f.$font-size-h2-desktop;
+      font-weight: f.$font-weight-semibold;
+    }
+
+    &__media{
+      height: 100vh;
+      object-fit: cover;
     }
   }
 }

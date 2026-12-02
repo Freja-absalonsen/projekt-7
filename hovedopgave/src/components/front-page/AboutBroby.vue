@@ -62,7 +62,8 @@ function toggleAccordion(index){
 
             <div class="broby-section__video-wrapper">
                 <iframe 
-                    src="https://www.youtube.com/watch?v=3oM8RSk_vS4&t=2s" 
+                    id="intro"
+                    src="https://www.youtube.com/embed/3oM8RSk_vS4?start=2"
                     title="Introfilm om Broby Sportsefterskole" 
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     referrerpolicy="strict-origin-when-cross-origin"
