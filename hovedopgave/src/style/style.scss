@@ -459,6 +459,46 @@ li{
   }
 }
 
+.life{
+  &__heading{
+    font-weight: f.$font-weight-semibold;
+    margin-bottom: 30px;
+  } 
+
+  &__text{
+    margin-bottom: 30px;
+  }
+
+  &__button{
+    background-color: c.$color-secondary;
+    border: none;
+    padding: 15px 30px;
+
+    span{
+      font-family: f.$font-primary;
+      font-size: f.$font-size-h3;
+      font-weight: f.$font-weight-semibold;
+    }
+  }
+
+  @media (min-width: 900px){
+    background: linear-gradient(to left, #FFFFFF 0%, #FFFFFF 70%, #F1F1F1 70%, #F1F1F1 100%);
+
+    &__content{
+        margin-left: 31%;
+    }
+
+    &__heading{
+      font-size: f.$font-size-h2-desktop;
+      margin-bottom: 3.735%;
+    }
+
+    &__text{
+      margin-bottom: 3.735%;
+    }
+  }
+}
+
 .food{
   &__text{
     background-color: c.$color-quaternary; 
