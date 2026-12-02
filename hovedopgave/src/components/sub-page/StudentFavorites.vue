@@ -126,15 +126,11 @@ function toggleAccordion(){
                         </section>
                     </div>
 
-                    <div class="recipe-card__accordion" :id="`recipe-panel-${currentIndex}`">
-                        <div v-if="isExpanded">
-                            <section class="recipe-card__full-method">
-                                <h4 class="recipe-card__subtitle">Hele fremgangsmåden</h4>
-                                <ol class="recipe-card__list">
-                                    <li v-for="(step, index) in currentRecipe().steps" :key="index">{{ step }}</li>
-                                </ol>
-                            </section>
-                        </div>
+                    <div v-if="isExpanded" class="recipe-card__accordion" :id="`recipe-panel-${currentIndex}`">
+                        <ol class="recipe-card__list recipe-card__list--remaining" start="4">
+                            <li v-for="(step, index) in currentRecipe().steps.slice(3)" :key="index">{{ step }}</li>
+                        </ol>
+                        
                     </div>
 
                     <button class="recipe-card__toggle" type="button" :aria-expanded="isExpanded" :aria-controls="`recipe-panel-${currentIndex}`" @click="toggleAccordion">{{ isExpanded ? 'Vis mindre' : 'Se hele opskriften' }}</button>
