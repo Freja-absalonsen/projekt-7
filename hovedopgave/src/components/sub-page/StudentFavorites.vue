@@ -2,10 +2,13 @@
 <script setup>
 import {ref} from 'vue'
 
+import aebleImg from '../../assets/img/appel.webp'
+import cookiesImg from '../../assets/img/cookies.webp'
+
 const recipes = [
     {
     title: 'Chokolade cookies',
-    image:'',
+    image: cookiesImg,
     imageAlt:'Cookies med chokoladestykker',
     ingredients:[
         '150 g smør, stuetemperatur',
@@ -13,6 +16,7 @@ const recipes = [
         '100 g brun farin',
         '1 æg',
         '200 g hvedemel',
+        '1/2 tsk bagepulver',
         '1 tsk vaniljesukker',
         '1/2 tsk flagesalt',
         '100 g mørk chokolade'
@@ -28,7 +32,7 @@ const recipes = [
     },
     {
     title: 'Glaserede æbler med kokos',
-    image:'',
+    image: aebleImg,
     imageAlt:'Glaserede æbler med kokos',
     ingredients:[
         '6 faste røde æbler',
@@ -41,9 +45,9 @@ const recipes = [
     ],
     steps: [
         'Vask æblerne, fjern stilk og blomst, og tør dem helt. Stik en pind godt ind i hvert æble.',
-        'Kom sukker, vand, glukosesirup og æblecidereddike i en gryde. Varm op og rør, til sukkeret er opløst.',
+        'Kom sukker, vand og glukosesirup i en gryde. Varm op og rør, til sukkeret er opløst.',
         'Lad det koge ved middel varme til ca. 150-152 grader. Rør evt. rød farve i til sidst.',
-        'Vip gryden let, og dyp hvert æble i den varme masse, så det dækkes jævnt. Drys straks med kokomel, før lagen stivner.',
+        'Vip gryden let, og dyp hvert æble i den varme masse, så det dækkes jævnt. Drys straks med kokosmel, før lagen stivner.',
         'Sæt æblerne på bagepapiret, til overtrækket er helt hårdt.',
         'Spis dem helst samme dag - de bliver hurtigt bløde i køleskabet.'
     ]
@@ -85,7 +89,7 @@ function nextRecipe(){
 
 function previousRecipe(){
     currentIndex.value = 
-        (currentIndex.value - 1) % recipes.length
+        (currentIndex.value - 1 + recipes.length) % recipes.length
     isExpanded.value = false
 }
 
@@ -143,7 +147,7 @@ function toggleAccordion(){
                 <span aria-hidden="true">&lsaquo;</span>
             </button>
             <button class="recipe-carousel__arrow recipe-carousel__arrow--next" type="button" aria-label="Næste opskrift" @click="nextRecipe">
-                <span aria-hidden="true">&lsaquo;</span>
+                <span aria-hidden="true">&rsaquo;</span>
             </button>
         </div>
 

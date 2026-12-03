@@ -77,7 +77,7 @@ function toggleAccordion(index){
     </div>
 
     <div class="broby-section__image">
-        <img src="../../assets/forside-fodbold.webp" alt="To piger jagter en bold til fodboldtræning">
+        <img src="../../assets/img/forside-fodbold.webp" alt="To piger jagter en bold til fodboldtræning">
     </div>
 
    </section>
