@@ -412,6 +412,12 @@ li{
     font-size: f.$font-size-h3;
     font-family: f.$font-secondary;
     cursor: pointer;
+    transition: background-color 0.2s ease;
+
+
+    &:hover{
+      background-color: c.$color-quaternary;
+    }
 
     img {
       width: 24px;
@@ -893,15 +899,21 @@ li{
 .broby-section{
   display: grid;
   grid-template-columns: 1fr 1fr;
-  min-height: 600px;
+  
+  /*min-height: 600px;*/
+
+  position: relative;
+
+  
 
   &__content{
     background-color: c.$color-quaternary;
     padding: 48px 16%;
-
     display: flex;
     flex-direction: column;
     justify-content: center;
+    min-height: 0;
+    overflow-y: auto;
   }
 
   &__heading{
@@ -916,6 +928,8 @@ li{
 
   &__accordion-item{
     border: none;
+    font-size: f.$font-size-h4-desktop;
+    font-family: f.$font-primary;
   }
 
   &__accordion-button{
@@ -963,6 +977,8 @@ li{
 
   &__video-heading{
     font-weight: f.$font-weight-semibold;
+    font-size: f.$font-size-h3-desktop;
+    font-family: f.$font-secondary;
     margin: 0 0 12px;
   }
 
@@ -979,14 +995,19 @@ li{
   }
 
   &__image{
-    min-height: 100%;
+    position: relative;
+    align-self: start;
+    height: 100%;
+    min-height: 600px;
     overflow: hidden;
 
     img{
-      display: block;
+      position: absolute;
+      inset: 0;
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center top;
     }
   }
 
@@ -1024,12 +1045,14 @@ li{
   }
 
   @media (max-width: 640px){
-    .broby-section{
-      grid-template-columns: 1fr;
-    }
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
 
     &__content{
+      grid-row: 1;
+      grid-column: 1;
       padding: 35px 6%;
+      overflow: visible;
     }
 
     &__heading{
@@ -1043,9 +1066,11 @@ li{
     }
 
     &__accordion-panel{
-      font-size: f.$font-size-p;
-      font-family: f.$font-primary;
       line-height: 1.6;
+      p{
+        font-size: f.$font-size-p;
+        font-family: f.$font-primary;
+      }
     }
 
     &__read-more{
@@ -1059,7 +1084,7 @@ li{
     }
 
     &__video-heading{
-      font-size: f.$font-size-h2;
+      font-size: f.$font-size-h3;
     }
 
     &__video-wrapper{
@@ -1070,15 +1095,20 @@ li{
         width: 100%;
         height: 100%;
       }
+    }
 
-      &__image{
-        min-height: 300px;
-
-        img{
-          width: 100%;
-          height: 100%;
-          object-fit: cover;
-        }
+    &__image{
+      width: 100%;
+      height: 300px;
+      min-height: 300px;
+      grid-column: 1;
+      grid-row: 2;
+      
+      img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center top;
       }
     }
   }
