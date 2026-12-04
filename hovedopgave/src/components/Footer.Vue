@@ -1,7 +1,7 @@
 <template>
     <footer class="footer">
         <div class="footer__content">
-            <!-- Kolonne 1: Kontakt -->
+            
             <section class="footer__column" aria-labelledby="footer-contact-heading" role="region">
                 <p id="footer-contact-heading" class="footer__heading">Broby Sportsefterskole</p>
 
@@ -52,7 +52,7 @@
                 </ul>
             </section>
 
-            <!-- Kolonne 2: links -->
+            
             <nav class="footer__column" aria-labelledby="footer-link-heading">
                 <p id="footer-link-heading" class="footer__heading">Link</p>
                 <ul class="footer__links">
@@ -71,10 +71,10 @@
                 </ul>
             </nav>
 
-            <!-- Kolonne 3: Om skolen -->
+           
             <section class="footer__column footer__column--about" aria-labelledby="footer-about-heading" role="region">
                 <RouterLink class="footer__logo" :to="{name: 'home'}" aria-label="Broby Sportsefterskole - gå til forside">
-                    <img class="footer__logo-image" src="../assets/logo.png" alt="Broby Sportsefterskole logo">
+                    <img class="footer__logo-image" src="../assets/img/logo.png" alt="Broby Sportsefterskole logo">
                 </RouterLink>
 
                 <p id="footer-about-heading" class="footer__heading">Efterskolen med muligheder</p>
@@ -86,13 +86,13 @@
                     <RouterLink class="footer__text-link" :to="{name:'home'}">styrketræning</RouterLink> og <RouterLink class="footer__text-link" :to="{name:'home'}">svømning</RouterLink>. 
                 </p>
                 <p class="footer__text">Er du sporty og vil have mange valg, så er Broby Sportsefterskole lige dig.</p>
-                <img class="footer__script" src="../assets/footer/vi-ses-paa-broby.webp" alt="Vi ses på Broby">
+                <img class="footer__script" src="../assets/img/footer-broby.webp" alt="Vi ses på Broby">
             </section>
         </div>
 
         <div class="footer__bottom">
             <p class="footer__copyright">Copyright © Broby sportsefterskole | Designet af Powerpuff </p>
-            <img class="footer__payments" src="../assets/footer/cards.webp" alt="Vi modtager Dankort, Visa, Mastercard og Maestro">
+            <img class="footer__payments" src="../assets/img/footer-cards.webp" alt="Vi modtager Dankort, Visa, Mastercard og Maestro">
 
         </div>
 

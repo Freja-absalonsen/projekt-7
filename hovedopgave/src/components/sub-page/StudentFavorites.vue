@@ -4,6 +4,7 @@ import {ref} from 'vue'
 
 import aebleImg from '../../assets/img/appel.webp'
 import cookiesImg from '../../assets/img/cookies.webp'
+import burgerImg from '../../assets/img/flaskestegssandwich.webp'
 
 const recipes = [
     {
@@ -54,7 +55,7 @@ const recipes = [
     },
     {
     title: 'Flæskestegssandwich',
-    image:'',
+    image:burgerImg,
     imageAlt:'Flæskestegssandwich',
     ingredients:[
         '8 skiver flæskesteg med sprøde svær (ca. 800g tilberedet steg)',
