@@ -4,6 +4,7 @@ import About from '../components/sub-page/FoodCommunity.vue'
 import Values from '../components/sub-page/WhatWeEat.vue'
 import Favorites from '../components/sub-page/StudentFavorites.vue'
 import KitchenDuty from '../components/sub-page/KitchenDuty.vue'
+import SideButtons from '../components/SideButtons.vue'
 </script>
 
 <template>
@@ -12,4 +13,5 @@ import KitchenDuty from '../components/sub-page/KitchenDuty.vue'
     <Values />
     <Favorites />
     <KitchenDuty />
+    <SideButtons />
 </template>
