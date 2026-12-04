@@ -1,3 +1,6 @@
+<!--VI HAR IKKE KODET HELE FORSIDEN, DA DET IKKE HAR VÆRET VORES FOKUS. VI HAR KODET DEN DEL, 
+  DER GAV EN VIRKELIGHEDSNÆR OPLEVELSE AF SIDEN, FOR AT FÅ ET SAMMENLIGNELIGT SVAR PÅ BRUGERTESTNE-->
+
 <!--Inspiration til media querie: https://www.w3schools.com/jsref/met_win_matchmedia.asp -->
 <script setup>
 import { ref } from 'vue'
@@ -22,14 +25,14 @@ const scrollToIntro = () => {
            <video
                 v-if="isDesktop"
                 class="hero__media"
-                src="../../assets/hero-video.mp4"
-                poster="../../assets/hero-mobile.jpg"
+                src="../../assets//video/hero-video.mp4"
+                poster="../../assets/img/hero-mobile.jpg"
                 autoplay
                 muted
                 loop
                 playsinline>
             </video>
-            <img v-else class="hero__media" src="../../assets/hero-mobile.jpg" alt="">
+            <img v-else class="hero__media" src="../../assets/img/hero-mobile.jpg" alt="">
             <div class="hero__overlay"></div>
             <div class="hero__text">
                 <h1>For os, der elsker sport.</h1>
@@ -38,9 +41,11 @@ const scrollToIntro = () => {
                     <span>Se vores profilfilm</span>
                 </button>
             </div>
-            <img v-if="isDesktop" class="hero__arrow" src="../../assets/icon/frontpage-arrow.svg">
+            <a v-if="isDesktop" href="#hej" class="hero__link" aria-label="Gå videre">
+                <img class="hero__arrow" src="../../assets/icon/frontpage-arrow.svg" alt="">
+            </a>
         </div>
-        <div class="hero__box">
+        <div id="hej" class="hero__box">
             <h2>BESØGSAFTEN 9. DECEMBER</h2>
             <h2>TILMELD DIG HER</h2>
         </div>

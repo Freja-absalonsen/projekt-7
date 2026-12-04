@@ -7,10 +7,14 @@
   box-sizing: border-box;
 }
 
+html{
+  scroll-behavior: smooth;
+}
+
 body{
-  height: 100%;
+  min-height: 100vh;
   overflow-x: hidden;
-  background-color: c.$color-secondary
+  background-color: c.$color-secondary;
 }
 
 
@@ -438,6 +442,7 @@ li{
     background-color: c.$color-quaternary;
     text-align: center;
     padding: 20px 0px;
+    scroll-margin-top: 95px;
 
     h2{
       color: c.$color-primary;
@@ -465,7 +470,128 @@ li{
   }
 }
 
+// baggrundsstyling: https://www.w3schools.com/css/css3_gradients.asp
+.sports {
+  padding: 4% 60px 0px;
+  background:
+    linear-gradient(to left, #FFFFFF 0%, #FFFFFF 70%, transparent 70%, transparent 100%),
+    linear-gradient(to bottom, #FFFFFF 0%, #FFFFFF 70%, #F1F1F1 70%, #F1F1F1 100%);
+  h2{
+    font-size: f.$font-size-h2-desktop;
+    font-weight: f.$font-weight-semibold;
+    padding-top: 2%;
+  }
+
+  &__overlay{
+    position: absolute;
+    inset: 0;
+    background-color: rgba(c.$color-senary, 0.2);
+  }
+
+  &__content {
+    display: flex;
+    width: 100%;
+    margin: 24px 0;
+  }
+
+  &__ {
+    position: relative;
+    flex: 1 1 0;
+    height: 340px;
+    background-position: center;
+    background-size: cover;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+    transition: flex-grow 0.7s ease-out;
+
+    &.active {
+      flex-grow: 5;
+    }
+  }
+
+  &__card {
+    position: absolute;
+    inset: 0;
+    padding: 36px 44px;
+    color: c.$color-primary;
+    overflow: hidden;
+
+    h3 {
+      font-family: f.$font-primary;
+      font-weight: f.$font-weight-semibold;
+      font-size: f.$font-size-h3;
+    }
+
+    .active & {
+      background: linear-gradient(to right, rgba(c.$color-senary, 0.80) 10%, rgba(c.$color-senary, 0.30) 60%);
+    }
+  }
+
+  &__text {
+    width: 280px;
+    opacity: 0;
+    visibility: hidden;
+
+    .active & {
+      opacity: 1;
+      visibility: visible;
+      transition-delay: 0.4s;
+    }
+
+    p{
+      color: c.$color-primary;
+      font-size: f.$font-size-p;
+    }
+
+    a {
+      color: c.$color-primary;
+      font-weight: f.$font-weight-semibold;
+      text-decoration: none;
+    }
+  }
+
+  &__button {
+    display: block;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: 8%;
+    padding: 15px 30px;
+    background-color: c.$color-quinary;
+    color: c.$color-primary;
+    font-family: f.$font-primary;
+    font-size: f.$font-size-p;
+    font-weight: f.$font-weight-semibold;
+    text-decoration: none;
+    border: none;
+  }
+
+  @media (max-width: 768px) {
+    &__content {
+      flex-direction: column;
+      height: 720px;
+    }
+
+    &__ {
+      height: auto;
+    }
+
+    &__card {
+      padding: 16px 20px;
+    }
+
+    &__text {
+      width: auto;
+      max-width: 280px;
+    }
+  }
+}
+
+
 .life{
+  &__content{
+    padding-bottom: 80px;
+  }
+
   &__heading{
     font-weight: f.$font-weight-semibold;
     margin-bottom: 30px;
@@ -473,6 +599,7 @@ li{
 
   &__text{
     margin-bottom: 30px;
+    font-size: f.$font-size-p;
   }
 
   &__button{
@@ -482,16 +609,18 @@ li{
 
     span{
       font-family: f.$font-primary;
-      font-size: f.$font-size-h3;
+      font-size: f.$font-size-p;
       font-weight: f.$font-weight-semibold;
     }
   }
 
   @media (min-width: 900px){
     background: linear-gradient(to left, #FFFFFF 0%, #FFFFFF 70%, #F1F1F1 70%, #F1F1F1 100%);
+    padding-bottom: 4%;
 
     &__content{
         margin-left: 31%;
+        padding-bottom: 2%;
     }
 
     &__heading{
@@ -504,6 +633,7 @@ li{
     }
   }
 }
+
 
 .food{
   &__text{
@@ -564,6 +694,18 @@ li{
         font-size: f.$font-size-p-desktop;
       }
     }
+  }
+}
+
+.kitchen-duty{
+  padding: 0px 80px;
+
+  &__heading{
+    font-size: f.$font-size-h2-desktop;
+  }
+
+  &__text{
+    font-size: f.$font-size-p-desktop;
   }
 }
 

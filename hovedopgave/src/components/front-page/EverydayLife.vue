@@ -12,30 +12,3 @@
         </div>
     </section>
 </template>
-
-<style scoped lang="scss">
-@use '../../style/color' as c;
-@use '../../style/font' as f;
-    .life{
-        padding-bottom: 80px;
-
-        p{
-            font-size: f.$font-size-p;
-        }
-    }
-
-    .life__content{
-        padding-bottom: 30px;
-
-    }
-
-    @media (min-width: 900px){
-        .life{
-            padding-bottom: 4%;
-        }
-
-        .life__content{
-            padding-bottom: 2%;
-        }
-    }
-</style>
