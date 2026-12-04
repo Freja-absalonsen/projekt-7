@@ -1,12 +1,16 @@
 <template>
     <section class="kitchen-duty">
         <div class="kitchen-duty__content">
-            <video  
-                class="kitchen-duty__video"
-                poster=""
-                fetchpriority="high">
-                <source src="" type="video/mp4" alt="Kitchen duty.">
-            </video>
+        <iframe 
+            class="kitchen-duty__video"
+            id="intro"
+            src="https://www.youtube.com/embed/4vxTGDSfsEg"
+            title="Introfilm om Broby Sportsefterskole" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+            loading="lazy">
+        </iframe> 
             <h2 class="kitchen-duty__heading">Kom med i køkkenet – køkkentjans</h2>
             <div class="kitchen-duty__text">
                 <p>
