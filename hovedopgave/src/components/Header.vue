@@ -37,7 +37,7 @@ onUnmounted(() => {
   <header class="header" :class="{ scrolled }">
     <div class="header__logo">
       <RouterLink :to="{ name: 'home' }">
-        <img src="../assets/logo.png" alt="Logo." height="50" width="auto">
+        <img src="../assets/img/logo.png" alt="Broby Sportsefterskole Logo" height="50" width="auto">
       </RouterLink>
     </div>
 
@@ -61,12 +61,12 @@ onUnmounted(() => {
               Bliv elev
               <picture>
                 <source media="(min-width: 900px)" srcset="../assets/icon/pil.svg">
-                <img class="header__icon" src="../assets/icon/arrow.svg">
+                <img class="header__icon" src="../assets/icon/arrow.svg" alt="pil">
               </picture>
             </button>
             <ul :class="{ 'header__submenu--open': openItem === 'elev' }" class="header__submenu">
               <li class="header__image">
-                <img src="../assets/megamenu-img.webp" alt="">
+                <img src="../assets/img/megamenu-img.webp" alt="Elever der lægger inde i et fodbold mål og er glade">
               </li>
               <li>
                 <span class="header__heading">Nye elever</span>
@@ -101,60 +101,60 @@ onUnmounted(() => {
               Sportsfag
               <picture class="header__icon">
                 <source media="(min-width: 900px)" srcset="../assets/icon/pil.svg">
-                <img class="header__icon" src="../assets/icon/arrow.svg">
+                <img class="header__icon" src="../assets/icon/arrow.svg" alt="pil">
               </picture>
             </button>
             <ul :class="{ 'header__submenu--open': openItem === 'sport' }" class="header__submenu header__submenu--plain">
               <li><RouterLink :to="{ name: '' }" @click="toggle">
-                <img class="header__sport-icon" src="../assets/icon/fodbold.png" alt="">
+                <img class="header__sport-icon" src="../assets/icon/fodbold.png" alt="En fodbold">
                 Drengefodbold
               </RouterLink></li>
               <li><RouterLink :to="{ name: '' }" @click="toggle">
-                <img class="header__sport-icon" src="../assets/icon/fodbold.png" alt="">
+                <img class="header__sport-icon" src="../assets/icon/fodbold.png" alt="En fodbold">
                 Pigefodbold
               </RouterLink></li>
               <li><RouterLink :to="{ name: '' }" @click="toggle">
-                <img class="header__sport-icon" src="../assets/icon/handbold.png" alt="">
+                <img class="header__sport-icon" src="../assets/icon/handbold.png" alt="Håndboldspiller">
                 Håndbold
               </RouterLink></li>
               <li><RouterLink :to="{ name: '' }" @click="toggle">
-                <img class="header__sport-icon" src="../assets/icon/bike.png" alt="">
+                <img class="header__sport-icon" src="../assets/icon/bike.png" alt="En person der cykler">
                 Spinning
               </RouterLink></li>
               <li><RouterLink :to="{ name: '' }" @click="toggle">
-                <img class="header__sport-icon" src="../assets/icon/fitness.png" alt="">
+                <img class="header__sport-icon" src="../assets/icon/fitness.png" alt="En person der der løfter vægte">
                 Fitness
               </RouterLink></li>
               <li><RouterLink :to="{ name: '' }" @click="toggle">
-                <img class="header__sport-icon" src="../assets/icon/traening.png" alt="">
+                <img class="header__sport-icon" src="../assets/icon/traening.png" alt="En person der tager armbøjninger">
                 Styrketræning
               </RouterLink></li>
               <li><RouterLink :to="{ name: '' }" @click="toggle">
-                <img class="header__sport-icon" src="../assets/icon/svomning.png" alt="">
+                <img class="header__sport-icon" src="../assets/icon/svomning.png" alt="En person der svømmer">
                 Svømning
               </RouterLink></li>
               <li><RouterLink :to="{ name: '' }" @click="toggle">
-                <img class="header__sport-icon" src="../assets/icon/beachvolley.png" alt="">
+                <img class="header__sport-icon" src="../assets/icon/beachvolley.png" alt="En beachvolly">
                 Beachvolley
               </RouterLink></li>
               <li><RouterLink :to="{ name: '' }" @click="toggle">
-                <img class="header__sport-icon" src="../assets/icon/surf.png" alt="">
+                <img class="header__sport-icon" src="../assets/icon/surf.png" alt="En person der surfer">
                 Surf & Kite
               </RouterLink></li>
               <li><RouterLink :to="{ name: '' }" @click="toggle">
-                <img class="header__sport-icon" src="../assets/icon/gymnastik.png" alt="">
+                <img class="header__sport-icon" src="../assets/icon/gymnastik.png" alt="En person der hænger i ringe">
                 Gymnastik
               </RouterLink></li>
               <li><RouterLink :to="{ name: '' }" @click="toggle">
-                <img class="header__sport-icon" src="../assets/icon/bike.png" alt="">
+                <img class="header__sport-icon" src="../assets/icon/bike.png" alt="En person der cykler">
                 Mountainbike
               </RouterLink></li>
               <li><RouterLink :to="{ name: '' }" @click="toggle">
-                <img class="header__sport-icon" src="../assets/icon/spring.png" alt="">
+                <img class="header__sport-icon" src="../assets/icon/spring.png" alt="En person der springer">
                 Spring
               </RouterLink></li>
               <li><RouterLink :to="{ name: '' }" @click="toggle">
-                <img class="header__sport-icon" src="../assets/icon/dans.png" alt="">
+                <img class="header__sport-icon" src="../assets/icon/dans.png" alt="To personer der danser">
                 Dans
               </RouterLink></li>
             </ul>
@@ -165,12 +165,12 @@ onUnmounted(() => {
               Livet på Broby
               <picture class="header__icon">
                 <source media="(min-width: 900px)" srcset="../assets/icon/pil.svg">
-                <img class="header__icon" src="../assets/icon/arrow.svg">
+                <img class="header__icon" src="../assets/icon/arrow.svg" alt="Pil">
               </picture>
             </button>
             <ul :class="{ 'header__submenu--open': openItem === 'livet' }" class="header__submenu">
               <li class="header__image">
-                <img src="../assets/megamenu-img.webp" alt="">
+                <img src="../assets/img/megamenu-img.webp" alt="Elever der lægger inde i et fodbold mål og er glade">
               </li>
               <li>
                 <span class="header__heading">Dagligdagen</span>
@@ -200,7 +200,7 @@ onUnmounted(() => {
               Undervisning
               <picture class="header__icon">
                 <source media="(min-width: 900px)" srcset="../assets/icon/pil.svg">
-                <img class="header__icon" src="../assets/icon/arrow.svg">
+                <img class="header__icon" src="../assets/icon/arrow.svg" alt="Pil">
               </picture>
             </button>
             <ul :class="{ 'header__submenu--open': openItem === 'undervisning' }" class="header__submenu header__submenu--plain">
@@ -215,12 +215,12 @@ onUnmounted(() => {
               Om skolen
               <picture class="header__icon">
                 <source media="(min-width: 900px)" srcset="../assets/icon/pil.svg">
-                <img class="header__icon" src="../assets/icon/arrow.svg">
+                <img class="header__icon" src="../assets/icon/arrow.svg" alt="Pil">
               </picture>
             </button>
             <ul :class="{ 'header__submenu--open': openItem === 'skolen' }" class="header__submenu">
               <li class="header__image">
-                <img src="../assets/megamenu-img.webp" alt="">
+                <img src="../assets/img/megamenu-img.webp" alt="Elever der lægger inde i et fodbold mål og er glade">
               </li>
               <li>
                 <span class="header__heading">Om Broby Sportsefterskole</span>
@@ -261,7 +261,7 @@ onUnmounted(() => {
               Kontakt
               <picture class="header__icon">
                 <source media="(min-width: 900px)" srcset="../assets/icon/pil.svg">
-                <img class="header__icon" src="../assets/icon/arrow.svg">
+                <img class="header__icon" src="../assets/icon/arrow.svg" alt="Pil">
               </picture>
             </button>
             <ul :class="{ 'header__submenu--open': openItem === 'kontakt' }" class="header__submenu header__submenu--plain header__submenu--right">
