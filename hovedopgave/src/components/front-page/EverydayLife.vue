@@ -8,6 +8,7 @@
             </p>
             <button class="life__button">
                 <span>Læs mere</span>
+                <span class="life__button--arrow">&rsaquo;</span>
             </button>
         </div>
     </section>

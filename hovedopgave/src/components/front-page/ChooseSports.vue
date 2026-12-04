@@ -70,6 +70,7 @@ const activeIndex = ref(null)
 
     <button class="sports__button">
       <span>Se alle vores sportsfag</span>
+      <span class="sports__button--arrow">&rsaquo;</span>
     </button>
   </section>
 </template>

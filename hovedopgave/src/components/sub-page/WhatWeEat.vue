@@ -5,7 +5,16 @@ const open = ref(false)
 
 <template>
     <section class="food">
-        <video class="food__video"></video>
+        <iframe 
+            class="food__video"
+            id="intro"
+            src="https://www.youtube.com/embed/xpR_ZLN5068"
+            title="Introfilm om Broby Sportsefterskole" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+            loading="lazy">
+        </iframe> 
         <div class="food__text">
             <h2>Hvad spiser vi på Broby?</h2>
             <p>

@@ -378,6 +378,9 @@ li{
   &__image {
     display: block;
     width: 100%;
+    height: 60vh;
+    object-fit: cover;
+    object-position: center;
   }
 
   &__overlay {
@@ -551,6 +554,7 @@ li{
   }
 
   &__button {
+    position: relative;
     display: block;
     width: fit-content;
     margin-left: auto;
@@ -563,6 +567,24 @@ li{
     font-weight: f.$font-weight-semibold;
     text-decoration: none;
     border: none;
+    cursor: pointer;
+
+    &--arrow{
+      position: absolute;
+      right: 15px;
+      top: 25%;
+      visibility: hidden;
+      opacity: 0;
+      transform: translateX(-20px) scale(2);
+      transition: transform 0.3s ease-out, opacity 0.3s ease-in, visibility 0.3s;
+    }
+
+    &:hover .sports__button--arrow{
+      display: inline-block;
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(0) scale(2);
+    }
   }
 
   @media (max-width: 768px) {
@@ -588,6 +610,7 @@ li{
 
 
 .life{
+  position: relative;
   &__content{
     padding-bottom: 80px;
   }
@@ -603,16 +626,32 @@ li{
   }
 
   &__button{
+    position: relative;
     background-color: c.$color-secondary;
     border: none;
     padding: 15px 30px;
+    cursor: pointer;
+    font-family: f.$font-primary;
+    font-size: f.$font-size-p;
+    font-weight: f.$font-weight-semibold;
 
-    span{
-      font-family: f.$font-primary;
-      font-size: f.$font-size-p;
-      font-weight: f.$font-weight-semibold;
+    &--arrow{
+      position: absolute;
+      right: 15px;
+      top: 25%;
+      visibility: hidden;
+      opacity: 0;
+      transform: translateX(-20px) scale(2);
+      transition: transform 0.3s ease-out, opacity 0.3s ease-in, visibility 0.3s;
+    }
+    &:hover .life__button--arrow{
+      display: inline-block;
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(0) scale(2);
     }
   }
+  
 
   @media (min-width: 900px){
     background: linear-gradient(to left, #FFFFFF 0%, #FFFFFF 70%, #F1F1F1 70%, #F1F1F1 100%);
@@ -636,6 +675,12 @@ li{
 
 
 .food{
+  &__video{
+    width: 50%;
+    border: none;
+    aspect-ratio: 1/1;
+  }
+
   &__text{
     background-color: c.$color-quaternary; 
     padding: 3% 8% 3% 6%;
