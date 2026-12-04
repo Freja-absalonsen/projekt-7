@@ -746,8 +746,10 @@ li{
   padding: 0px 80px;
 
   &__video{
+    display: block;
+    margin: auto;
     border: none;
-    width: 100%;
+    width: 80%;
     aspect-ratio: 16/9;
   }
 
