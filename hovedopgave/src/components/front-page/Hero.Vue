@@ -20,7 +20,7 @@ const scrollToIntro = () => {
 </script>
 
 <template>
-    <section class="hero">
+    <section class="hero" aria-labelledby="hero-heading">
         <div class="hero__content">
            <video
                 v-if="isDesktop"
@@ -30,22 +30,25 @@ const scrollToIntro = () => {
                 autoplay
                 muted
                 loop
-                playsinline>
+                playsinline
+                aria-hidden="true"
+                tabindex="-1"
+                >
             </video>
-            <img v-else class="hero__media" src="../../assets/img/hero-mobile.jpg" alt="">
-            <div class="hero__overlay"></div>
+            <img v-else class="hero__media" src="../../assets/img/hero-mobile.jpg" alt="Gruppe drenge, der griner og kigger på et stykke papir">
+            <div class="hero__overlay" aria-hidden="true"></div>
             <div class="hero__text">
                 <h1>For os, der elsker sport.</h1>
-                <button class="hero__button" type="button" @click="scrollToIntro">
-                    <img src="../../assets/icon/youtube-play.svg">
+                <button class="hero__button" type="button" @click="scrollToIntro" aria-label="Se vores profilfilm">
+                    <img src="../../assets/icon/youtube-play.svg" alt="Youtube ikon" aria-hidden="true">
                     <span>Se vores profilfilm</span>
                 </button>
             </div>
-            <a v-if="isDesktop" href="#hej" class="hero__link" aria-label="Gå videre">
-                <img class="hero__arrow" src="../../assets/icon/frontpage-arrow.svg" alt="">
+            <a v-if="isDesktop" href="#hej" class="hero__link" aria-label="Scroll ned til besøgsinformation">
+                <img class="hero__arrow" src="../../assets/icon/frontpage-arrow.svg" alt="Pil der peger nedad" aria-hidden="true">
             </a>
         </div>
-        <div id="hej" class="hero__box">
+        <div id="hej" class="hero__box" aria-labelledby="visit-heading">
             <h2>BESØGSAFTEN 9. DECEMBER</h2>
             <h2>TILMELD DIG HER</h2>
         </div>

@@ -1,4 +1,4 @@
-<!-- Hentet inspiration https://www.w3schools.com/howto/howto_js_slideshow.asp -->
+<!-- Hentet inspiration fra  https://www.w3schools.com/howto/howto_js_slideshow.asp og https://www.w3schools.com/howto/howto_js_accordion.asp-->
 <script setup>
 import {ref} from 'vue'
 
@@ -113,29 +113,26 @@ function toggleAccordion(){
                 <div class="recipe-card__media">
                     <img class="recipe-card__image" :src="currentRecipe().image" :alt="currentRecipe().imageAlt">
                 </div>
+
                 <div class="recipe-card__content">
                     <h3 class="recipe-card__title">{{ currentRecipe().title }}</h3>
+                    
                     <div class="recipe-card__preview">
                         <section class="recipe-card__ingredients">
                             <h4 class="recipe-card__subtitle">Ingredienser</h4>
                             <ul class="recipe-card__list">
-                                <li v-for="ingredient in currentRecipe().ingredients" :key="ingredient">{{ ingredient }}</li>
+                                <li v-for="ingredient in currentRecipe().ingredients.slice(0, isExpanded ? currentRecipe().ingredients.length : 4)" :key="ingredient">{{ ingredient }}</li>
                             </ul>
+                            <span v-if="!isExpanded" class="recipe-card__ellipsis">...</span>
                         </section>
 
                         <section class="recipe-card__method">
                             <h4 class="recipe-card__subtitle">Fremgangsmåde</h4>
                             <ol class="recipe-card__list">
-                                <li v-for="step in currentRecipe().steps.slice(0, isExpanded ? currentRecipe().steps.length : 3)" :key="step">{{ step }}</li>
+                                <li v-for="(step, index) in currentRecipe().steps.slice(0, isExpanded ? currentRecipe().steps.length : 3)" :key="index">{{ step }}</li>
                             </ol>
+                            <span v-if="!isExpanded" class="recipe-card__ellipsis">...</span>
                         </section>
-                    </div>
-
-                    <div v-if="isExpanded" class="recipe-card__accordion" :id="`recipe-panel-${currentIndex}`">
-                        <ol class="recipe-card__list recipe-card__list--remaining" start="4">
-                            <li v-for="(step, index) in currentRecipe().steps.slice(3)" :key="index">{{ step }}</li>
-                        </ol>
-                        
                     </div>
 
                     <button class="recipe-card__toggle" type="button" :aria-expanded="isExpanded" :aria-controls="`recipe-panel-${currentIndex}`" @click="toggleAccordion">{{ isExpanded ? 'Vis mindre' : 'Se hele opskriften' }}</button>
