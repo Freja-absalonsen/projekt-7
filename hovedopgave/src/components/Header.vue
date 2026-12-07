@@ -44,29 +44,29 @@ onUnmounted(() => {
     <button
       class="header__button"
       :aria-expanded="open.toString()"
-      :aria-label="open ? 'Luk menu' : 'Åben menu'"
+      :aria-label="open ? 'Luk hovedmenu' : 'Åben hovedmenu'"
       aria-controls="header__primary-navigation"
       @click="toggle"
     >
-      <span class="header__burger-line" :class="{ open }"></span>
-      <span class="header__burger-line" :class="{ open }"></span>
-      <span class="header__burger-line" :class="{ open }"></span>
+      <span class="header__burger-line" :class="{ open }" aria-hidden="true"></span>
+      <span class="header__burger-line" :class="{ open }" aria-hidden="true"></span>
+      <span class="header__burger-line" :class="{ open }" aria-hidden="true"></span>
     </button>
 
     <div class="header__menu-wrapper">
-      <nav id="header__primary-navigation" class="header__menu" :class="{ open }">
+      <nav id="header__primary-navigation" class="header__menu" :class="{ open }" aria-label="Hovednavigation">
         <ul>
           <li>
-            <button class="header__item" :aria-expanded="openItem === 'elev'" @click="toggleItem('elev')">
+            <button class="header__item" type="button" :aria-expanded="openItem === 'elev'" @click="toggleItem('elev')">
               Bliv elev
-              <picture>
+              <picture aria-hidden="true">
                 <source media="(min-width: 900px)" srcset="../assets/icon/pil.svg">
                 <img class="header__icon" src="../assets/icon/arrow.svg" alt="pil">
               </picture>
             </button>
             <ul :class="{ 'header__submenu--open': openItem === 'elev' }" class="header__submenu">
               <li class="header__image">
-                <img src="../assets/img/megamenu-img.webp" alt="Elever der lægger inde i et fodbold mål og er glade">
+                <img src="../assets/img/megamenu-img.webp" alt="Elever ligger i et fodbold mål og smiler">
               </li>
               <li>
                 <span class="header__heading">Nye elever</span>
@@ -99,7 +99,7 @@ onUnmounted(() => {
           <li>
             <button class="header__item" :aria-expanded="openItem === 'sport'" @click="toggleItem('sport')">
               Sportsfag
-              <picture class="header__icon">
+              <picture class="header__icon" aria-hidden="true">
                 <source media="(min-width: 900px)" srcset="../assets/icon/pil.svg">
                 <img class="header__icon" src="../assets/icon/arrow.svg" alt="pil">
               </picture>

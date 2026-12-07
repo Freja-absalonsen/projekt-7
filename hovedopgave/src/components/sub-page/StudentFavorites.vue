@@ -123,7 +123,7 @@ function toggleAccordion(){
                             <ul class="recipe-card__list">
                                 <li v-for="ingredient in currentRecipe().ingredients.slice(0, isExpanded ? currentRecipe().ingredients.length : 4)" :key="ingredient">{{ ingredient }}</li>
                             </ul>
-                            <span v-if="!isExpanded" class="recipe-card__ellipsis">...</span>
+                            <span v-if="!isExpanded" class="recipe-card__ellipsis" aria-hidden="true">...</span>
                         </section>
 
                         <section class="recipe-card__method">
@@ -131,7 +131,7 @@ function toggleAccordion(){
                             <ol class="recipe-card__list">
                                 <li v-for="(step, index) in currentRecipe().steps.slice(0, isExpanded ? currentRecipe().steps.length : 3)" :key="index">{{ step }}</li>
                             </ol>
-                            <span v-if="!isExpanded" class="recipe-card__ellipsis">...</span>
+                            <span v-if="!isExpanded" class="recipe-card__ellipsis" aria-hidden="true">...</span>
                         </section>
                     </div>
 
@@ -140,16 +140,16 @@ function toggleAccordion(){
             </article>
         </div>
 
-        <div class="recipe-carousel__controls">
-            <button class="recipe-carousel__arrow recipe-carousel__arrow--prev" type="button" aria-label="Forrige opskrift" @click="previousRecipe">
+        <div class="recipe-carousel__controls" role="group" aria-label="Naviger mellem opskrifter">
+            <button class="recipe-carousel__arrow recipe-carousel__arrow--prev" type="button" aria-label="Vis forrige opskrift" @click="previousRecipe">
                 <span aria-hidden="true">&lsaquo;</span>
             </button>
-            <button class="recipe-carousel__arrow recipe-carousel__arrow--next" type="button" aria-label="Næste opskrift" @click="nextRecipe">
+            <button class="recipe-carousel__arrow recipe-carousel__arrow--next" type="button" aria-label="Vis næste opskrift" @click="nextRecipe">
                 <span aria-hidden="true">&rsaquo;</span>
             </button>
         </div>
 
-        <div class="recipe-carousel__indicators" aria-label="Vælg opskrift">
+        <div class="recipe-carousel__indicators" role="group" aria-label="Vælg opskrift">
             <button 
                 v-for="(recipe, index) in recipes" 
                 :key="recipe.title"

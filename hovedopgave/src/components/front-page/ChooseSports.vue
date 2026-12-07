@@ -11,34 +11,42 @@ import styrketraening from '../../assets/img/carousel-weights.jpg'
 
 const cards = [
     { 
-        title: 'Drengefodbold', 
-        text: 'Sammenholdet er noget af det vigtigste for os. Vi tror på, at kun den stærkeste holdånd skaber et vinderhold.', 
-        image: drengefodbold, 
+      title: 'Drengefodbold', 
+      text: 'Sammenholdet er noget af det vigtigste for os. Vi tror på, at kun den stærkeste holdånd skaber et vinderhold.', 
+      image: drengefodbold,
+      imageAlt: 'Dreng der er i løb med en fodbold foran ham', 
     },
     { 
-        title: 'Pigefodbold', 
-        text: 'Er du glad for holdsport, vil du have forbedret konditionen eller mestrer du allerede de glidende tacklinger?', 
-        image: pigefodbold, 
+      title: 'Pigefodbold', 
+      text: 'Er du glad for holdsport, vil du have forbedret konditionen eller mestrer du allerede de glidende tacklinger?', 
+      image: pigefodbold, 
+      imageAlt: 'To piger der spiller fodbold. Forreste pige igang med at sparke til fodbolden. ', 
     },
     { 
-        title: 'Håndbold', 
-        text: 'Håndbold på Broby Sportsefterskole er hopskud, harpiks og holdånd. Du får lov til at smadre bolden mod dine modstandere.', 
-        image: handbold, 
+      title: 'Håndbold', 
+      text: 'Håndbold på Broby Sportsefterskole er hopskud, harpiks og holdånd. Du får lov til at smadre bolden mod dine modstandere.', 
+      image: handbold,
+      imageAlt: 'En dreng der lige har kastet en holdbold til en anden dreng.', 
+ 
     },
     { 
-        title: 'Dans', 
-        text: 'Kan du lide at vride dig som Usher eller Beyonce, mens du lærer gadedansens gådefulde sprog?', 
-        image: dans, 
+      title: 'Dans', 
+      text: 'Kan du lide at vride dig som Usher eller Beyonce, mens du lærer gadedansens gådefulde sprog?', 
+      image: dans,
+      imageAlt: 'Flere piger der danser med fokus på en lyshåret pige i lyserød trøje', 
+ 
     },
     { 
-        title: 'Spring', 
-        text: 'Dyrk springgymnastik på Broby Sportsefterskole. Fyr op for brændstoffet og mærk vægtløsheden, mens din krop skærer gennem luften som en rumraket i rasende fart.', 
-        image: spring, 
+      title: 'Spring', 
+      text: 'Dyrk springgymnastik på Broby Sportsefterskole. Fyr op for brændstoffet og mærk vægtløsheden, mens din krop skærer gennem luften som en rumraket i rasende fart.', 
+      image: spring, 
+      imageAlt: 'Elever der laver springer i trampolin', 
     },
     { 
-        title: 'Styrketræning', 
-        text: 'En god grundform er nødvendig for at opnå gode resultater i dine øvrige valgfag. I styrketræning arbejder vi med din styrke og smidighed.', 
-        image: styrketraening, 
+      title: 'Styrketræning', 
+      text: 'En god grundform er nødvendig for at opnå gode resultater i dine øvrige valgfag. I styrketræning arbejder vi med din styrke og smidighed.', 
+      image: styrketraening, 
+      imageAlt: 'Drenge i et træningscenter og styrketræner.', 
     },
 ]
 
@@ -46,10 +54,10 @@ const activeIndex = ref(null)
 </script>
 
 <template>
-  <section class="sports" @touchstart="activeIndex = null">
+  <section class="sports" @touchstart="activeIndex = null" aria-labelledby="sports-heading">
     <h2>Vælg de sportsfag der passer til dig.</h2>
 
-    <div class="sports__content" @mouseleave="activeIndex = null" >
+    <div class="sports__content" @mouseleave="activeIndex = null" aria-label="Oversigt over sportsfag" >
       <div
         v-for="(card, index) in cards"
         class="sports__"
@@ -58,7 +66,7 @@ const activeIndex = ref(null)
         @touchstart.stop="activeIndex = index"
         :style="{ backgroundImage: `url(${card.image})` }"
       >
-        <div class="sports__overlay"></div>
+        <div class="sports__overlay" aria-hidden="true"></div>
         <div class="sports__card">
           <h3>{{ card.title }}</h3>
           <div class="sports__text">
@@ -69,9 +77,9 @@ const activeIndex = ref(null)
       </div>
     </div>
 
-    <button class="sports__button">
+    <button class="sports__button" type="button" aria-label="Se alle vores sportsfag">
       <span>Se alle vores sportsfag</span>
-      <span class="sports__button--arrow">&rsaquo;</span>
+      <span class="sports__button--arrow" aria-hidden="true">&rsaquo;</span>
     </button>
   </section>
 </template>
