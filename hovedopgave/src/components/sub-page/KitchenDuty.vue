@@ -24,7 +24,7 @@
                     Måske opdager du et skjult talent for madlavning, eller måske lærer du bare et par nye tricks i køkkenet.
                 </p>
             </div>
-            <img src="">
+            <img src="../../assets/img/landbrugsstyrelsen.webp">
         </div>
     </section>
 </template>

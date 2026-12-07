@@ -38,7 +38,7 @@ const open = ref(false)
                 </button>
                 <div class="food__accordion-panel" :class="{ open }">
                     <div class="food__accordion-content">
-                        <a class="food__pdf" href="" target="_blank" rel="noopener">
+                        <a class="food__pdf" href="../../../public/ugens_menu.pdf" target="_blank" rel="noopener">
                             Se et eksempel på ugens menu (PDF)
                         </a>
                     </div>

@@ -529,6 +529,7 @@ button{
       font-family: f.$font-primary;
       font-weight: f.$font-weight-semibold;
       font-size: f.$font-size-h3;
+      margin-left: 0%;
     }
 
     .active & {
@@ -685,21 +686,20 @@ button{
 
 .food{
   &__video{
-    width: 50%;
+    display: block;
+    width: 100%;
     border: none;
-    aspect-ratio: 1/1;
+    aspect-ratio: 4/3;
   }
-
   &__text{
     background-color: c.$color-quaternary; 
     padding: 3% 8% 3% 6%;
+    font-size: f.$font-size-p;
   }
-
   &__accordion {
-    margin-top: 96px;
+    margin-top: 10%;
     width: 100%;
   }
-
   &__accordion-button {
     display: flex;
     align-items: center;
@@ -715,7 +715,7 @@ button{
     grid-template-rows: 0fr;
     transition: grid-template-rows 0.35s ease;
     &.open {
-        grid-template-rows: 1fr;
+      grid-template-rows: 1fr;
     }
   }
   &__accordion-content {
@@ -726,11 +726,11 @@ button{
     display: inline-block;
     margin-top: 24px;
     color: #000;
-    font-size: 18px;
+    font-size: f.$font-size-p-desktop;
     text-decoration: underline;
     text-underline-offset: 4px;
     &:hover {
-        opacity: 0.5;
+      opacity: 0.5;
     }
   }
 
@@ -747,6 +747,9 @@ button{
       p{
         font-size: f.$font-size-p-desktop;
       }
+    }
+    &__accordion{
+      margin-top: 96px;
     }
   }
 }
@@ -1145,6 +1148,7 @@ button{
     font: inherit;
     text-align: left;
     cursor: pointer;
+    font-size: f.$font-size-p-desktop;
   }
 
   &__icon{
