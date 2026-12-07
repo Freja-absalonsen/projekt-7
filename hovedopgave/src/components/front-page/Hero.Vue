@@ -44,11 +44,11 @@ const scrollToIntro = () => {
                     <span>Se vores profilfilm</span>
                 </button>
             </div>
-            <a v-if="isDesktop" href="#hej" class="hero__link" aria-label="Scroll ned til besøgsinformation">
+            <a v-if="isDesktop" href="#visit-heading" class="hero__link" aria-label="Scroll ned til besøgsinformation">
                 <img class="hero__arrow" src="../../assets/icon/frontpage-arrow.svg" alt="Pil der peger nedad" aria-hidden="true">
             </a>
         </div>
-        <div id="hej" class="hero__box" aria-labelledby="visit-heading">
+        <div id="visit-heading" class="hero__box" aria-labelledby="visit-heading">
             <h2>BESØGSAFTEN 9. DECEMBER</h2>
             <h2>TILMELD DIG HER</h2>
         </div>
