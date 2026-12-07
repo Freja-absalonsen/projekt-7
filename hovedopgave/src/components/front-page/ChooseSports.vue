@@ -46,7 +46,7 @@ const activeIndex = ref(null)
 </script>
 
 <template>
-  <section class="sports">
+  <section class="sports" @touchstart="activeIndex = null">
     <h2>Vælg de sportsfag der passer til dig.</h2>
 
     <div class="sports__content" @mouseleave="activeIndex = null" >
@@ -55,6 +55,7 @@ const activeIndex = ref(null)
         class="sports__"
         :class="{ active: index === activeIndex }"
         @mouseenter="activeIndex = index"
+        @touchstart.stop="activeIndex = index"
         :style="{ backgroundImage: `url(${card.image})` }"
       >
         <div class="sports__overlay"></div>

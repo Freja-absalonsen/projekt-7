@@ -1,6 +1,7 @@
 <template>
     <section class="kitchen-duty">
         <div class="kitchen-duty__content">
+        <h2 class="kitchen-duty__heading">Kom med i køkkenet – køkkentjans</h2>
         <iframe 
             class="kitchen-duty__video"
             id="intro"
@@ -11,7 +12,6 @@
             allowfullscreen
             loading="lazy">
         </iframe> 
-            <h2 class="kitchen-duty__heading">Kom med i køkkenet – køkkentjans</h2>
             <div class="kitchen-duty__text">
                 <p>
                     Har du nogensinde lavet mad til en hel efterskole? På broby får du chancen for at prøve kræfter med lige netop det. 

@@ -8,7 +8,7 @@ const open = ref(false)
         <iframe 
             class="food__video"
             id="intro"
-            src="https://www.youtube.com/embed/xpR_ZLN5068"
+            src="https://www.youtube.com/embed/o4-OhEzNoVQ"
             title="Introfilm om Broby Sportsefterskole" 
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             referrerpolicy="strict-origin-when-cross-origin"

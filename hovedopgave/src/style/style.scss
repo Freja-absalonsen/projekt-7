@@ -59,6 +59,11 @@ li{
   font-size: f.$font-size-p;
   font-family: f.$font-secondary;
   font-weight: f.$font-weight-semibold;
+  color: c.$color-tertiary;
+}
+
+button{
+  color: c.$color-tertiary;
 }
 
 
@@ -475,10 +480,11 @@ li{
 
 // baggrundsstyling: https://www.w3schools.com/css/css3_gradients.asp
 .sports {
-  padding: 4% 60px 0px;
   background:
     linear-gradient(to left, #FFFFFF 0%, #FFFFFF 70%, transparent 70%, transparent 100%),
     linear-gradient(to bottom, #FFFFFF 0%, #FFFFFF 70%, #F1F1F1 70%, #F1F1F1 100%);
+
+  padding: 4% 60px 0px;
   h2{
     font-size: f.$font-size-h2-desktop;
     font-weight: f.$font-weight-semibold;
@@ -588,6 +594,8 @@ li{
   }
 
   @media (max-width: 768px) {
+    background: c.$color-primary;
+
     &__content {
       flex-direction: column;
       height: 720px;
@@ -610,6 +618,7 @@ li{
 
 
 .life{
+  background-color: c.$color-primary;
   position: relative;
   &__content{
     padding-bottom: 80px;
