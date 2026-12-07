@@ -4,7 +4,7 @@ const open = ref(false)
 </script>
 
 <template>
-    <section class="food">
+    <section class="food" aria-labelledby="food-heading">
         <iframe 
             class="food__video"
             id="intro"
@@ -29,16 +29,16 @@ const open = ref(false)
                 Hos os handler det nemlig om, at alle skal kunne gå glade og mætte fra bordet!
             </p>
             <div class="food__accordion">
-                <button class="food__accordion-button" :aria-expanded="open" @click="open = !open">
+                <button class="food__accordion-button" :aria-expanded="open" aria-controls="food-menu-panel" @click="open = !open">
                     <p>Se forslag på ugens menu</p>
-                    <span class="food__accordion-icon">
-                        <img v-show="!open" src="../../assets/icon/accordion-plus.svg" alt="">
-                        <img v-show="open" src="../../assets/icon/accordion-minus.svg" alt="">
+                    <span class="food__accordion-icon" aria-hidden="true">
+                        <img v-show="!open" src="../../assets/icon/accordion-plus.svg" alt="Plus ikon">
+                        <img v-show="open" src="../../assets/icon/accordion-minus.svg" alt="Minus Ikon">
                     </span>
                 </button>
                 <div class="food__accordion-panel" :class="{ open }">
                     <div class="food__accordion-content">
-                        <a class="food__pdf" href="../../../public/ugens_menu.pdf" target="_blank" rel="noopener">
+                        <a class="food__pdf" href="../../../public/ugens_menu.pdf" target="_blank" rel="noopener" aria-label="Se et eksempel på ugens menu som PDF (åbner i en ny fane)">
                             Se et eksempel på ugens menu (PDF)
                         </a>
                     </div>

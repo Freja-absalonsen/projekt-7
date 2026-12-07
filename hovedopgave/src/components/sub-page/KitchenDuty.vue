@@ -1,5 +1,5 @@
 <template>
-    <section class="kitchen-duty">
+    <section class="kitchen-duty" aria-label="kitchen-duty-heading">
         <div class="kitchen-duty__content">
         <h2 class="kitchen-duty__heading">Kom med i køkkenet – køkkentjans</h2>
         <iframe 
@@ -7,6 +7,7 @@
             id="intro"
             src="https://www.youtube.com/embed/4vxTGDSfsEg"
             title="Introfilm om Broby Sportsefterskole" 
+            aria-label="Video: Video om Broby Sportsefterskoles køkkentjans"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             referrerpolicy="strict-origin-when-cross-origin"
             allowfullscreen
@@ -24,7 +25,7 @@
                     Måske opdager du et skjult talent for madlavning, eller måske lærer du bare et par nye tricks i køkkenet.
                 </p>
             </div>
-            <img src="../../assets/img/landbrugsstyrelsen.webp">
+            <img src="../../assets/img/landbrugsstyrelsen.webp" alt="Illustration af super Sune og super Signe.">
         </div>
     </section>
 </template>
