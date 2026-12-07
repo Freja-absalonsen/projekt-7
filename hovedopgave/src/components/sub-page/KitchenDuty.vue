@@ -25,7 +25,7 @@
                     Måske opdager du et skjult talent for madlavning, eller måske lærer du bare et par nye tricks i køkkenet.
                 </p>
             </div>
-            <img src="../../assets/img/landbrugsstyrelsen.webp" alt="Illustration af super Sune og super Signe.">
+            <img class="fruit" src="../../assets/img/landbrugsstyrelsen.webp" alt="Illustration af super Sune og super Signe.">
         </div>
     </section>
 </template>

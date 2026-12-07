@@ -755,13 +755,12 @@ button{
 }
 
 .kitchen-duty{
-  padding: 0px 56px;
-
+  padding: 3% 8% 3% 6%;
   &__video{
     display: block;
     margin: auto;
     border: none;
-    width: 80%;
+    width: 100%;
     aspect-ratio: 16/9;
   }
 
@@ -771,7 +770,22 @@ button{
 
   &__text{
     font-size: f.$font-size-p-desktop;
+    padding-top: 3%;
   }
+
+  @media (min-width: 900px){
+    &__video{
+      display: block;
+      margin: auto;
+      border: none;
+      width: 80%;
+      aspect-ratio: 16/9;
+    }
+  }
+}
+
+.fruit{
+  width: 30%;
 }
 
 .footer{
@@ -1412,7 +1426,7 @@ button{
       flex-direction: column;
       gap: 0;
 
-      margin: 136px 24px 0;
+      margin: 136px 24px 24px;
       padding-bottom: 40px;
       background: c.$color-primary;
     }
