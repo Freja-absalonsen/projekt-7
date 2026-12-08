@@ -478,8 +478,15 @@ button{
     &__media{
       height: 100vh;
       object-fit: cover;
+    }    
+  }
+
+  @media (max-width: 640px){
+    &__image{
+      height: 26vh;
     }
   }
+  
 }
 
 // baggrundsstyling: https://www.w3schools.com/css/css3_gradients.asp
@@ -695,15 +702,18 @@ button{
     border: none;
     aspect-ratio: 4/3;
   }
+
   &__text{
     background-color: c.$color-quaternary; 
     padding: 3% 8% 3% 6%;
     font-size: f.$font-size-p;
   }
+
   &__accordion {
     margin-top: 10%;
     width: 100%;
   }
+
   &__accordion-button {
     display: flex;
     align-items: center;
@@ -714,6 +724,7 @@ button{
     background: transparent;
     cursor: pointer;
   }
+
   &__accordion-panel {
     display: grid;
     grid-template-rows: 0fr;
@@ -722,10 +733,12 @@ button{
       grid-template-rows: 1fr;
     }
   }
+
   &__accordion-content {
     overflow: hidden;
     min-height: 0;
   }
+
   &__pdf {
     display: inline-block;
     margin-top: 24px;
@@ -743,6 +756,7 @@ button{
     &__video{
       width: 50%;
     }
+
     &__text{
       width: 50%;
       h2{
@@ -752,6 +766,7 @@ button{
         font-size: f.$font-size-p-desktop;
       }
     }
+
     &__accordion{
       margin-top: 96px;
     }
@@ -1408,16 +1423,14 @@ button{
       max-width: none;
     }
 
-    /*&__title{
-      font-size: f.$font-size-h2;
+    &__title{
+      margin-top: 15px;
     }
 
-    &__text{
-      font-size: f.$font-size-p;
-    }*/
 
     &__figure{
       width: 100%;
+      margin-bottom: 15px;
     }
   }
 
@@ -1609,8 +1622,8 @@ button{
 
   &__preview{
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 24px;
+    grid-template-columns: 1fr 1.7fr;
+    gap: 32px;
     align-items: start;
   }
 
@@ -1637,9 +1650,19 @@ button{
     list-style: none;
   }
 
-  &__ingredints, 
+  /*_ingredints,*/ 
   &__method{
     min-width: 0;
+
+    ol{
+      padding-left: 24px;
+      list-style-type: decimal;
+    }
+    
+    li{
+      padding-left: 4px;
+      margin-bottom: 8px;
+    }
   }
 
   &__full-method{
@@ -1679,12 +1702,11 @@ button{
   }
 
   @media (max-width: 1024px){
-    grid-template-columns: 1fr;
-    gap: 24px;
+    grid-template-columns: minmax(140px,200px) 1fr;
+    gap: 20px;
 
     &__image{
-      min-width: 300px;
-      height: 300px;
+      height: 260px;
     }
 
     &__title{
@@ -1692,7 +1714,7 @@ button{
     }
 
     &__preview{
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1fr 1.5fr;
       gap: 24px;
     }
 

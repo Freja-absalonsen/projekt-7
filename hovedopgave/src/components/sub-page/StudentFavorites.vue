@@ -113,10 +113,10 @@ function onTouchStart(event){
 }
 
 function onTouchEnd(event){
-    const diffX = eventchangedTouches[0].clientX - touchStartX
-    const diffY = eventchangedTouches[0].clientY - touchStartY
+    const diffX = event.changedTouches[0].clientX - touchStartX
+    const diffY = event.changedTouches[0].clientY - touchStartY
     
-    if (Math.abs(diffX) < 50 || Math.abs(diffX) < Math.abs(diffY))
+    if (Math.abs(diffX) < 50 || Math.abs(diffX) < Math.abs(diffY)) return
     
     if (diffX < 0){
         nextRecipe()
