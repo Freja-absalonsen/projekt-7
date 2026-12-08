@@ -1,4 +1,5 @@
-<!-- Hentet inspiration fra  https://www.w3schools.com/howto/howto_js_slideshow.asp og https://www.w3schools.com/howto/howto_js_accordion.asp-->
+<!-- Hentet inspiration fra  https://www.w3schools.com/howto/howto_js_slideshow.asp og 
+ https://www.w3schools.com/howto/howto_js_accordion.asp og https://www.w3schools.com/jsref/event_touchstart.asp -->
 <script setup>
 import {ref} from 'vue'
 
@@ -103,52 +104,74 @@ function toggleAccordion(){
     isExpanded.value = !isExpanded.value
 }
 
+let touchStartX = 0
+let touchStartY = 0
+
+function onTouchStart(event){
+    touchStartX = event.changedTouches[0].clientX
+    touchStartY = event.changedTouches[0].clientY
+}
+
+function onTouchEnd(event){
+    const diffX = eventchangedTouches[0].clientX - touchStartX
+    const diffY = eventchangedTouches[0].clientY - touchStartY
+    
+    if (Math.abs(diffX) < 50 || Math.abs(diffX) < Math.abs(diffY))
+    
+    if (diffX < 0){
+        nextRecipe()
+    } else {
+        previousRecipe()
+    }
+}
+
 </script>
 
 <template>
     <section class="recipe-carousel" aria-label="Elevernes favoritopskrifter" role="region" aria-roledescription="karusel">
         <h2 class="recipe-carousel__heading">Elevernes favoritter</h2>
-        <div class="recipe-carousel__slide">
-            <article class="recipe-card" role="group" aria-roledescription="slide" :aria-label="`${currentIndex + 1} af ${recipes.length}`">
-                <div class="recipe-card__media">
-                    <img class="recipe-card__image" :src="currentRecipe().image" :alt="currentRecipe().imageAlt">
-                </div>
-
-                <div class="recipe-card__content">
-                    <h3 class="recipe-card__title">{{ currentRecipe().title }}</h3>
-                    
-                    <div class="recipe-card__preview">
-                        <section class="recipe-card__ingredients">
-                            <h4 class="recipe-card__subtitle">Ingredienser</h4>
-                            <ul class="recipe-card__list">
-                                <li v-for="ingredient in currentRecipe().ingredients.slice(0, isExpanded ? currentRecipe().ingredients.length : 4)" :key="ingredient">{{ ingredient }}</li>
-                            </ul>
-                            <span v-if="!isExpanded" class="recipe-card__ellipsis" aria-hidden="true">...</span>
-                        </section>
-
-                        <section class="recipe-card__method">
-                            <h4 class="recipe-card__subtitle">Fremgangsmåde</h4>
-                            <ol class="recipe-card__list">
-                                <li v-for="(step, index) in currentRecipe().steps.slice(0, isExpanded ? currentRecipe().steps.length : 3)" :key="index">{{ step }}</li>
-                            </ol>
-                            <span v-if="!isExpanded" class="recipe-card__ellipsis" aria-hidden="true">...</span>
-                        </section>
+        <div class="recipe-carousel__card">
+            <div class="recipe-carousel__slide" @touchstart.passive="onTouchStart" @touchend.passive="onTouchEnd">
+                <article class="recipe-card" role="group" aria-roledescription="slide" :aria-label="`${currentIndex + 1} af ${recipes.length}`">
+                    <div class="recipe-card__media">
+                        <img class="recipe-card__image" :src="currentRecipe().image" :alt="currentRecipe().imageAlt">
                     </div>
 
-                    <button class="recipe-card__toggle" type="button" :aria-expanded="isExpanded" :aria-controls="`recipe-panel-${currentIndex}`" @click="toggleAccordion">{{ isExpanded ? 'Vis mindre' : 'Se hele opskriften' }}</button>
-                </div>
-            </article>
-        </div>
+                    <div class="recipe-card__content">
+                        <h3 class="recipe-card__title">{{ currentRecipe().title }}</h3>
+                        
+                        <div class="recipe-card__preview">
+                            <section class="recipe-card__ingredients">
+                                <h4 class="recipe-card__subtitle">Ingredienser</h4>
+                                <ul class="recipe-card__list">
+                                    <li v-for="ingredient in currentRecipe().ingredients.slice(0, isExpanded ? currentRecipe().ingredients.length : 4)" :key="ingredient">{{ ingredient }}</li>
+                                </ul>
+                                <span v-if="!isExpanded" class="recipe-card__ellipsis" aria-hidden="true">...</span>
+                            </section>
 
-        <div class="recipe-carousel__controls" role="group" aria-label="Naviger mellem opskrifter">
-            <button class="recipe-carousel__arrow recipe-carousel__arrow--prev" type="button" aria-label="Vis forrige opskrift" @click="previousRecipe">
-                <span aria-hidden="true">&lsaquo;</span>
-            </button>
-            <button class="recipe-carousel__arrow recipe-carousel__arrow--next" type="button" aria-label="Vis næste opskrift" @click="nextRecipe">
-                <span aria-hidden="true">&rsaquo;</span>
-            </button>
-        </div>
+                            <section class="recipe-card__method">
+                                <h4 class="recipe-card__subtitle">Fremgangsmåde</h4>
+                                <ol class="recipe-card__list">
+                                    <li v-for="(step, index) in currentRecipe().steps.slice(0, isExpanded ? currentRecipe().steps.length : 3)" :key="index">{{ step }}</li>
+                                </ol>
+                                <span v-if="!isExpanded" class="recipe-card__ellipsis" aria-hidden="true">...</span>
+                            </section>
+                        </div>
 
+                        <button class="recipe-card__toggle" type="button" :aria-expanded="isExpanded" :aria-controls="`recipe-panel-${currentIndex}`" @click="toggleAccordion">{{ isExpanded ? 'Vis mindre' : 'Se hele opskriften' }}</button>
+                    </div>
+                </article>
+            </div>
+
+            <div class="recipe-carousel__controls" role="group" aria-label="Naviger mellem opskrifter">
+                <button class="recipe-carousel__arrow recipe-carousel__arrow--prev" type="button" aria-label="Vis forrige opskrift" @click="previousRecipe">
+                    <span aria-hidden="true">&lsaquo;</span>
+                </button>
+                <button class="recipe-carousel__arrow recipe-carousel__arrow--next" type="button" aria-label="Vis næste opskrift" @click="nextRecipe">
+                    <span aria-hidden="true">&rsaquo;</span>
+                </button>
+            </div>
+        </div>
         <div class="recipe-carousel__indicators" role="group" aria-label="Vælg opskrift">
             <button 
                 v-for="(recipe, index) in recipes" 
@@ -164,3 +187,4 @@ function toggleAccordion(){
 
     </section>
 </template>
+
