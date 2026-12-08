@@ -47,13 +47,13 @@ main {
 }
 
 h1 {
-  font-size: 28px;
+  font-size: 40px;
   font-family: "Titillium Web", sans-serif;
   font-weight: 600;
 }
 
 h2 {
-  font-size: 24px;
+  font-size: 22px;
   font-family: "Titillium Web", sans-serif;
   font-weight: 600;
   margin-bottom: 10px;
@@ -82,6 +82,10 @@ li {
   font-size: 16px;
   font-family: "Titillium Web", sans-serif;
   font-weight: 600;
+  color: #212121;
+}
+
+button {
   color: #212121;
 }
 
@@ -365,6 +369,10 @@ li {
   -o-object-position: center;
      object-position: center;
 }
+.hero__image--top {
+  -o-object-position: 50% 25%;
+     object-position: 50% 25%;
+}
 .hero__overlay {
   position: absolute;
   inset: 0;
@@ -379,7 +387,7 @@ li {
   justify-content: center;
   gap: 8px;
   color: #FFFFFF;
-  font-size: 28px;
+  font-size: 40px;
 }
 .hero h1 {
   color: #FFFFFF;
@@ -423,7 +431,7 @@ li {
 }
 .hero__box h2 {
   color: #FFFFFF;
-  font-size: 24px;
+  font-size: 22px;
   font-weight: 600;
   margin: 0px;
 }
@@ -433,7 +441,7 @@ li {
   }
   .hero h2 {
     color: #FFFFFF;
-    font-size: 36px;
+    font-size: 40px;
     font-weight: 600;
   }
   .hero__media {
@@ -448,7 +456,7 @@ li {
   padding: 4% 60px 0px;
 }
 .sports h2 {
-  font-size: 36px;
+  font-size: 40px;
   font-weight: 600;
   padding-top: 2%;
 }
@@ -486,6 +494,7 @@ li {
   font-family: "Open Sans", sans-serif;
   font-weight: 600;
   font-size: 20px;
+  margin-left: 0%;
 }
 .active .sports__card {
   background: linear-gradient(to right, rgba(0, 122, 195, 0.8) 10%, rgba(0, 122, 195, 0.3) 60%);
@@ -611,7 +620,7 @@ li {
     padding-bottom: 2%;
   }
   .life__heading {
-    font-size: 36px;
+    font-size: 40px;
     margin-bottom: 3.735%;
   }
   .life__text {
@@ -620,16 +629,18 @@ li {
 }
 
 .food__video {
-  width: 50%;
+  display: block;
+  width: 100%;
   border: none;
-  aspect-ratio: 1/1;
+  aspect-ratio: 4/3;
 }
 .food__text {
   background-color: #FDB82B;
   padding: 3% 8% 3% 6%;
+  font-size: 16px;
 }
 .food__accordion {
-  margin-top: 96px;
+  margin-top: 10%;
   width: 100%;
 }
 .food__accordion-button {
@@ -658,7 +669,7 @@ li {
   display: inline-block;
   margin-top: 24px;
   color: #000;
-  font-size: 18px;
+  font-size: 16px;
   text-decoration: underline;
   text-underline-offset: 4px;
 }
@@ -676,28 +687,45 @@ li {
     width: 50%;
   }
   .food__text h2 {
-    font-size: 36px;
+    font-size: 40px;
   }
   .food__text p {
-    font-size: 18px;
+    font-size: 16px;
+  }
+  .food__accordion {
+    margin-top: 96px;
   }
 }
 
 .kitchen-duty {
-  padding: 0px 80px;
+  padding: 3% 8% 3% 6%;
 }
 .kitchen-duty__video {
   display: block;
   margin: auto;
   border: none;
-  width: 80%;
+  width: 100%;
   aspect-ratio: 16/9;
 }
 .kitchen-duty__heading {
-  font-size: 36px;
+  font-size: 40px;
 }
 .kitchen-duty__text {
-  font-size: 18px;
+  font-size: 16px;
+  padding-top: 3%;
+}
+@media (min-width: 900px) {
+  .kitchen-duty__video {
+    display: block;
+    margin: auto;
+    border: none;
+    width: 80%;
+    aspect-ratio: 16/9;
+  }
+}
+
+.fruit {
+  width: 30%;
 }
 
 .footer {
@@ -996,7 +1024,7 @@ li {
 }
 .broby-section__heading {
   font-weight: 600;
-  font-size: 36px;
+  font-size: 40px;
   margin: 0 0 20px;
 }
 .broby-section__accordion {
@@ -1018,6 +1046,7 @@ li {
   font: inherit;
   text-align: left;
   cursor: pointer;
+  font-size: 16px;
 }
 .broby-section__icon {
   width: 26px;
@@ -1033,7 +1062,7 @@ li {
 }
 .broby-section__accordion-panel p {
   margin: 0;
-  font-size: 18px;
+  font-size: 16px;
   font-family: "Open Sans", sans-serif;
 }
 .broby-section__read-more {
@@ -1047,7 +1076,7 @@ li {
 }
 .broby-section__video-heading {
   font-weight: 600;
-  font-size: 24px;
+  font-size: 22px;
   font-family: "Titillium Web", sans-serif;
   margin: 0 0 12px;
 }
@@ -1117,7 +1146,7 @@ li {
     overflow: visible;
   }
   .broby-section__heading {
-    font-size: 24px;
+    font-size: 22px;
     margin-bottom: 20px;
   }
   .broby-section__icon {
@@ -1184,13 +1213,13 @@ li {
   max-width: 700px;
 }
 .food-section__title {
-  font-size: 36px;
+  font-size: 40px;
   font-family: "Titillium Web", sans-serif;
   line-height: 1.4;
   margin-bottom: 32px;
 }
 .food-section__text {
-  font-size: 18px;
+  font-size: 16px;
   font-family: "Open Sans", sans-serif;
   line-height: 1.4;
 }
@@ -1245,8 +1274,8 @@ li {
     display: flex;
     flex-direction: column;
     gap: 0;
-    margin: 136px 24px 0;
-    padding: 0 56px 40px;
+    margin: 136px 24px 24px;
+    padding-bottom: 40px;
     background: #FFFFFF;
   }
   .food-section__figure {
@@ -1268,7 +1297,7 @@ li {
     width: 100%;
   }
   .food-section__title {
-    font-size: 24px;
+    font-size: 22px;
     text-align: center;
     line-height: 1.4;
     margin-bottom: 32px;
@@ -1287,17 +1316,25 @@ li {
   position: relative;
   max-width: 1296px;
   margin: 32px auto;
+  display: flex;
+  flex-direction: column;
+}
+.recipe-carousel__heading {
+  margin: 0 0 16px;
+  font-size: 40px;
+  font-family: "Titillium Web", sans-serif;
+}
+.recipe-carousel__card {
+  position: relative;
   padding: 24px 32px;
   background-color: #FFFFFF;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
-}
-.recipe-carousel__heading {
-  margin: 0 0 8px;
-  font-size: 36px;
-  font-family: "Titillium Web", sans-serif;
+  display: flex;
+  flex-direction: column;
 }
 .recipe-carousel__slide {
   width: 100%;
+  touch-action: pan-y;
 }
 .recipe-carousel__controls {
   pointer-events: none;
@@ -1329,8 +1366,10 @@ li {
 .recipe-carousel__indicators {
   display: flex;
   justify-content: center;
+  align-items: center;
   gap: 8px;
   margin-top: 20px;
+  /*position: relative;*/
 }
 .recipe-carousel__indicator {
   width: 12px;
@@ -1338,7 +1377,7 @@ li {
   padding: 0;
   border: 0;
   border-radius: 50%;
-  background-color: #F1F1F1;
+  background-color: #007AC3;
   cursor: pointer;
 }
 .recipe-carousel__indicator--active {
@@ -1349,11 +1388,14 @@ li {
   outline-offset: 3px;
 }
 @media (max-width: 1024px) {
-  .recipe-carousel__arrow--prev {
-    left: 0;
+  .recipe-carousel {
+    margin: 24px 16px;
   }
-  .recipe-carousel__arrow--next {
-    right: 0;
+  .recipe-carousel__card {
+    padding: 24px;
+  }
+  .recipe-carousel__arrow {
+    display: none;
   }
 }
 
@@ -1364,13 +1406,12 @@ li {
 }
 .recipe-card__media {
   min-width: 0;
+  align-self: start;
 }
 .recipe-card__image {
   display: block;
   width: 100%;
-  height: 100%;
-  min-height: 350px;
-  max-height: 450px;
+  height: 350px;
   -o-object-fit: cover;
      object-fit: cover;
 }
@@ -1381,7 +1422,7 @@ li {
 }
 .recipe-card__title {
   margin: 0 0 32px;
-  font-size: 24px;
+  font-size: 22px;
   font-family: "Titillium Web", sans-serif;
 }
 .recipe-card__preview {
@@ -1405,7 +1446,7 @@ li {
   font-family: "Open Sans", sans-serif;
   font-weight: 400;
 }
-.recipe-card__ingredients .recipe-card__list {
+.recipe-card__ingredients, .recipe-card__list {
   padding-left: 0;
   list-style: none;
 }
@@ -1436,21 +1477,27 @@ li {
   outline: 3px solid #287a39;
   outline-offset: 3px;
 }
+.recipe-card__ellipsis {
+  display: block;
+  margin-top: 4px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
 @media (max-width: 1024px) {
   .recipe-card {
-    grid-template-columns: minmax(220px, 1fr) 1.5fr;
+    grid-template-columns: 1fr;
     gap: 24px;
   }
   .recipe-card__image {
     min-width: 300px;
-    max-height: 400px;
+    height: 300px;
   }
   .recipe-card__title {
     margin-bottom: 24px;
   }
   .recipe-card__preview {
     grid-template-columns: 1fr 1fr;
-    gap: 20px;
+    gap: 24px;
   }
 }
 @media (max-width: 640px) {
