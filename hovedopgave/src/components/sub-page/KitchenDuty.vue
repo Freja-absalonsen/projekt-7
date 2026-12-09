@@ -1,18 +1,33 @@
+<script setup>
+import { ref } from 'vue'
+const playing = ref(false)
+</script>
+
 <template>
     <section class="kitchen-duty" aria-label="kitchen-duty-heading">
         <div class="kitchen-duty__content">
         <h2 class="kitchen-duty__heading">Kom med i køkkenet – køkkentjans</h2>
-        <iframe 
-            class="kitchen-duty__video"
-            id="intro"
-            src="https://www.youtube.com/embed/4vxTGDSfsEg"
-            title="Introfilm om Broby Sportsefterskole" 
-            aria-label="Video: Video om Broby Sportsefterskoles køkkentjans"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen
-            loading="lazy">
-        </iframe> 
+        <div class="kitchen-duty__video">
+            <iframe 
+                v-if="playing"
+                class="kitchen-duty__video--frame"
+                id="intro"
+                src="https://www.youtube.com/embed/4vxTGDSfsEg?autoplay=1"
+                title="Introfilm om Broby Sportsefterskole" 
+                aria-label="Video: Video om Broby Sportsefterskoles køkkentjans"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+                loading="lazy">
+            </iframe>
+            <button
+                v-else
+                class="kitchen-duty__video--poster"
+                @click="playing = true">
+                <img class="kitchen-duty__video--cover" src="../../assets/img/appel.webp">
+                <img class="kitchen-duty__video--play" src="../../assets/icon/play-button.svg">
+            </button>
+        </div> 
             <div class="kitchen-duty__text">
                 <p>
                     Har du nogensinde lavet mad til en hel efterskole? På broby får du chancen for at prøve kræfter med lige netop det. 

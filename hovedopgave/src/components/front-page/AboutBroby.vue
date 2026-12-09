@@ -36,6 +36,7 @@ function toggleAccordion(index){
     openItem.value = openItem.value === index ? null : index
 }
 
+const playing = ref(false)
 </script>
 
 <template>
@@ -62,14 +63,23 @@ function toggleAccordion(index){
 
             <div class="broby-section__video-wrapper">
                 <iframe 
+                    v-if="playing"
+                    class="broby-section__video--frame"
                     id="intro"
-                    src="https://www.youtube.com/embed/3oM8RSk_vS4?start=2"
+                    src="https://www.youtube.com/embed/3oM8RSk_vS4?autoplay=1&start=2"
                     title="Introfilm om Broby Sportsefterskole" 
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     referrerpolicy="strict-origin-when-cross-origin"
                     allowfullscreen
                     loading="lazy">
                 </iframe> 
+                <button
+                    v-else
+                    class="broby-section__video--poster"
+                    @click="playing = true">
+                    <img class="broby-section__video--cover" src="../../assets/img/appel.webp">
+                    <img class="broby-section__video--play" src="../../assets/icon/play-button.svg">
+                </button>
             </div>
 
         </div>

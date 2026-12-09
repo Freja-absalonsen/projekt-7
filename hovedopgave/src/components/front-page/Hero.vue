@@ -49,8 +49,8 @@ const scrollToIntro = () => {
             </a>
         </div>
         <div id="visit-heading" class="hero__box" aria-labelledby="visit-heading">
-            <h2>BESØGSAFTEN 9. DECEMBER</h2>
-            <h2>TILMELD DIG HER</h2>
+            <h4>BESØGSAFTEN 9. DECEMBER</h4>
+            <h4>TILMELD DIG HER</h4>
         </div>
     </section> 
 </template>

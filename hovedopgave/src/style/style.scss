@@ -1,6 +1,5 @@
 @use '_color.scss' as c;
 @use '_font.scss' as f;
-@use 'mixins' as m;
 
 *{
   margin: 0%;
@@ -195,7 +194,7 @@ button{
     margin-top: 12px;
     background: c.$color-quinary;
     width: 100%;
-    color: #fff;
+    color: c.$color-primary;
     font-weight: f.$font-weight-semibold;
     text-align: center;
 
@@ -425,7 +424,7 @@ button{
     border: none;
     border-radius: 4px;
     color: c.$color-primary;
-    font-size: f.$font-size-h3;
+    font-size: f.$font-size-h4;
     font-family: f.$font-secondary;
     cursor: pointer;
     transition: background-color 0.2s ease;
@@ -456,10 +455,11 @@ button{
     padding: 20px 0px;
     scroll-margin-top: 95px;
 
-    h2{
+    h4{
       color: c.$color-primary;
-      font-size: f.$font-size-h2;
+      font-size: f.$font-size-h4;
       font-weight: f.$font-weight-semibold;
+      font-family: f.$font-secondary;
       margin: 0px;
     }
   }
@@ -469,7 +469,11 @@ button{
       font-size: f.$font-size-h1-desktop;
     }
 
-    h2{
+    &__button{
+      font-size: f.$font-size-h4-desktop;
+    }
+
+    h4{
       color: c.$color-primary;
       font-size: f.$font-size-h2-desktop;
       font-weight: f.$font-weight-semibold;
@@ -495,7 +499,7 @@ button{
     linear-gradient(to left, #FFFFFF 0%, #FFFFFF 70%, transparent 70%, transparent 100%),
     linear-gradient(to bottom, #FFFFFF 0%, #FFFFFF 70%, #F1F1F1 70%, #F1F1F1 100%);
 
-  padding: 4% 60px 0px;
+  padding: 4% 6%;
   h2{
     font-size: f.$font-size-h2-desktop;
     font-weight: f.$font-weight-semibold;
@@ -539,7 +543,7 @@ button{
     h3 {
       font-family: f.$font-primary;
       font-weight: f.$font-weight-semibold;
-      font-size: f.$font-size-h3;
+      font-size: f.$font-size-h3-desktop;
       margin-left: 0%;
     }
 
@@ -608,6 +612,14 @@ button{
   @media (max-width: 768px) {
     background: c.$color-primary;
 
+    h2{
+      font-size: f.$font-size-h2;
+    }
+
+    h3{
+      font-size: f.$font-size-h3;
+    }
+
     &__content {
       flex-direction: column;
       height: 720px;
@@ -625,6 +637,10 @@ button{
       width: auto;
       max-width: 280px;
     }
+
+    &__button{
+      margin-left: 0px;
+    }
   }
 }
 
@@ -632,9 +648,9 @@ button{
 .life{
   background-color: c.$color-primary;
   position: relative;
-  &__content{
-    padding-bottom: 80px;
-  }
+  padding: 6% 6% 12%;
+
+
 
   &__heading{
     font-weight: f.$font-weight-semibold;
@@ -676,8 +692,7 @@ button{
 
   @media (min-width: 900px){
     background: linear-gradient(to left, #FFFFFF 0%, #FFFFFF 70%, #F1F1F1 70%, #F1F1F1 100%);
-    padding-bottom: 4%;
-
+    padding: 0% 0% 3%;
     &__content{
         margin-left: 31%;
         padding-bottom: 2%;
@@ -697,10 +712,37 @@ button{
 
 .food{
   &__video{
-    display: block;
+    position: relative;
     width: 100%;
-    border: none;
-    aspect-ratio: 4/3;
+    aspect-ratio: 4/3;  
+    overflow: hidden;
+
+    &--frame{
+      position: absolute;
+      display: block;
+      border: none;
+      width: 100%;
+      height: 100%;
+    }
+    &--poster{
+      position: absolute;
+      padding: 0px;
+      border: none;
+      width: 100%;
+      height: 100%;
+    }
+    &--cover{
+      display: block;
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+    &--play{
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%,-50%);
+    }
   }
 
   &__text{
@@ -775,16 +817,46 @@ button{
 
 .kitchen-duty{
   padding: 3% 8% 3% 6%;
+
   &__video{
-    display: block;
-    margin: auto;
-    border: none;
+    position: relative;
     width: 100%;
     aspect-ratio: 16/9;
+    overflow: hidden;
+    border: none;
+    display: block;
+    margin: auto;
+
+    &--frame{
+      position: absolute;
+      display: block;
+      border: none;
+      width: 100%;
+      height: 100%;
+    }
+    &--poster{
+      position: absolute;
+      padding: 0px;
+      border: none;
+      width: 100%;
+      height: 100%;
+    }
+    &--cover{
+      display: block;
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+    &--play{
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%,-50%);
+    }
   }
 
   &__heading{
-    font-size: f.$font-size-h2-desktop;
+    font-size: f.$font-size-h2;
   }
 
   &__text{
@@ -793,6 +865,9 @@ button{
   }
 
   @media (min-width: 900px){
+    &__heading{
+      font-size: f.$font-size-h2-desktop;
+    }
     &__video{
       display: block;
       margin: auto;
@@ -802,6 +877,7 @@ button{
     }
   }
 }
+
 
 .fruit{
   width: 30%;
@@ -1143,15 +1219,16 @@ button{
   /*min-height: 600px;*/
 
   position: relative;
+  align-items: start;
+  background-color: c.$color-quaternary;
 
   &__content{
-    background-color: c.$color-quaternary;
+    box-sizing: border-box;
     padding: 48px 16%;
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    min-height: 0;
-    overflow-y: auto;
+    justify-content: flex-start;
+    min-height: 820px;
   }
 
   &__heading{
@@ -1216,28 +1293,52 @@ button{
 
   &__video-heading{
     font-weight: f.$font-weight-semibold;
-    font-size: f.$font-size-h3-desktop;
+    font-size: f.$font-size-h2-desktop;
     font-family: f.$font-secondary;
     margin: 0 0 12px;
   }
 
   &__video-wrapper{
+    position: relative;
     width: 100%;
     aspect-ratio: 16/9;
-
-    iframe{
-      display: block;
-      width: 100%;
-      height: 100%;
-      border: none;
-    }
+    overflow: hidden;
+    border: none;
+    display: block;
+    margin: auto;
   }
 
+  &__video--frame{
+    position: absolute;
+    inset: 0;
+    display: block;
+    border: none;
+    width: 100%;
+    height: 100%;
+  }
+  &__video--poster{
+    position: absolute;
+    padding: 0px;
+    border: none;
+    width: 100%;
+    height: 100%;
+  }
+  &__video--cover{
+    display: block;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+  &__video--play{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+  }
+  
   &__image{
     position: relative;
-    align-self: start;
-    height: 100%;
-    min-height: 600px;
+    height: 820px;
     overflow: hidden;
 
     img{
@@ -1256,6 +1357,7 @@ button{
     }
 
     &__content{
+      min-height: 700px;
       padding: 40px 8%;
     }
 
@@ -1273,7 +1375,7 @@ button{
     }
 
     &__image{
-      min-height: 100%;
+      height: 700px;
 
       img{
         width: 100%;
@@ -1290,6 +1392,7 @@ button{
     &__content{
       grid-row: 1;
       grid-column: 1;
+      min-height: 0;
       padding: 35px 6%;
       overflow: visible;
     }
@@ -1323,7 +1426,7 @@ button{
     }
 
     &__video-heading{
-      font-size: f.$font-size-h3;
+      font-size: f.$font-size-h2;
     }
 
     &__video-wrapper{
@@ -1362,7 +1465,7 @@ button{
     c.$color-secondary 100%
   );
 
-  padding: 128px 0;
+  padding: 8% 0;
 
   &__container{
     max-width: 1500px;
@@ -1409,7 +1512,6 @@ button{
   }
 
   @media (max-width: 1024px){
-    padding: 64px 0;
     background: c.$color-secondary;
 
     &__container{
@@ -1492,9 +1594,10 @@ button{
 .recipe-carousel{
   position: relative;
   max-width: 1296px;
-  margin: 32px auto;
+  margin: 0px auto;
   display: flex;
   flex-direction: column;
+  padding: 5% 0%;
 
   &__heading{
     margin: 0 0 16px;
@@ -1579,6 +1682,9 @@ button{
 
   @media (max-width: 1024px){
     margin: 24px 16px;
+    &__heading{
+      font-size: f.$font-size-h2;
+    }
 
     &__card{
       padding: 24px;
@@ -1681,6 +1787,7 @@ button{
     background-color: c.$color-quinary;
     color: c.$color-secondary;
     font-weight: f.$font-weight-semibold;
+    font-size: f.$font-size-p;
     cursor: pointer;
     transition: background-color 0.2s ease;
 

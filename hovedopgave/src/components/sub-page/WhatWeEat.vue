@@ -1,20 +1,31 @@
 <script setup>
 import { ref } from 'vue'
 const open = ref(false)
+const playing = ref(false)
 </script>
 
 <template>
     <section class="food" aria-labelledby="food-heading">
-        <iframe 
-            class="food__video"
-            id="intro"
-            src="https://www.youtube.com/embed/o4-OhEzNoVQ"
-            title="Introfilm om Broby Sportsefterskole" 
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen
-            loading="lazy">
-        </iframe> 
+        <div class="food__video">
+            <iframe 
+                v-if="playing"
+                class="food__video--frame"
+                id="intro"
+                src="https://www.youtube.com/embed/o4-OhEzNoVQ?autoplay=1"
+                title="Introfilm om Broby Sportsefterskole" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+                loading="lazy">
+            </iframe> 
+            <button
+                v-else
+                class="food__video--poster"
+                @click="playing = true">
+                <img class="food__video--cover" src="../../assets/img/appel.webp">
+                <img class="food__video--play" src="../../assets/icon/play-button.svg">
+            </button>
+        </div>
         <div class="food__text">
             <h2>Hvad spiser vi på Broby?</h2>
             <p>
