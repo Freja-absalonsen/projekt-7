@@ -89,7 +89,6 @@ button {
   color: #212121;
 }
 
-/* HEADER */
 .header {
   background-color: #FFFFFF;
   height: 70px;
@@ -240,7 +239,7 @@ button {
 .header__submenu--plain li {
   padding-left: 64px;
 }
-@media (min-width: 900px) {
+@media (min-width: 1024px) {
   .header {
     margin-bottom: -95px;
     display: flex;
@@ -384,10 +383,14 @@ button {
   display: flex;
   flex-direction: column;
   align-items: center;
+  text-align: center;
   justify-content: center;
   gap: 8px;
   color: #FFFFFF;
   font-size: 40px;
+}
+.hero__text--break {
+  display: inline;
 }
 .hero h1 {
   color: #FFFFFF;
@@ -436,9 +439,12 @@ button {
   font-family: "Titillium Web", sans-serif;
   margin: 0px;
 }
-@media (min-width: 900px) {
+@media (min-width: 1024px) {
   .hero h1 {
     font-size: 80px;
+  }
+  .hero .hero__text--break {
+    display: none;
   }
   .hero__button {
     font-size: 20px;
@@ -498,7 +504,7 @@ button {
 .sports__card {
   position: absolute;
   inset: 0;
-  padding: 36px 44px;
+  padding: 16px 24px;
   color: #FFFFFF;
   overflow: hidden;
 }
@@ -562,7 +568,7 @@ button {
   visibility: visible;
   transform: translateX(0) scale(2);
 }
-@media (max-width: 768px) {
+@media (max-width: 1023.98px) {
   .sports {
     background: #FFFFFF;
   }
@@ -629,7 +635,7 @@ button {
   visibility: visible;
   transform: translateX(0) scale(2);
 }
-@media (min-width: 900px) {
+@media (min-width: 1024px) {
   .life {
     background: linear-gradient(to left, #FFFFFF 0%, #FFFFFF 70%, #F1F1F1 70%, #F1F1F1 100%);
     padding: 0% 0% 3%;
@@ -732,14 +738,16 @@ button {
   .food__text {
     width: 50%;
   }
+  .food__accordion {
+    margin-top: 96px;
+  }
+}
+@media (min-width: 1024px) {
   .food__text h2 {
     font-size: 40px;
   }
   .food__text p {
     font-size: 16px;
-  }
-  .food__accordion {
-    margin-top: 96px;
   }
 }
 
@@ -775,6 +783,8 @@ button {
   width: 100%;
   -o-object-fit: cover;
      object-fit: cover;
+  -o-object-position: top;
+     object-position: top;
 }
 .kitchen-duty__video--play {
   position: absolute;
@@ -789,7 +799,7 @@ button {
   font-size: 16px;
   padding-top: 3%;
 }
-@media (min-width: 900px) {
+@media (min-width: 1024px) {
   .kitchen-duty__heading {
     font-size: 40px;
   }
@@ -803,7 +813,9 @@ button {
 }
 
 .fruit {
-  width: 30%;
+  width: 40%;
+  min-width: 200px;
+  padding-top: 8%;
 }
 
 .footer {
@@ -856,7 +868,7 @@ button {
   font-style: normal;
   font-size: 16px;
 }
-.footer____contact-text-link {
+.footer__contact-text-link {
   text-decoration: none;
 }
 .footer__socials {
@@ -888,6 +900,13 @@ button {
   display: flex;
   flex-direction: column;
   gap: 12px;
+}
+.footer__link, .footer__text-link {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font: inherit;
 }
 .footer__links-item {
   position: relative;
@@ -974,7 +993,7 @@ button {
   -o-object-fit: contain;
      object-fit: contain;
 }
-@media (max-width: 1024px) {
+@media (max-width: 1023.98px) {
   .footer {
     padding-top: 70px;
   }
@@ -1152,6 +1171,10 @@ button {
   background: none;
   border: none;
   padding: 0;
+  font: inherit;
+  font-size: 16px;
+  font-family: "Open Sans", sans-serif;
+  margin-top: 12px;
 }
 .broby-section__video {
   margin-top: 40px;
@@ -1218,11 +1241,18 @@ button {
   .broby-section .broby-section {
     grid-template-columns: 1fr 1fr;
   }
+  .broby-section__heading {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+  .broby-section__video-heading {
+    font-size: 22px;
+  }
   .broby-section__content {
     min-height: 700px;
     padding: 40px 8%;
   }
-  .broby-section__according-button {
+  .broby-section__accordion-button {
     padding: 14px 0;
   }
   .broby-section__icon {
@@ -1254,10 +1284,6 @@ button {
     padding: 35px 6%;
     overflow: visible;
   }
-  .broby-section__heading {
-    font-size: 22px;
-    margin-bottom: 20px;
-  }
   .broby-section__icon {
     width: 20px;
     height: 20px;
@@ -1269,16 +1295,8 @@ button {
     font-size: 16px;
     font-family: "Open Sans", sans-serif;
   }
-  .broby-section__read-more {
-    font-size: 16px;
-    font-family: "Open Sans", sans-serif;
-    margin-top: 12px;
-  }
   .broby-section__video {
     margin-top: 30px;
-  }
-  .broby-section__video-heading {
-    font-size: 22px;
   }
   .broby-section__video-wrapper {
     width: 100%;
@@ -1315,7 +1333,6 @@ button {
   padding: 0 80px;
   display: grid;
   grid-template-columns: 1fr 1.1fr;
-  align-items: center;
   gap: 64px;
 }
 .food-section__content {
@@ -1335,21 +1352,30 @@ button {
 .food-section__text p + p {
   margin-top: 32px;
 }
-.food-section_figure {
+.food-section__figure {
   margin: 0;
   width: 100%;
+  min-width: 0;
 }
 .food-section__image {
   display: block;
   width: 100%;
+  max-width: 660px;
   height: auto;
   aspect-ratio: 4/3;
   -o-object-fit: cover;
      object-fit: cover;
 }
-@media (max-width: 1024px) {
+@media (max-width: 1023.98px) {
   .food-section {
     background: #F1F1F1;
+  }
+  .food-section__title {
+    font-size: 22px;
+    font-family: "Titillium Web", sans-serif;
+    line-height: 1.4;
+    margin-bottom: 32px;
+    margin-top: 15px;
   }
   .food-section__container {
     grid-template-columns: 1fr;
@@ -1359,9 +1385,6 @@ button {
   }
   .food-section__content {
     max-width: none;
-  }
-  .food-section__title {
-    margin-top: 15px;
   }
   .food-section__figure {
     width: 100%;
@@ -1401,7 +1424,6 @@ button {
   }
   .food-section__title {
     font-size: 22px;
-    text-align: center;
     line-height: 1.4;
     margin-bottom: 32px;
     margin-top: 25px;
@@ -1454,6 +1476,7 @@ button {
   cursor: pointer;
   font-size: 40px;
   padding: 8px;
+  display: none;
 }
 .recipe-carousel__arrow:hover {
   color: #383838;
@@ -1462,18 +1485,22 @@ button {
   outline: 3px solid #287a39;
 }
 .recipe-carousel__arrow--prev {
-  left: -48px;
+  left: -35px;
 }
 .recipe-carousel__arrow--next {
-  right: -48px;
+  right: -35px;
+}
+@media (min-width: 1400px) {
+  .recipe-carousel__arrow {
+    display: block;
+  }
 }
 .recipe-carousel__indicators {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 8px;
+  gap: 4px;
   margin-top: 20px;
-  /*position: relative;*/
 }
 .recipe-carousel__indicator {
   width: 12px;
@@ -1483,6 +1510,16 @@ button {
   border-radius: 50%;
   background-color: #007AC3;
   cursor: pointer;
+  margin: 0 10px;
+}
+.recipe-carousel__indicator::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 44px;
+  height: 44px;
+  transform: translate(-50%, -50%);
 }
 .recipe-carousel__indicator--active {
   background-color: #383838;
@@ -1491,7 +1528,7 @@ button {
   outline: 3px solid #287a39;
   outline-offset: 3px;
 }
-@media (max-width: 1024px) {
+@media (max-width: 1023.98px) {
   .recipe-carousel {
     margin: 24px 16px;
   }
@@ -1501,14 +1538,11 @@ button {
   .recipe-carousel__card {
     padding: 24px;
   }
-  .recipe-carousel__arrow {
-    display: none;
-  }
 }
 
 .recipe-card {
   display: grid;
-  grid-template-columns: minmax(280px, 1fr) 2fr;
+  grid-template-columns: minmax(220px, 0.7fr) 2fr;
   gap: 32px;
 }
 .recipe-card__media {
@@ -1518,7 +1552,7 @@ button {
 .recipe-card__image {
   display: block;
   width: 100%;
-  height: 350px;
+  height: 280px;
   -o-object-fit: cover;
      object-fit: cover;
 }
@@ -1547,7 +1581,7 @@ button {
 .recipe-card__list {
   margin: 0;
   padding-left: 20px;
-  line-height: 1.5;
+  line-height: 1.2;
 }
 .recipe-card__list li {
   font-family: "Open Sans", sans-serif;
@@ -1556,9 +1590,6 @@ button {
 .recipe-card__ingredients, .recipe-card__list {
   padding-left: 0;
   list-style: none;
-}
-.recipe-card {
-  /*_ingredints,*/
 }
 .recipe-card__method {
   min-width: 0;
@@ -1570,12 +1601,6 @@ button {
 .recipe-card__method li {
   padding-left: 4px;
   margin-bottom: 8px;
-}
-.recipe-card__full-method {
-  padding-top: 8px;
-}
-.recipe-card__list--remaining {
-  padding-left: 20px;
 }
 .recipe-card__toggle {
   align-self: flex-end;
@@ -1602,9 +1627,9 @@ button {
   font-weight: 600;
   letter-spacing: 2px;
 }
-@media (max-width: 1024px) {
+@media (max-width: 1023.98px) {
   .recipe-card {
-    grid-template-columns: minmax(140px, 200px) 1fr;
+    grid-template-columns: minmax(140px, 180px) 1fr;
     gap: 20px;
   }
   .recipe-card__image {
@@ -1625,7 +1650,7 @@ button {
   }
   .recipe-card__image {
     width: 100%;
-    height: 220px;
+    height: 240px;
     min-height: unset;
     max-height: unset;
     -o-object-fit: cover;
@@ -1647,9 +1672,6 @@ button {
   }
   .recipe-card__list {
     font-size: 16px;
-  }
-  .recipe-card__accordion {
-    margin-top: 16px;
   }
   .recipe-card__toggle {
     width: 100%;
@@ -1704,7 +1726,7 @@ button {
   transform: translateX(-20px) scale(2);
   transition: transform 0.3s ease-out, opacity 0.3s ease-in, visibility 0.3s;
 }
-@media (max-width: 1024px) {
+@media (max-width: 1023.98px) {
   .side-buttons {
     top: 25%;
   }

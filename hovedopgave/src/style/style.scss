@@ -16,7 +16,6 @@ body{
   background-color: c.$color-secondary;
 }
 
-
 main {
   flex: 1; 
   width: 100%;
@@ -66,11 +65,6 @@ button{
 }
 
 
-
-
-
-
-/* HEADER */
 .header {
   background-color: c.$color-primary;
   height: 70px;
@@ -414,9 +408,9 @@ button{
   }
 
   h1 {
-      color: c.$color-primary;
-      font-size: 40px;
-    }
+    color: c.$color-primary;
+    font-size: 40px;
+  }
 
   &__button {
     pointer-events: auto;
@@ -961,7 +955,7 @@ button{
     font-size: f.$font-size-p;
   }
 
-  &____contact-text-link{
+  &__contact-text-link{
     text-decoration: none;
   }
 
@@ -999,6 +993,15 @@ button{
     flex-direction: column;
     gap: 12px;
 
+  }
+
+  &__link,
+  &__text-link{
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    font: inherit;
   }
 
   &__links-item{
@@ -1310,7 +1313,10 @@ button{
     background: none;
     border: none;
     padding: 0;
-    
+    font: inherit;
+    font-size: f.$font-size-p;
+    font-family: f.$font-primary;
+    margin-top: 12px;
   }
 
   &__video{
@@ -1445,12 +1451,6 @@ button{
       }
     }
 
-    &__read-more{
-      font-size: f.$font-size-p;
-      font-family: f.$font-primary;
-      margin-top: 12px;
-    }
-
     &__video{
       margin-top: 30px;
     }
@@ -1523,14 +1523,16 @@ button{
     }
   }
 
-  &_figure{
+  &__figure{
     margin: 0;
     width: 100%;
+    min-width: 0;
   }
 
   &__image{
     display: block;
     width: 100%;
+    max-width: 660px;
     height: auto;
     aspect-ratio: 4/3;
     object-fit: cover;
@@ -1544,6 +1546,7 @@ button{
       font-family: f.$font-secondary;
       line-height: 1.4;
       margin-bottom: 32px;
+      margin-top: 15px;
     }
 
     &__container{
@@ -1556,11 +1559,6 @@ button{
     &__content{
       max-width: none;
     }
-
-    &__title{
-      margin-top: 15px;
-    }
-
 
     &__figure{
       width: 100%;
@@ -1665,6 +1663,7 @@ button{
     cursor: pointer;
     font-size: 40px;
     padding: 8px;
+    display: none;
 
     &:hover{
       color: c.$color-septenary;
@@ -1675,21 +1674,25 @@ button{
     }
 
     &--prev{
-      left: -48px;
+      left: -35px;
     }
 
     &--next{
-      right: -48px;
+      right: -35px;
     }
+
+    @media (min-width: 1400px){
+      display: block;
+    }
+    
   }
 
   &__indicators{
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 8px;
+    gap: 4px;
     margin-top: 20px;
-    /*position: relative;*/
   }
 
   &__indicator{
@@ -1700,6 +1703,17 @@ button{
     border-radius: 50%;
     background-color: c.$color-senary;
     cursor:pointer;
+    margin: 0 10px;
+
+    &::before{
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 44px;
+      height: 44px;
+      transform: translate(-50%, -50%);
+    }
 
     &--active{
       background-color: c.$color-septenary;
@@ -1711,6 +1725,7 @@ button{
     }
   }
 
+
   @media (max-width: 1023.98px){
     margin: 24px 16px;
     &__heading{
@@ -1721,16 +1736,13 @@ button{
       padding: 24px;
     }
 
-    &__arrow{
-      display: none;
-    }
   }
 
 }
 
 .recipe-card{
   display: grid;
-  grid-template-columns: minmax(280px,1fr)2fr;
+  grid-template-columns: minmax(220px,0.7fr) 2fr;
   gap: 32px;
 
   &__media{
@@ -1741,7 +1753,7 @@ button{
   &__image{
     display: block;
     width: 100%;
-    height: 350px;
+    height: 280px;
     object-fit: cover;
   }
 
@@ -1753,7 +1765,7 @@ button{
 
   &__title{
     margin: 0 0 32px;
-    font-size:f.$font-size-h3-desktop ;
+    font-size:f.$font-size-h3-desktop;
     font-family:f.$font-secondary;
   }
 
@@ -1774,7 +1786,7 @@ button{
   &__list{
     margin: 0;
     padding-left: 20px;
-    line-height: 1.5;
+    line-height: 1.2;
     li{
       font-family: f.$font-primary;
       font-weight: f.$font-weight-regular;
@@ -1787,7 +1799,6 @@ button{
     list-style: none;
   }
 
-  /*_ingredints,*/ 
   &__method{
     min-width: 0;
 
@@ -1800,14 +1811,6 @@ button{
       padding-left: 4px;
       margin-bottom: 8px;
     }
-  }
-
-  &__full-method{
-    padding-top: 8px;
-  }
-
-  &__list--remaining{
-    padding-left: 20px;
   }
 
   &__toggle{
@@ -1840,7 +1843,7 @@ button{
   }
 
   @media (max-width: 1023.98px){
-    grid-template-columns: minmax(140px,200px) 1fr;
+    grid-template-columns: minmax(140px,180px) 1fr;
     gap: 20px;
 
     &__image{
@@ -1864,7 +1867,7 @@ button{
 
     &__image{
       width: 100%;
-      height: 220px;
+      height: 240px;
       min-height: unset;
       max-height: unset;
       object-fit: cover;
@@ -1890,10 +1893,6 @@ button{
 
     &__list{
       font-size: f.$font-size-p;
-    }
-
-    &__accordion{
-      margin-top: 16px;
     }
 
     &__toggle{
