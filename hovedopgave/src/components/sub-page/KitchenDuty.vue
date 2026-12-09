@@ -17,14 +17,13 @@ const playing = ref(false)
                 aria-label="Video: Video om Broby Sportsefterskoles køkkentjans"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen
-                loading="lazy">
+                allowfullscreen>
             </iframe>
             <button
                 v-else
                 class="kitchen-duty__video--poster"
                 @click="playing = true">
-                <img class="kitchen-duty__video--cover" src="../../assets/img/appel.webp">
+                <img class="kitchen-duty__video--cover" src="../../assets/img/kokken-tjans.webp">
                 <img class="kitchen-duty__video--play" src="../../assets/icon/play-button.svg">
             </button>
         </div> 

@@ -850,6 +850,7 @@ button{
       height: 100%;
       width: 100%;
       object-fit: cover;
+      object-position:top
     }
     &--play{
       position: absolute;
@@ -884,7 +885,9 @@ button{
 
 
 .fruit{
-  width: 30%;
+  width: 40%;
+  min-width: 200px;
+  padding-top: 8%;
 }
 
 .footer{

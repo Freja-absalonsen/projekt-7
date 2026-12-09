@@ -15,8 +15,7 @@ const playing = ref(false)
                 title="Introfilm om Broby Sportsefterskole" 
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen
-                loading="lazy">
+                allowfullscreen>
             </iframe> 
             <button
                 v-else

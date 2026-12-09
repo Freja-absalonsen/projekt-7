@@ -73,8 +73,7 @@ const onReadMore = () => {
                     title="Introfilm om Broby Sportsefterskole" 
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen
-                    loading="lazy">
+                    allowfullscreen>
                 </iframe> 
                 <button
                     v-else
@@ -82,7 +81,7 @@ const onReadMore = () => {
                     class="broby-section__video--poster"
                     aria-label="Afspil introfilm"
                     @click="playing = true">
-                    <img class="broby-section__video--cover" src="../../assets/img/appel.webp" alt="">
+                    <img class="broby-section__video--cover" src="../../assets/img/introvideo-thumbnail.jpg" alt="">
                     <img class="broby-section__video--play" src="../../assets/icon/play-button.svg" alt="">
                 </button>
             </div>
