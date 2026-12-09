@@ -12,18 +12,15 @@ const openItem = ref(null)
 const accordionItems =[
     {
         title: 'Faciliteter',
-        content: 'Vores lokaler er lyse og rummelige, og vi bruger selvfølgelig digitale tavler til at fange vores elevers interesse for de boglige fag.',
-        link: '/faciliteter'
+        content: 'Vores lokaler er lyse og rummelige, og vi bruger selvfølgelig digitale tavler til at fange vores elevers interesse for de boglige fag.'
     },
     {
         title: 'Sådan bor vi',
-        content: 'Du deler værelse med højst tre andre elever, og de har selvfølgelig samme køn som dig selv. Hvis kemien mangler, skifter vi værelseskammerater, som slanger skifter ham. To gange om året får du mulighed for at hoppe over i en anden seng og hviske dine hemmeligheder til en ny værelseskammerat. Ingen bliver overladt til sig selv, når vi skifter værelseskammerater.',
-        link: '/saadan-bor-vi'
+        content: 'Du deler værelse med højst tre andre elever, og de har selvfølgelig samme køn som dig selv. Hvis kemien mangler, skifter vi værelseskammerater, som slanger skifter ham. To gange om året får du mulighed for at hoppe over i en anden seng og hviske dine hemmeligheder til en ny værelseskammerat. Ingen bliver overladt til sig selv, når vi skifter værelseskammerater.'
     },
     {
         title: 'En dag på Broby',
-        content: 'Du kan ikke gemme dig under fjerene hele formiddagen. Vi finder træningstøjet frem, før klokken slår syv og går sammen i al slags vejr. Morgenuft er en tradition, de fleste elever lærer at holde af. Vinden blæser liv i dine trætte øjne og forbereder hjernecellerne på dagens kamp.',
-        link: '/en-dag-paa-broby'
+        content: 'Du kan ikke gemme dig under fjerene hele formiddagen. Vi finder træningstøjet frem, før klokken slår syv og går sammen i al slags vejr. Morgenuft er en tradition, de fleste elever lærer at holde af. Vinden blæser liv i dine trætte øjne og forbereder hjernecellerne på dagens kamp.'
     },
     {
         title: 'Maden på Broby',
@@ -37,6 +34,11 @@ function toggleAccordion(index){
 }
 
 const playing = ref(false)
+
+const onReadMore = () => {
+    console.log('Se mere her klikket')
+}
+
 </script>
 
 <template>
@@ -52,7 +54,8 @@ const playing = ref(false)
 
                 <div :id="`broby-panel-${index}`" class="broby-section__accordion-panel" role="region" :aria-labelledby="`broby-button-${index}`" v-show="openItem === index">
                     <p>{{ item.content }}</p>
-                    <RouterLink :to="item.link" class="broby-section__read-more">Se mere her</RouterLink>
+                    <RouterLink v-if="item.link" :to="item.link" class="broby-section__read-more">Se mere her</RouterLink>
+                    <button v-else type="button" class="broby-section__read-more" @click="onReadMore">Se mere her</button>
                 </div>
 
             </div>
@@ -75,10 +78,12 @@ const playing = ref(false)
                 </iframe> 
                 <button
                     v-else
+                    type="button"
                     class="broby-section__video--poster"
+                    aria-label="Afspil introfilm"
                     @click="playing = true">
-                    <img class="broby-section__video--cover" src="../../assets/img/appel.webp">
-                    <img class="broby-section__video--play" src="../../assets/icon/play-button.svg">
+                    <img class="broby-section__video--cover" src="../../assets/img/appel.webp" alt="">
+                    <img class="broby-section__video--play" src="../../assets/icon/play-button.svg" alt="">
                 </button>
             </div>
 

@@ -1,12 +1,22 @@
+<script setup>
+const onBlivElev = () => {
+    console.log('Bliv elev klikket')
+}
+
+const onBesoegsdag = () => {
+    console.log('Besøgsdag klikket')
+}
+</script>
+
 <template>
     <nav class="side-buttons" aria-label="Hurtige genveje">
-        <a class="side-buttons__link" href="/bliv elev" aria-label="Læs mere om at blive elev">
+        <button class="side-buttons__link" @click="onBlivElev">
             <span class="side-buttons__text">Bliv elev</span>
             <span class="side-buttons__arrow" aria-hidden="true">&rsaquo;</span>
-        </a>
-        <a class="side-buttons__link" href="/besoegsdage" aria-label="Se kommende besøgsdage">
+        </button>
+        <button class="side-buttons__link" @click="onBesoegsdag">
             <span class="side-buttons__text">Besøgsdag</span>
             <span class="side-buttons__arrow" aria-hidden="true">&rsaquo;</span>
-        </a>
+        </button>
     </nav>
 </template>
