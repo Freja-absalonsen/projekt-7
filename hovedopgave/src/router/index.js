@@ -1,3 +1,4 @@
+//"Guide" til scroll: https://router.vuejs.org/guide/advanced/scroll-behavior
 import { createRouter, createWebHistory } from 'vue-router'
 
 const router = createRouter({
@@ -14,6 +15,10 @@ const router = createRouter({
             component: () => import('../views/SubView.vue'),
         }
     ],
+
+    scrollBehavior(){
+        return{ top: 0, behavior: 'instant'}
+    }
   })
   
   export default router
