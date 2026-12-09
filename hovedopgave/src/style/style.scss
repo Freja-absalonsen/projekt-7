@@ -241,7 +241,7 @@ button{
     }
   }
 
-  @media (min-width: 900px) {
+  @media (min-width: 1024px) {
     margin-bottom: -95px; 
     display: flex;
     align-items: center;
@@ -468,7 +468,7 @@ button{
     }
   }
 
-  @media (min-width: 900px){
+  @media (min-width: 1024px){
     h1 {
       font-size: f.$font-size-h1-desktop;
     }
@@ -548,7 +548,7 @@ button{
   &__card {
     position: absolute;
     inset: 0;
-    padding: 36px 44px;
+    padding: 16px 24px;
     color: c.$color-primary;
     overflow: hidden;
 
@@ -621,7 +621,7 @@ button{
     }
   }
 
-  @media (max-width: 900px) {
+  @media (max-width: 1023.98px) {
     background: c.$color-primary;
 
     h2{
@@ -702,7 +702,7 @@ button{
   }
   
 
-  @media (min-width: 900px){
+  @media (min-width: 1024px){
     background: linear-gradient(to left, #FFFFFF 0%, #FFFFFF 70%, #F1F1F1 70%, #F1F1F1 100%);
     padding: 0% 0% 3%;
     &__content{
@@ -813,17 +813,24 @@ button{
 
     &__text{
       width: 50%;
+
+    }
+
+    &__accordion{
+      margin-top: 96px;
+    }
+    
+  }
+
+  @media (min-width: 1024px){
+    &__text{
       h2{
         font-size: f.$font-size-h2-desktop;
       }
       p{
         font-size: f.$font-size-p-desktop;
       }
-    }
-
-    &__accordion{
-      margin-top: 96px;
-    }
+    }      
   }
 }
 
@@ -877,7 +884,7 @@ button{
     padding-top: 3%;
   }
 
-  @media (min-width: 900px){
+  @media (min-width: 1024px){
     &__heading{
       font-size: f.$font-size-h2-desktop;
     }
@@ -1091,7 +1098,7 @@ button{
     object-fit: contain;
   }
 
-  @media(max-width: 1024px){
+  @media(max-width: 1023.98px){
     padding-top: 70px;
 
     &__content{
@@ -1375,12 +1382,21 @@ button{
       grid-template-columns: 1fr 1fr;
     }
 
+    &__heading{
+      font-size: f.$font-size-h2;
+      margin-bottom: 20px;
+    }
+
+    &__video-heading{
+      font-size: f.$font-size-h2;
+    }
+
     &__content{
       min-height: 700px;
       padding: 40px 8%;
     }
 
-    &__according-button{
+    &__accordion-button{
       padding: 14px 0;
     }
 
@@ -1416,11 +1432,6 @@ button{
       overflow: visible;
     }
 
-    &__heading{
-      font-size: f.$font-size-h2;
-      margin-bottom: 20px;
-    }
-
     &__icon{
       width: 20px;
       height: 20px;
@@ -1442,10 +1453,6 @@ button{
 
     &__video{
       margin-top: 30px;
-    }
-
-    &__video-heading{
-      font-size: f.$font-size-h2;
     }
 
     &__video-wrapper{
@@ -1529,8 +1536,15 @@ button{
     object-fit: cover;
   }
 
-  @media (max-width: 1024px){
+  @media (max-width: 1023.98px){
     background: c.$color-secondary;
+
+    &__title{
+      font-size: f.$font-size-h2;
+      font-family: f.$font-secondary;
+      line-height: 1.4;
+      margin-bottom: 32px;
+    }
 
     &__container{
       grid-template-columns: 1fr;
@@ -1697,7 +1711,7 @@ button{
     }
   }
 
-  @media (max-width: 1024px){
+  @media (max-width: 1023.98px){
     margin: 24px 16px;
     &__heading{
       font-size: f.$font-size-h2;
@@ -1825,7 +1839,7 @@ button{
     letter-spacing: 2px;
   }
 
-  @media (max-width: 1024px){
+  @media (max-width: 1023.98px){
     grid-template-columns: minmax(140px,200px) 1fr;
     gap: 20px;
 
@@ -1941,7 +1955,7 @@ button{
       transition: transform 0.3s ease-out, opacity 0.3s ease-in, visibility 0.3s;
   }
 
-  @media(max-width: 1024px){
+  @media(max-width: 1023.98px){
       top: 25%;
 
       &__link{
