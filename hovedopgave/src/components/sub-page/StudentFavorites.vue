@@ -128,11 +128,11 @@ function onTouchEnd(event){
 </script>
 
 <template>
-    <section class="recipe-carousel" aria-label="Elevernes favoritopskrifter" role="region" aria-roledescription="karusel">
+    <section class="recipe-carousel" aria-label="Elevernes favoritopskrifter" aria-roledescription="karusel">
         <h2 class="recipe-carousel__heading">Elevernes favoritter</h2>
         <div class="recipe-carousel__card">
             <div class="recipe-carousel__slide" @touchstart.passive="onTouchStart" @touchend.passive="onTouchEnd">
-                <article class="recipe-card" role="group" aria-roledescription="slide" :aria-label="`${currentIndex + 1} af ${recipes.length}`">
+                <div class="recipe-card" role="group" aria-roledescription="slide" :aria-label="`${currentIndex + 1} af ${recipes.length}`">
                     <div class="recipe-card__media">
                         <img class="recipe-card__image" :src="currentRecipe().image" :alt="currentRecipe().imageAlt">
                     </div>
@@ -140,7 +140,7 @@ function onTouchEnd(event){
                     <div class="recipe-card__content">
                         <h3 class="recipe-card__title">{{ currentRecipe().title }}</h3>
                         
-                        <div class="recipe-card__preview">
+                        <div class="recipe-card__preview" :id="`recipe-panel-${currentIndex}`">
                             <section class="recipe-card__ingredients">
                                 <h4 class="recipe-card__subtitle">Ingredienser</h4>
                                 <ul class="recipe-card__list">
@@ -160,7 +160,7 @@ function onTouchEnd(event){
 
                         <button class="recipe-card__toggle" type="button" :aria-expanded="isExpanded" :aria-controls="`recipe-panel-${currentIndex}`" @click="toggleAccordion">{{ isExpanded ? 'Vis mindre' : 'Se hele opskriften' }}</button>
                     </div>
-                </article>
+                </div>
             </div>
 
             <div class="recipe-carousel__controls" role="group" aria-label="Naviger mellem opskrifter">
