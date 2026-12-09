@@ -403,10 +403,14 @@ button{
     display: flex;
     flex-direction: column;
     align-items: center;
+    text-align: center;
     justify-content: center;
     gap: 8px;
     color: c.$color-primary;
     font-size: f.$font-size-h1;
+      &--break{
+        display: inline;
+      }
   }
 
   h1 {
@@ -467,6 +471,10 @@ button{
   @media (min-width: 900px){
     h1 {
       font-size: f.$font-size-h1-desktop;
+    }
+
+    .hero__text--break{
+      display: none;
     }
 
     &__button{
@@ -613,7 +621,7 @@ button{
     }
   }
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     background: c.$color-primary;
 
     h2{
@@ -1484,7 +1492,6 @@ button{
     padding: 0 80px;
     display: grid;
     grid-template-columns: 1fr 1.1fr;
-    align-items: center;
     gap: 64px;
   }
 
@@ -1583,7 +1590,6 @@ button{
 
     &__title{
       font-size: f.$font-size-h2;
-      text-align: center;
       line-height: 1.4;
       margin-bottom: 32px;
       margin-top: 25px;

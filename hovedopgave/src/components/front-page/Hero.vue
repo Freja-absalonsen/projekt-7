@@ -38,7 +38,7 @@ const scrollToIntro = () => {
             <img v-else class="hero__media" src="../../assets/img/hero-mobile.jpg" alt="Gruppe drenge, der griner og kigger på et stykke papir">
             <div class="hero__overlay" aria-hidden="true"></div>
             <div class="hero__text">
-                <h1>For os, der elsker sport.</h1>
+                <h1>For os, der<br class="hero__text--break"> elsker sport.</h1>
                 <button class="hero__button" type="button" @click="scrollToIntro" aria-label="Se vores profilfilm">
                     <img src="../../assets/icon/youtube-play.svg" alt="Youtube ikon" aria-hidden="true">
                     <span>Se vores profilfilm</span>
