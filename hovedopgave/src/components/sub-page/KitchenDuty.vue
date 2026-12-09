@@ -23,8 +23,8 @@ const playing = ref(false)
                 v-else
                 class="kitchen-duty__video--poster"
                 @click="playing = true">
-                <img class="kitchen-duty__video--cover" src="../../assets/img/kokken-tjans.webp">
-                <img class="kitchen-duty__video--play" src="../../assets/icon/play-button.svg">
+                <img class="kitchen-duty__video--cover" src="../../assets/img/kokken-tjans.webp" alt="Tre elever der står side om side og smiler.">
+                <img class="kitchen-duty__video--play" src="../../assets/icon/play-button.svg" alt="Play ikon">
             </button>
         </div> 
             <div class="kitchen-duty__text">

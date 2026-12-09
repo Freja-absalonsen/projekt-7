@@ -21,8 +21,8 @@ const playing = ref(false)
                 v-else
                 class="food__video--poster"
                 @click="playing = true">
-                <img class="food__video--cover" src="../../assets/img/appel.webp">
-                <img class="food__video--play" src="../../assets/icon/play-button.svg">
+                <img class="food__video--cover" src="../../assets/img/hvad-vi-spiser.webp" alt="Elever der tager mad fra buffen.">
+                <img class="food__video--play" src="../../assets/icon/play-button.svg" alt="Play ikon">
             </button>
         </div>
         <div class="food__text">
