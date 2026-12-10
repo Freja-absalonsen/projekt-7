@@ -124,6 +124,9 @@ button {
   border: none;
   cursor: pointer;
 }
+.header__button:focus-visible {
+  outline: 3px solid #287a39;
+}
 .header__burger-line {
   height: 3px;
   width: 100%;
@@ -180,6 +183,9 @@ button {
 .header__item:hover {
   color: #8BC750;
 }
+.header__item:focus-visible {
+  outline: 3px solid #287a39;
+}
 .header__heading {
   display: block;
   margin-bottom: 4px;
@@ -210,6 +216,9 @@ button {
 .header__cta:hover {
   background-color: #007AC3;
 }
+.header__cta:focus-visible {
+  outline: 3px solid #287a39;
+}
 .header__image {
   display: none;
 }
@@ -225,6 +234,9 @@ button {
 .header__submenu a {
   display: flex;
   align-items: center;
+}
+.header__submenu a:focus-visible {
+  outline: 3px solid #287a39;
 }
 .header__submenu a:not(.header__cta):hover {
   color: #8BC750;
@@ -573,6 +585,9 @@ button {
   visibility: visible;
   transform: translateX(0) scale(2);
 }
+.sports__button:focus-visible .sports__button--arrow {
+  outline: 3px solid #287a39;
+}
 @media (max-width: 1023.98px) {
   .sports {
     background: #FFFFFF;
@@ -641,6 +656,9 @@ button {
   visibility: visible;
   transform: translateX(0) scale(2);
 }
+.life__button:focus-visible {
+  outline: 3px solid #287a39;
+}
 @media (min-width: 1024px) {
   .life {
     background: linear-gradient(to left, #FFFFFF 0%, #FFFFFF 70%, #F1F1F1 70%, #F1F1F1 100%);
@@ -685,6 +703,9 @@ button {
 .food__video--poster:hover .food__video--cover {
   opacity: 0.4;
 }
+.food__video--poster:focus-visible {
+  outline: 3px solid #287a39;
+}
 .food__video--cover {
   display: block;
   height: 100%;
@@ -718,6 +739,9 @@ button {
   background: transparent;
   cursor: pointer;
 }
+.food__accordion-button:focus-visible {
+  outline: 3px solid #287a39;
+}
 .food__accordion-panel {
   display: grid;
   grid-template-rows: 0fr;
@@ -740,6 +764,9 @@ button {
 }
 .food__pdf:hover {
   opacity: 0.5;
+}
+.food__pdf:focus-visible {
+  outline: 3px solid #287a39;
 }
 @media (min-width: 900px) {
   .food {
@@ -794,6 +821,9 @@ button {
 }
 .kitchen-duty__video--poster:hover .kitchen-duty__video--cover {
   opacity: 0.4;
+}
+.kitchen-duty__video--poster:focus-visible {
+  outline: 3px solid #287a39;
 }
 .kitchen-duty__video--cover {
   display: block;
@@ -1164,6 +1194,9 @@ button {
   text-align: left;
   cursor: pointer;
   font-size: 16px;
+}
+.broby-section__accordion-button:focus-visible {
+  outline: 3px solid #287a39;
 }
 .broby-section__icon {
   width: 26px;
@@ -1742,6 +1775,9 @@ button {
   opacity: 1;
   visibility: visible;
   transform: translateX(0) scale(2);
+}
+.side-buttons__link:focus-visible {
+  outline: 3px solid #287a39;
 }
 .side-buttons__arrow {
   position: absolute;
