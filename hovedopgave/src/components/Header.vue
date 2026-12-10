@@ -56,7 +56,7 @@ onUnmounted(() => {
     <div class="header__menu-wrapper">
       <nav id="header__primary-navigation" class="header__menu" :class="{ open }" aria-label="Hovednavigation">
         <ul>
-          <li>
+          <li @mouseleave="openItem = null">
             <button class="header__item" type="button" :aria-expanded="openItem === 'elev'" @click="toggleItem('elev')">
               Bliv elev
               <picture aria-hidden="true">
@@ -96,7 +96,7 @@ onUnmounted(() => {
             </ul>
           </li>
 
-          <li>
+          <li @mouseleave="openItem = null">
             <button class="header__item" :aria-expanded="openItem === 'sport'" @click="toggleItem('sport')">
               Sportsfag
               <picture class="header__icon" aria-hidden="true">
@@ -160,7 +160,7 @@ onUnmounted(() => {
             </ul>
           </li>
 
-          <li>
+          <li @mouseleave="openItem = null">
             <button class="header__item" :aria-expanded="openItem === 'livet'" @click="toggleItem('livet')">
               Livet på Broby
               <picture class="header__icon">
@@ -195,7 +195,7 @@ onUnmounted(() => {
             </ul>
           </li>
 
-          <li>
+          <li @mouseleave="openItem = null">
             <button class="header__item" :aria-expanded="openItem === 'undervisning'" @click="toggleItem('undervisning')">
               Undervisning
               <picture class="header__icon">
@@ -210,7 +210,7 @@ onUnmounted(() => {
             </ul>
           </li>
 
-          <li>
+          <li @mouseleave="openItem = null">
             <button class="header__item" :aria-expanded="openItem === 'skolen'" @click="toggleItem('skolen')">
               Om skolen
               <picture class="header__icon">
@@ -256,7 +256,7 @@ onUnmounted(() => {
               </li>
             </ul>
           </li>
-          <li>
+          <li @mouseleave="openItem = null">
             <button class="header__item" :aria-expanded="openItem === 'kontakt'" @click="toggleItem('kontakt')">
               Kontakt
               <picture class="header__icon">

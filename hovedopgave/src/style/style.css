@@ -274,12 +274,13 @@ button {
     height: 100%;
     display: flex;
     justify-content: flex-end;
+    padding-right: 20px;
   }
   .header__logo {
     height: 100%;
   }
   .header__logo img {
-    height: 57px;
+    height: 50px;
     width: auto;
   }
   .header__item {
@@ -295,9 +296,13 @@ button {
     min-height: 84px;
     margin-top: 0;
   }
+}
+@media (min-width: 1024px) and (hover: hover) {
   .header li:hover > .header__submenu {
     display: flex;
   }
+}
+@media (min-width: 1024px) {
   .header__submenu {
     position: absolute;
     top: 100%;
@@ -309,7 +314,7 @@ button {
     border-top: 5px solid #8BC750;
   }
   .header__submenu--open {
-    display: none;
+    display: flex;
   }
   .header__submenu li {
     padding: 4px 0;
@@ -603,6 +608,7 @@ button {
   padding: 6% 6% 12%;
 }
 .life__heading {
+  font-size: 22px;
   font-weight: 600;
   margin-bottom: 30px;
 }
@@ -638,10 +644,11 @@ button {
 @media (min-width: 1024px) {
   .life {
     background: linear-gradient(to left, #FFFFFF 0%, #FFFFFF 70%, #F1F1F1 70%, #F1F1F1 100%);
-    padding: 0% 0% 3%;
+    padding: 0%;
+    padding-right: 6%;
   }
   .life__content {
-    margin-left: 31%;
+    margin-left: 33%;
     padding-bottom: 2%;
   }
   .life__heading {
@@ -672,6 +679,11 @@ button {
   border: none;
   width: 100%;
   height: 100%;
+  cursor: pointer;
+  background-color: #212121;
+}
+.food__video--poster:hover .food__video--cover {
+  opacity: 0.4;
 }
 .food__video--cover {
   display: block;
@@ -679,6 +691,7 @@ button {
   width: 100%;
   -o-object-fit: cover;
      object-fit: cover;
+  transition: opacity 0.3s ease;
 }
 .food__video--play {
   position: absolute;
@@ -688,7 +701,7 @@ button {
 }
 .food__text {
   background-color: #FDB82B;
-  padding: 3% 8% 3% 6%;
+  padding: 3% 6vw 3% 6%;
   font-size: 16px;
 }
 .food__accordion {
@@ -752,7 +765,7 @@ button {
 }
 
 .kitchen-duty {
-  padding: 3% 8% 3% 6%;
+  padding: 3% 6vw 3% 6%;
 }
 .kitchen-duty__video {
   position: relative;
@@ -776,6 +789,11 @@ button {
   border: none;
   width: 100%;
   height: 100%;
+  cursor: pointer;
+  background-color: #212121;
+}
+.kitchen-duty__video--poster:hover .kitchen-duty__video--cover {
+  opacity: 0.4;
 }
 .kitchen-duty__video--cover {
   display: block;
@@ -785,6 +803,7 @@ button {
      object-fit: cover;
   -o-object-position: top;
      object-position: top;
+  transition: opacity 0.3s ease;
 }
 .kitchen-duty__video--play {
   position: absolute;
@@ -825,7 +844,7 @@ button {
 }
 .footer__content {
   display: grid;
-  grid-template-columns: 1fr 1fr 1.9fr;
+  grid-template-columns: 1.2fr 1fr 1.9fr;
   gap: 40px;
   max-width: 1400px;
   margin: 0 auto;
@@ -1114,7 +1133,7 @@ button {
 }
 .broby-section__content {
   box-sizing: border-box;
-  padding: 48px 16%;
+  padding: 48px 6vw;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
@@ -1208,6 +1227,11 @@ button {
   border: none;
   width: 100%;
   height: 100%;
+  cursor: pointer;
+  background-color: #212121;
+}
+.broby-section__video--poster:hover .broby-section__video--cover {
+  opacity: 0.4;
 }
 .broby-section__video--cover {
   display: block;
@@ -1215,6 +1239,7 @@ button {
   width: 100%;
   -o-object-fit: cover;
      object-fit: cover;
+  transition: opacity 0.3s ease;
 }
 .broby-section__video--play {
   position: absolute;
@@ -1250,7 +1275,7 @@ button {
   }
   .broby-section__content {
     min-height: 700px;
-    padding: 40px 8%;
+    padding: 40px 6vw;
   }
   .broby-section__accordion-button {
     padding: 14px 0;
@@ -1330,7 +1355,7 @@ button {
 .food-section__container {
   max-width: 1500px;
   margin: 0 auto;
-  padding: 0 80px;
+  padding: 0 6vw;
   display: grid;
   grid-template-columns: 1fr 1.1fr;
   gap: 64px;
@@ -1380,8 +1405,9 @@ button {
   .food-section__container {
     grid-template-columns: 1fr;
     gap: 32px;
-    padding: 0 32px;
+    padding: 0 24px;
     background: #FFFFFF;
+    margin: 0 16px;
   }
   .food-section__content {
     max-width: none;
@@ -1400,7 +1426,7 @@ button {
     display: flex;
     flex-direction: column;
     gap: 0;
-    margin: 136px 24px 24px;
+    margin: 136px 16px 24px;
     padding-bottom: 40px;
     background: #FFFFFF;
   }
@@ -1440,7 +1466,7 @@ button {
 .recipe-carousel {
   position: relative;
   max-width: 1296px;
-  margin: 0px auto;
+  margin: 0px 6vw;
   display: flex;
   flex-direction: column;
   padding: 5% 0%;
