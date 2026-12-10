@@ -524,7 +524,7 @@ button{
     linear-gradient(to left, #FFFFFF 0%, #FFFFFF 70%, transparent 70%, transparent 100%),
     linear-gradient(to bottom, #FFFFFF 0%, #FFFFFF 70%, #F1F1F1 70%, #F1F1F1 100%);
 
-  padding: 4% 6%;
+  padding: 24px 6%;
   h2{
     font-size: f.$font-size-h2-desktop;
     font-weight: f.$font-weight-semibold;
@@ -677,7 +677,7 @@ button{
 .life{
   background-color: c.$color-primary;
   position: relative;
-  padding: 6% 6% 12%;
+  padding: 24px 6% 48px;
 
   &__heading{
     font-size: f.$font-size-h2;
@@ -726,8 +726,8 @@ button{
     padding: 0%;
     padding-right: 6%;
     &__content{
-        margin-left: 33%;
-        padding-bottom: 2%;
+      margin-left: 33%;
+      padding-bottom: 48px;
     }
 
     &__heading{
@@ -873,7 +873,7 @@ button{
 }
 
 .kitchen-duty{
-  padding: 3% 6vw 3% 6%;
+  padding: 0 6vw 24px 6%;
 
   &__video{
     position: relative;
@@ -947,11 +947,11 @@ button{
   }
 }
 
-
 .fruit{
   width: 40%;
   min-width: 200px;
-  padding-top: 8%;
+  padding-bottom: 24px;
+  padding-top: 16px;
 }
 
 .footer{
@@ -1557,7 +1557,7 @@ button{
     c.$color-secondary 100%
   );
 
-  padding: 8% 0;
+  padding: 48px 0 48px;
 
   &__container{
     max-width: 1500px;
@@ -1641,8 +1641,7 @@ button{
       display: flex;
       flex-direction: column;
       gap: 0;
-
-      margin: 136px 16px 24px;
+      margin: 100px 16px 24px;
       padding-bottom: 40px;
       background: c.$color-primary;
     }
@@ -1688,10 +1687,9 @@ button{
 .recipe-carousel{
   position: relative;
   max-width: 1296px;
-  margin: 0px 6vw;
+  margin: 48px 6vw;
   display: flex;
   flex-direction: column;
-  padding: 5% 0%;
 
   &__heading{
     margin: 0 0 16px;
@@ -1792,7 +1790,7 @@ button{
 
 
   @media (max-width: 1023.98px){
-    margin: 24px 16px;
+    margin: 48px 16px;
     &__heading{
       font-size: f.$font-size-h2;
     }

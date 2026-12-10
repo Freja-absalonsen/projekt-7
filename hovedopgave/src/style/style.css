@@ -488,7 +488,7 @@ button {
 
 .sports {
   background: linear-gradient(to left, #FFFFFF 0%, #FFFFFF 70%, transparent 70%, transparent 100%), linear-gradient(to bottom, #FFFFFF 0%, #FFFFFF 70%, #F1F1F1 70%, #F1F1F1 100%);
-  padding: 4% 6%;
+  padding: 24px 6%;
 }
 .sports h2 {
   font-size: 40px;
@@ -620,7 +620,7 @@ button {
 .life {
   background-color: #FFFFFF;
   position: relative;
-  padding: 6% 6% 12%;
+  padding: 24px 6% 48px;
 }
 .life__heading {
   font-size: 22px;
@@ -667,7 +667,7 @@ button {
   }
   .life__content {
     margin-left: 33%;
-    padding-bottom: 2%;
+    padding-bottom: 48px;
   }
   .life__heading {
     font-size: 40px;
@@ -792,7 +792,7 @@ button {
 }
 
 .kitchen-duty {
-  padding: 3% 6vw 3% 6%;
+  padding: 0 6vw 24px 6%;
 }
 .kitchen-duty__video {
   position: relative;
@@ -864,7 +864,8 @@ button {
 .fruit {
   width: 40%;
   min-width: 200px;
-  padding-top: 8%;
+  padding-bottom: 24px;
+  padding-top: 16px;
 }
 
 .footer {
@@ -1383,7 +1384,7 @@ button {
 
 .food-section {
   background: linear-gradient(to right, #FFFFFF 0%, #FFFFFF 76%, #F1F1F1 76%, #F1F1F1 100%);
-  padding: 8% 0;
+  padding: 48px 0 48px;
 }
 .food-section__container {
   max-width: 1500px;
@@ -1459,7 +1460,7 @@ button {
     display: flex;
     flex-direction: column;
     gap: 0;
-    margin: 136px 16px 24px;
+    margin: 100px 16px 24px;
     padding-bottom: 40px;
     background: #FFFFFF;
   }
@@ -1499,10 +1500,9 @@ button {
 .recipe-carousel {
   position: relative;
   max-width: 1296px;
-  margin: 0px 6vw;
+  margin: 48px 6vw;
   display: flex;
   flex-direction: column;
-  padding: 5% 0%;
 }
 .recipe-carousel__heading {
   margin: 0 0 16px;
@@ -1589,7 +1589,7 @@ button {
 }
 @media (max-width: 1023.98px) {
   .recipe-carousel {
-    margin: 24px 16px;
+    margin: 48px 16px;
   }
   .recipe-carousel__heading {
     font-size: 22px;
