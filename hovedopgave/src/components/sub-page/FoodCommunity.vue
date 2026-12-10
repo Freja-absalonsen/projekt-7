@@ -10,9 +10,8 @@
             </div>
 
             <figure class="food-section__figure">
-                <img class="food-section__figure" src="../../assets/img/eating-together.webp" alt="Elever sidder sammen ved et bord, hvor de snakker og griner" loading="lazy">
+                <img class="food-section__image" src="../../assets/img/eating-together.webp" alt="Elever sidder sammen ved et bord, hvor de snakker og griner" loading="lazy">
             </figure>
-
         </div>
     </section>
 </template>

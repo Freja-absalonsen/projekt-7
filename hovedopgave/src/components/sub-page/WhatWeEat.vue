@@ -11,7 +11,7 @@ const playing = ref(false)
                 v-if="playing"
                 class="food__video--frame"
                 id="intro"
-                src="https://www.youtube.com/embed/o4-OhEzNoVQ?autoplay=1"
+                src="https://www.youtube-nocookie.com/embed/o4-OhEzNoVQ?autoplay=1"
                 title="Introfilm om Broby Sportsefterskole" 
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin"
@@ -20,6 +20,8 @@ const playing = ref(false)
             <button
                 v-else
                 class="food__video--poster"
+                type="button"
+                aria-label="Afspil video om maden på Broby"
                 @click="playing = true">
                 <img class="food__video--cover" src="../../assets/img/hvad-vi-spiser.webp" alt="Elever der tager mad fra buffen.">
                 <img class="food__video--play" src="../../assets/icon/play-button.svg" alt="Play ikon">
@@ -42,8 +44,8 @@ const playing = ref(false)
                 <button class="food__accordion-button" :aria-expanded="open" aria-controls="food-menu-panel" @click="open = !open">
                     <p>Se forslag på ugens menu</p>
                     <span class="food__accordion-icon" aria-hidden="true">
-                        <img v-show="!open" src="../../assets/icon/accordion-plus.svg" alt="Plus ikon">
-                        <img v-show="open" src="../../assets/icon/accordion-minus.svg" alt="Minus Ikon">
+                        <img v-show="!open" src="../../assets/icon/accordion-plus.svg" alt="">
+                        <img v-show="open" src="../../assets/icon/accordion-minus.svg" alt="">
                     </span>
                 </button>
                 <div class="food__accordion-panel" :class="{ open }">

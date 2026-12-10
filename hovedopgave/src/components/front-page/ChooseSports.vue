@@ -20,18 +20,18 @@ const cards = [
       title: 'Pigefodbold', 
       text: 'Er du glad for holdsport, vil du have forbedret konditionen eller mestrer du allerede de glidende tacklinger?', 
       image: pigefodbold, 
-      imageAlt: 'To piger der spiller fodbold. Forreste pige igang med at sparke til fodbolden. ', 
+      imageAlt: 'To piger der spiller fodbold. Forreste pige igang med at sparke til fodbolden.', 
     },
     { 
       title: 'Håndbold', 
       text: 'Håndbold på Broby Sportsefterskole er hopskud, harpiks og holdånd. Du får lov til at smadre bolden mod dine modstandere.', 
       image: handbold,
-      imageAlt: 'En dreng der lige har kastet en holdbold til en anden dreng.', 
+      imageAlt: 'En dreng der lige har kastet en håndbold til en anden dreng.', 
  
     },
     { 
       title: 'Dans', 
-      text: 'Kan du lide at vride dig som Usher eller Beyonce, mens du lærer gadedansens gådefulde sprog?', 
+      text: 'Kan du lide at vride dig som Usher eller Beyoncé, mens du lærer gadedansens gådefulde sprog?', 
       image: dans,
       imageAlt: 'Flere piger der danser med fokus på en lyshåret pige i lyserød trøje', 
  
@@ -57,7 +57,7 @@ const activeIndex = ref(null)
   <section class="sports" @touchstart="activeIndex = null" aria-labelledby="sports-heading">
     <h2>Vælg de sportsfag der passer til dig.</h2>
 
-    <div class="sports__content" @mouseleave="activeIndex = null" aria-label="Oversigt over sportsfag" >
+    <div class="sports__content" @mouseleave="activeIndex = null" role="group" aria-label="Oversigt over sportsfag" >
       <div
         v-for="(card, index) in cards"
         class="sports__"

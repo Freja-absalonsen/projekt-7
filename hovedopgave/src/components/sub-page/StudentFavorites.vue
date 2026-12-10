@@ -11,7 +11,7 @@ const recipes = [
     {
     title: 'Chokolade cookies',
     image: cookiesImg,
-    imageAlt:'Cookies med chokoladestykker',
+    imageAlt:'Cookies med chokoladestykker der ligger på en rist',
     ingredients:[
         '150 g smør, stuetemperatur',
         '100 g sukker',
@@ -26,31 +26,31 @@ const recipes = [
     steps: [
         'Pisk smør, sukker og farin, til det er luftigt, og pisk derefter ægget i.',
         'Bland hvedemel, bagepulver, vaniljesukker og salt sammen, sigt det i dejen og rør det godt sammen.',
-        'Hak chokoladen groft og vend den i dejen',
-        'Form dejen til kugler og placer dem på en bageplade med bagepapir',
-        'Bag cookies ved 180 grader i ca. 10-12 minutter',
-        'Lad cookies køle af på en rist'
+        'Hak chokoladen groft og vend den i dejen.',
+        'Form dejen til kugler og placer dem på en bageplade med bagepapir.',
+        'Bag cookies ved 180 grader i ca. 10-12 minutter.',
+        'Lad cookies køle af på en rist.'
     ]
     },
     {
     title: 'Glaserede æbler med kokos',
     image: aebleImg,
-    imageAlt:'Glaserede æbler med kokos',
+    imageAlt:'Æbler på pinde der er ved at blive glaserede',
     ingredients:[
         '6 faste røde æbler',
         '6 træpinde',
         '250 g sukker',
         '1 dl vand',
-        '2 spsk. glukosesirup',
+        '2 spsk glukosesirup',
         'Evt. rød frugtfarve',
         'Ca. 35-75 g kokosmel'
     ],
     steps: [
         'Vask æblerne, fjern stilk og blomst, og tør dem helt. Stik en pind godt ind i hvert æble.',
         'Kom sukker, vand og glukosesirup i en gryde. Varm op og rør, til sukkeret er opløst.',
-        'Lad det koge ved middel varme til ca. 150-152 grader. Rør evt. rød farve i til sidst.',
+        'Lad det koge ved middelvarme til ca. 150-152 grader. Rør evt. rød farve i til sidst.',
         'Vip gryden let, og dyp hvert æble i den varme masse, så det dækkes jævnt. Drys straks med kokosmel, før lagen stivner.',
-        'Sæt æblerne på bagepapiret, til overtrækket er helt hårdt.',
+        'Sæt æblerne på en plade med bagepapir, til overtrækket er helt hårdt.',
         'Spis dem helst samme dag - de bliver hurtigt bløde i køleskabet.'
     ]
     },
@@ -128,10 +128,10 @@ function onTouchEnd(event){
 </script>
 
 <template>
-    <section class="recipe-carousel" aria-label="Elevernes favoritopskrifter" aria-roledescription="karusel">
+    <section class="recipe-carousel" aria-labelledby="recipes-heading" aria-roledescription="karrusel">
         <h2 class="recipe-carousel__heading">Elevernes favoritter</h2>
         <div class="recipe-carousel__card">
-            <div class="recipe-carousel__slide" @touchstart.passive="onTouchStart" @touchend.passive="onTouchEnd">
+            <div class="recipe-carousel__slide" @touchstart.passive="onTouchStart" @touchend.passive="onTouchEnd" aria-live="polite">
                 <div class="recipe-card" role="group" aria-roledescription="slide" :aria-label="`${currentIndex + 1} af ${recipes.length}`">
                     <div class="recipe-card__media">
                         <img class="recipe-card__image" :src="currentRecipe().image" :alt="currentRecipe().imageAlt">

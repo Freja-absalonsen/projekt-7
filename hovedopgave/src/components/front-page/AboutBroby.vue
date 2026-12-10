@@ -49,7 +49,7 @@ const onReadMore = () => {
             <div class="broby-section__accordion-item" v-for="(item, index) in accordionItems" :key="item.title">
                 <button :id="`broby-button-${index}`" class="broby-section__accordion-button" :aria-expanded="openItem === index" :aria-controls="`broby-panel-${index}`" @click="toggleAccordion(index)">
                     <span>{{ item.title }}</span>
-                    <img class="broby-section__icon" :src="openItem === index ? minusIcon : plusIcon" alt="Plus og minus ikon" aria-hidden="true">
+                    <img class="broby-section__icon" :src="openItem === index ? minusIcon : plusIcon" alt="" aria-hidden="true">
                 </button>
 
                 <div :id="`broby-panel-${index}`" class="broby-section__accordion-panel" role="region" :aria-labelledby="`broby-button-${index}`" v-show="openItem === index">
@@ -61,15 +61,14 @@ const onReadMore = () => {
             </div>
         </div>
 
-        <div class="broby-section__video">
+        <div class="broby-section__video" id="intro">
             <h3 class="broby-section__video-heading">Se vores introfilm</h3>
 
             <div class="broby-section__video-wrapper">
                 <iframe 
                     v-if="playing"
                     class="broby-section__video--frame"
-                    id="intro"
-                    src="https://www.youtube.com/embed/3oM8RSk_vS4?autoplay=1&start=2"
+                    src="https://www.youtube-nocookie.com/embed/3oM8RSk_vS4?autoplay=1&start=2"
                     title="Introfilm om Broby Sportsefterskole" 
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     referrerpolicy="strict-origin-when-cross-origin"
