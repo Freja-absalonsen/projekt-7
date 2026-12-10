@@ -56,7 +56,7 @@ h2 {
   font-size: 22px;
   font-family: "Titillium Web", sans-serif;
   font-weight: 600;
-  margin-bottom: 10px;
+  margin-bottom: 16px;
 }
 
 h3 {
@@ -625,7 +625,6 @@ button {
 .life__heading {
   font-size: 22px;
   font-weight: 600;
-  margin-bottom: 30px;
 }
 .life__text {
   margin-bottom: 30px;
@@ -671,7 +670,6 @@ button {
   }
   .life__heading {
     font-size: 40px;
-    margin-bottom: 3.735%;
   }
   .life__text {
     margin-bottom: 3.735%;
@@ -843,6 +841,7 @@ button {
 }
 .kitchen-duty__heading {
   font-size: 22px;
+  margin-bottom: 16px;
 }
 .kitchen-duty__text {
   font-size: 16px;
@@ -1173,7 +1172,6 @@ button {
 .broby-section__heading {
   font-weight: 600;
   font-size: 40px;
-  margin: 0 0 20px;
 }
 .broby-section__accordion {
   width: 100%;
@@ -1236,7 +1234,6 @@ button {
   font-weight: 600;
   font-size: 40px;
   font-family: "Titillium Web", sans-serif;
-  margin: 0 0 12px;
 }
 .broby-section__video-wrapper {
   position: relative;
@@ -1384,7 +1381,7 @@ button {
 
 .food-section {
   background: linear-gradient(to right, #FFFFFF 0%, #FFFFFF 76%, #F1F1F1 76%, #F1F1F1 100%);
-  padding: 48px 0 48px;
+  padding: 56px 0 56px;
 }
 .food-section__container {
   max-width: 1500px;
@@ -1401,7 +1398,7 @@ button {
   font-size: 40px;
   font-family: "Titillium Web", sans-serif;
   line-height: 1.4;
-  margin-bottom: 32px;
+  margin-bottom: 16px;
 }
 .food-section__text {
   font-size: 16px;

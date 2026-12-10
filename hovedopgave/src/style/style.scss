@@ -31,7 +31,7 @@ h2{
   font-size: f.$font-size-h2;
   font-family: f.$font-secondary;
   font-weight: f.$font-weight-semibold;
-  margin-bottom: 10px;
+  margin-bottom: 16px;
 }
 
 h3{
@@ -682,7 +682,6 @@ button{
   &__heading{
     font-size: f.$font-size-h2;
     font-weight: f.$font-weight-semibold;
-    margin-bottom: 30px;
   } 
 
   &__text{
@@ -732,7 +731,6 @@ button{
 
     &__heading{
       font-size: f.$font-size-h2-desktop;
-      margin-bottom: 3.735%;
     }
 
     &__text{
@@ -926,6 +924,7 @@ button{
 
   &__heading{
     font-size: f.$font-size-h2;
+    margin-bottom: 16px;
   }
 
   &__text{
@@ -1314,7 +1313,7 @@ button{
   &__heading{
     font-weight: f.$font-weight-semibold;
     font-size: f.$font-size-h2-desktop;
-    margin: 0 0 20px;
+    
   }
 
   &__accordion{
@@ -1386,7 +1385,6 @@ button{
     font-weight: f.$font-weight-semibold;
     font-size: f.$font-size-h2-desktop;
     font-family: f.$font-secondary;
-    margin: 0 0 12px;
   }
 
   &__video-wrapper{
@@ -1557,7 +1555,7 @@ button{
     c.$color-secondary 100%
   );
 
-  padding: 48px 0 48px;
+  padding: 56px 0 56px;
 
   &__container{
     max-width: 1500px;
@@ -1576,7 +1574,7 @@ button{
     font-size: f.$font-size-h2-desktop;
     font-family: f.$font-secondary;
     line-height: 1.4;
-    margin-bottom: 32px;
+    margin-bottom: 16px;
   }
 
   &__text{
