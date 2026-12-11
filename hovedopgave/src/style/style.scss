@@ -457,11 +457,19 @@ button{
     }
   }
 
-  &__arrow {
+  &__link {
     position: absolute;
     bottom: 5%;
     left: 50%;
     transform: translateX(-50%);
+    z-index: 2;
+    padding: 12px;
+    background-color: transparent;
+    border: none;
+  }
+
+  &__arrow {
+    display: block;
     width: 49px;
     height: auto;
   }
@@ -478,6 +486,13 @@ button{
       font-weight: f.$font-weight-semibold;
       font-family: f.$font-secondary;
       margin: 0px;
+    }
+  }
+  // https://medium.com/@tharunbalaji110/understanding-mobile-viewport-units-a-complete-guide-to-svh-lvh-and-dvh-0c905d96e21a
+  @media (min-width: 900px){
+    &__media{
+      height: calc(100vh - 70px);
+      height: calc(100svh - 70px);
     }
   }
 
@@ -499,14 +514,14 @@ button{
       font-size: f.$font-size-h2-desktop;
       font-weight: f.$font-weight-semibold;
     }
-
-    &__media{
-      height: 100vh;
-      object-fit: cover;
-    }
     
     &__image{
       height: 40vh;
+    }
+
+    &__media{
+      height: 100vh;
+      height: 100svh;
     }
   }
 
@@ -515,7 +530,6 @@ button{
       height: 26vh;
     }
   }
-  
 }
 
 // baggrundsstyling: https://www.w3schools.com/css/css3_gradients.asp
@@ -793,7 +807,7 @@ button{
   }
 
   &__accordion {
-    margin-top: 10%;
+    margin-top: 15%;
     width: 100%;
   }
 
@@ -813,11 +827,13 @@ button{
   }
 
   &__accordion-panel {
-    display: grid;
-    grid-template-rows: 0fr;
-    transition: grid-template-rows 0.35s ease;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.20s ease, visibility 0.20s ease;
+
     &.open {
-      grid-template-rows: 1fr;
+      visibility: visible;
+      opacity: 1;
     }
   }
 
@@ -828,7 +844,7 @@ button{
 
   &__pdf {
     display: inline-block;
-    margin-top: 24px;
+    margin-top: 8%px;
     color: #000;
     font-size: f.$font-size-p-desktop;
     text-decoration: underline;
@@ -849,13 +865,7 @@ button{
 
     &__text{
       width: 50%;
-
     }
-
-    &__accordion{
-      margin-top: 96px;
-    }
-    
   }
 
   @media (min-width: 1024px){

@@ -17,6 +17,10 @@ const scrollToIntro = () => {
     console.log('klik')
     document.getElementById('intro')?.scrollIntoView({ behavior: 'smooth' })
 }
+
+const scrollToVisit = () => {
+    document.getElementById ('visit-heading')?.scrollIntoView({ behavior: 'smooth' })
+}
 </script>
 
 <template>
@@ -44,9 +48,9 @@ const scrollToIntro = () => {
                     <span>Se vores profilfilm</span>
                 </button>
             </div>
-            <a v-if="isDesktop" href="#visit-heading" class="hero__link" aria-label="Scroll ned til besøgsinformation">
+            <button v-if="isDesktop" class="hero__link" @click="scrollToVisit" aria-label="Scroll ned til besøgsinformation">
                 <img class="hero__arrow" src="../../assets/icon/frontpage-arrow.svg" alt="Pil der peger nedad" aria-hidden="true">
-            </a>
+            </button>
         </div>
         <div id="visit-heading" class="hero__box" aria-labelledby="visit-heading">
             <h4>BESØGSAFTEN 9. DECEMBER</h4>

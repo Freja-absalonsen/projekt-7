@@ -435,11 +435,18 @@ button {
   width: 24px;
   height: auto;
 }
-.hero__arrow {
+.hero__link {
   position: absolute;
   bottom: 5%;
   left: 50%;
   transform: translateX(-50%);
+  z-index: 2;
+  padding: 12px;
+  background-color: transparent;
+  border: none;
+}
+.hero__arrow {
+  display: block;
   width: 49px;
   height: auto;
 }
@@ -456,6 +463,12 @@ button {
   font-family: "Titillium Web", sans-serif;
   margin: 0px;
 }
+@media (min-width: 900px) {
+  .hero__media {
+    height: calc(100vh - 70px);
+    height: calc(100svh - 70px);
+  }
+}
 @media (min-width: 1024px) {
   .hero h1 {
     font-size: 80px;
@@ -471,13 +484,12 @@ button {
     font-size: 40px;
     font-weight: 600;
   }
-  .hero__media {
-    height: 100vh;
-    -o-object-fit: cover;
-       object-fit: cover;
-  }
   .hero__image {
     height: 40vh;
+  }
+  .hero__media {
+    height: 100vh;
+    height: 100svh;
   }
 }
 @media (max-width: 640px) {
@@ -724,7 +736,7 @@ button {
   font-size: 16px;
 }
 .food__accordion {
-  margin-top: 10%;
+  margin-top: 15%;
   width: 100%;
 }
 .food__accordion-button {
@@ -741,12 +753,13 @@ button {
   outline: 3px solid #287a39;
 }
 .food__accordion-panel {
-  display: grid;
-  grid-template-rows: 0fr;
-  transition: grid-template-rows 0.35s ease;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
 }
 .food__accordion-panel.open {
-  grid-template-rows: 1fr;
+  visibility: visible;
+  opacity: 1;
 }
 .food__accordion-content {
   overflow: hidden;
@@ -754,7 +767,7 @@ button {
 }
 .food__pdf {
   display: inline-block;
-  margin-top: 24px;
+  margin-top: 8% px;
   color: #000;
   font-size: 16px;
   text-decoration: underline;
@@ -775,9 +788,6 @@ button {
   }
   .food__text {
     width: 50%;
-  }
-  .food__accordion {
-    margin-top: 96px;
   }
 }
 @media (min-width: 1024px) {
