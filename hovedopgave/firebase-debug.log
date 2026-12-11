@@ -1,0 +1,17 @@
+[debug] [2026-12-11T10:10:03.544Z] ----------------------------------------------------------------------
+[debug] [2026-12-11T10:10:03.547Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\carol\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy
+[debug] [2026-12-11T10:10:03.547Z] CLI Version:   15.38.1
+[debug] [2026-12-11T10:10:03.547Z] Platform:      win32
+[debug] [2026-12-11T10:10:03.547Z] Node Version:  v24.14.0
+[debug] [2026-12-11T10:10:03.547Z] Detected Agent: unknown
+[debug] [2026-12-11T10:10:03.547Z] Time:          Fri Dec 11 2026 11:10:03 GMT+0100 (Centraleuropæisk normaltid)
+[debug] [2026-12-11T10:10:03.547Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-11T10:10:06.039Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-11T10:10:06.039Z] > authorizing via signed-in user (carolinestiepernielsen@gmail.com)
+[debug] [2026-12-11T10:10:06.040Z] [iam] checking project hovedopgave-b6715 for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-12-11T10:10:06.053Z] Checked if tokens are valid: false, expires at: 1796984505654
+[debug] [2026-12-11T10:10:06.054Z] Checked if tokens are valid: false, expires at: 1796984505654
+[debug] [2026-12-11T10:10:06.054Z] > refreshing access token with scopes: []
+[debug] [2026-12-11T10:10:06.057Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-11T10:10:06.057Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]

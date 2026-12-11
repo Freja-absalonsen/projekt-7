@@ -394,6 +394,11 @@ button {
   inset: 0;
   background-color: rgba(0, 122, 195, 0.3);
 }
+.hero__sub-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0, 122, 195, 0.4) 50%, rgba(0, 122, 195, 0.15) 100%);
+}
 .hero__text {
   position: absolute;
   inset: 0;
@@ -485,7 +490,8 @@ button {
     font-weight: 600;
   }
   .hero__image {
-    height: 40vh;
+    height: 70vh;
+    max-height: 500px;
   }
   .hero__media {
     height: 100vh;
@@ -1431,6 +1437,7 @@ button {
   aspect-ratio: 4/3;
   -o-object-fit: cover;
      object-fit: cover;
+  justify-self: center;
 }
 @media (max-width: 1023.98px) {
   .food-section {
@@ -1574,7 +1581,7 @@ button {
   padding: 0;
   border: 0;
   border-radius: 50%;
-  background-color: #007AC3;
+  background-color: #383838;
   cursor: pointer;
   margin: 0 10px;
 }
@@ -1588,7 +1595,7 @@ button {
   transform: translate(-50%, -50%);
 }
 .recipe-carousel__indicator--active {
-  background-color: #383838;
+  background-color: #007AC3;
 }
 .recipe-carousel__indicator:focus-visible {
   outline: 3px solid #287a39;

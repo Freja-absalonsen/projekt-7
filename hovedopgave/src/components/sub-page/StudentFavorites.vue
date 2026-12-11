@@ -33,9 +33,9 @@ const recipes = [
     ]
     },
     {
-    title: 'Glaserede æbler med kokos',
+    title: 'Kandiserede æbler med kokos',
     image: aebleImg,
-    imageAlt:'Æbler på pinde der er ved at blive glaserede',
+    imageAlt:'Æbler på pinde der er ved at blive kandiserede',
     ingredients:[
         '6 faste røde æbler',
         '6 træpinde',
